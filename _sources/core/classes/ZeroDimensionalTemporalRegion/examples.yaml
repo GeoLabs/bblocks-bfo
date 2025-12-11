@@ -1,0 +1,5 @@
+- title: Simple ZeroDimensionalTemporalRegion Example
+  description: Basic example of a BFO zerodimensionaltemporalregion
+  snippets:
+    - language: json
+      ref: examples/example1.json

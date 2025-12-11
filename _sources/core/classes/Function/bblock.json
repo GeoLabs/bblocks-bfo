@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Function",
+  "name": "BFO Function",
+  "abstract": "A disposition that exists in virtue of the bearer's physical make-up",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Disposition"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Function",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "function",
+    "disposition"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

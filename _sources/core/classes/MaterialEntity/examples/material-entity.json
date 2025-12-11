@@ -1,0 +1,19 @@
+{
+  "type": "MaterialEntity",
+  "id": "http://example.org/organism/person-001",
+  "label": "John Doe",
+  "has_quality": [
+    {
+      "type": "Quality",
+      "id": "http://example.org/quality/mass-001",
+      "label": "mass of 75kg"
+    }
+  ],
+  "has_role": [
+    {
+      "type": "Role",
+      "id": "http://example.org/role/engineer-001",
+      "label": "engineer role"
+    }
+  ]
+}

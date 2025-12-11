@@ -1,0 +1,5 @@
+- title: IndependentContinuant Example
+  description: Example of a BFO IndependentContinuant
+  snippets:
+    - language: json
+      ref: examples/independentcontinuant.json

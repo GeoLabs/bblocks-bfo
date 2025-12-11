@@ -1,0 +1,5 @@
+- title: ImmaterialEntity Example
+  description: Example of a BFO ImmaterialEntity
+  snippets:
+    - language: json
+      ref: examples/immaterialentity.json

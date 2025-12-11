@@ -1,0 +1,5 @@
+- title: RealizableEntity Example
+  description: Example of a BFO RealizableEntity
+  snippets:
+    - language: json
+      ref: examples/realizableentity.json

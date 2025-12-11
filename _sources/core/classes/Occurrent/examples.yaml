@@ -1,0 +1,5 @@
+- title: Occurrent Example
+  description: Basic example of an occurrent entity
+  snippets:
+    - language: json
+      ref: examples/occurrent.json

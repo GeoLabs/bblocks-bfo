@@ -1,0 +1,5 @@
+- title: Process Example
+  description: Example of a manufacturing process with participants
+  snippets:
+    - language: json
+      ref: examples/process.json

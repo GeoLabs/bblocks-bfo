@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Temporal Instant",
+  "abstract": "BFO temporal instant class",
+  "description": "This building block defines the BFO temporal instant class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).\n\n(Elucidation) A temporal instant is a zero-dimensional temporal region that has no proper temporal part",
+  "version": "2020",
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.TemporalInstant",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "context.jsonld",
+  "sourceLdContext": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TemporalInstant/context.jsonld",
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TemporalInstant/schema.yaml",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TemporalInstant/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "temporal region"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-01-01"
+}

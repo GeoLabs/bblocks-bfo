@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.MaterialEntity",
+  "name": "BFO Material Entity",
+  "abstract": "A material entity is an independent continuant that has some portion of matter as proper or improper continuant part",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Material Entity",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "material-entity",
+    "object"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

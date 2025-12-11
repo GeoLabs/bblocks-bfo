@@ -1,0 +1,14 @@
+$schema: http://json-schema.org/draft-07/schema#
+$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/OneDimensionalTemporalRegion
+title: One-Dimensional Temporal Region
+description: BFO one-dimensional temporal region (BFO_0000038)
+type: object
+properties:
+  id:
+    type: string
+    x-jsonld-id: '@id'
+  type:
+    const: onedimensionaltemporalregion
+    x-jsonld-id: '@type'
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_

@@ -1,0 +1,5 @@
+{
+  "type": "ProcessBoundary",
+  "id": "http://example.org/process-boundary/birth-001",
+  "label": "Birth of John Doe"
+}

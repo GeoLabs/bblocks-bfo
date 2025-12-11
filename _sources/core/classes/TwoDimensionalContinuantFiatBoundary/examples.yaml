@@ -1,0 +1,5 @@
+- title: Simple TwoDimensionalContinuantFiatBoundary Example
+  description: Basic example of a BFO twodimensionalcontinuantfiatboundary
+  snippets:
+    - language: json
+      ref: examples/example1.json

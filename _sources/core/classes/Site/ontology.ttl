@@ -1,0 +1,15 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+bfo:0000029 a owl:Class ;
+    rdfs:label "site"@en ;
+    rdfs:subClassOf bfo:0000141 ;
+    dc:identifier "034-BFO" ;
+    skos:definition "(Elucidation) A site is a three-dimensional immaterial entity whose boundaries either (partially or wholly) coincide with the boundaries of one or more material entities or have locations determined by reference to some material entity"@en ;
+    skos:prefLabel "site"@en ;
+    skos:example "A hole in a portion of cheese"@en,
+                 "the Grand Canyon"@en,
+                 "the Piazza San Marco"@en .

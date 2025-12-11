@@ -1,0 +1,5 @@
+- title: Quality Example
+  description: Example of a quality (color) inhering in an object
+  snippets:
+    - language: json
+      ref: examples/quality.json

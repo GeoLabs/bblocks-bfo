@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.ImmaterialEntity",
+  "name": "BFO Immaterial Entity",
+  "abstract": "An independent continuant that is not a material entity",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.IndependentContinuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - ImmaterialEntity",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "immaterial-entity",
+    "continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

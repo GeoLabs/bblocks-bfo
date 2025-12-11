@@ -1,0 +1,14 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000030 a owl:Class ;
+  rdfs:label "object" ;
+  dc:identifier "030-BFO" ;
+  skos:prefLabel "object" ;
+  skos:definition "(Elucidation) An object is a material entity which manifests causal unity & is of a type instances of which are maximal relative to the sort of causal unity manifested" ;
+  skos:example "An organism; a fish tank; a planet; a laptop; a valve; a block of marble; an ice cube" ;
+  rdfs:subClassOf bfo:0000040 .

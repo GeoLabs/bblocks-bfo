@@ -1,0 +1,13 @@
+{
+  "type": "Process",
+  "id": "http://example.org/process/manufacturing-001",
+  "label": "Manufacturing Process",
+  "has_participant": [
+    {
+      "type": "MaterialEntity",
+      "id": "http://example.org/machine/cnc-001",
+      "label": "CNC Machine"
+    }
+  ],
+  "occurs_in": "http://example.org/site/factory-001"
+}

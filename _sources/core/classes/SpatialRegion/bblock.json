@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Spatial Region",
+  "abstract": "BFO spatial region class",
+  "description": "This building block defines the BFO spatial region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).\n\n(Elucidation) A spatial region is a continuant entity that is a continuant part of the spatial projection of a portion of spacetime at a given time",
+  "version": "2020",
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.SpatialRegion",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "context.jsonld",
+  "sourceLdContext": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/SpatialRegion/context.jsonld",
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/SpatialRegion/schema.yaml",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/SpatialRegion/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "spatial"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ImmaterialEntity"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-01-01"
+}

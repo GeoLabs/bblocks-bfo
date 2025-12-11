@@ -1,0 +1,5 @@
+- title: Simple ContinuantFiatBoundary Example
+  description: Basic example of a BFO continuantfiatboundary
+  snippets:
+    - language: json
+      ref: examples/example1.json

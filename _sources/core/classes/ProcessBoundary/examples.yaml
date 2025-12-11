@@ -1,0 +1,5 @@
+- title: Process Boundary Example
+  description: Example of a process boundary (birth event)
+  snippets:
+    - language: json
+      ref: examples/process-boundary.json

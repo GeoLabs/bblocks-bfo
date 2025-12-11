@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Fiat Point",
+  "abstract": "BFO fiat point class",
+  "description": "This building block defines the BFO fiat point class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).\n\n(Elucidation) A fiat point is a zero-dimensional continuant fiat boundary that consists of a single point",
+  "version": "2020",
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.FiatPoint",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "context.jsonld",
+  "sourceLdContext": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/FiatPoint/context.jsonld",
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/FiatPoint/schema.yaml",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/FiatPoint/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "fiat boundary"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-01-01"
+}

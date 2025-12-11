@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Two-Dimensional Continuant Fiat Boundary",
+  "abstract": "BFO two-dimensional continuant fiat boundary class",
+  "description": "This building block defines the BFO two-dimensional continuant fiat boundary class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).\n\n",
+  "version": "2020",
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "context.jsonld",
+  "sourceLdContext": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld",
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/schema.yaml",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "fiat boundary"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-01-01"
+}

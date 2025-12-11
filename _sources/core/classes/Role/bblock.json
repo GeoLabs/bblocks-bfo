@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Role",
+  "name": "BFO Role",
+  "abstract": "A role is a realizable entity that exists because its bearer is in some special physical, social, or institutional set of circumstances",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Role",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "role",
+    "realizable-entity"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

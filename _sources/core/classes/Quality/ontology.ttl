@@ -1,0 +1,17 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+bfo:0000019 a owl:Class ;
+    rdfs:label "quality"@en ;
+    rdfs:subClassOf bfo:0000020 ;
+    dc:identifier "055-BFO" ;
+    skos:definition "(Elucidation) A quality is a specifically dependent continuant that, in contrast to roles and dispositions, does not require any further process in order to be realized"@en ;
+    skos:prefLabel "quality"@en ;
+    skos:example "The colour of a tomato"@en,
+                 "the ambient temperature of this portion of air"@en,
+                 "the length of the circumference of your waist"@en,
+                 "the shape of your nose"@en,
+                 "the mass of this piece of gold"@en .

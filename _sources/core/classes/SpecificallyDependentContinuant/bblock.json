@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
+  "name": "BFO SpecificallyDependent Continuant",
+  "abstract": "A continuant that inheres in or is borne by other entities",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - SpecificallyDependentContinuant",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "specifically-dependent-continuant",
+    "dependent-continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
+  "name": "BFO GenericDependent Continuant",
+  "abstract": "An entity that exists in virtue of the fact that there is at least one of what may be multiple copies",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - GenericDependentContinuant",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "generic-dependent-continuant",
+    "continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

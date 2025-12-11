@@ -1,0 +1,5 @@
+- title: Function Example
+  description: Example of a BFO Function
+  snippets:
+    - language: json
+      ref: examples/function.json

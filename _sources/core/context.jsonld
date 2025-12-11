@@ -1,0 +1,126 @@
+{
+  "@context": {
+    "type": {
+      "@id": "@type",
+      "@type": "@id"
+    },
+    "id": "@id",
+    "bfo": "http://purl.obolibrary.org/obo/BFO_",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dct": "http://purl.org/dc/terms/",
+    "oboInOwl": "http://www.geneontology.org/formats/oboInOwl#",
+    
+    "Entity": "bfo:0000001",
+    "Continuant": "bfo:0000002",
+    "Occurrent": "bfo:0000003",
+    "IndependentContinuant": "bfo:0000004",
+    "SpecificallyDependentContinuant": "bfo:0000020",
+    "GenericallyDependentContinuant": "bfo:0000031",
+    "MaterialEntity": "bfo:0000040",
+    "ImmaterialEntity": "bfo:0000141",
+    "Site": "bfo:0000029",
+    "SpatialRegion": "bfo:0000006",
+    "Quality": "bfo:0000019",
+    "RealizableEntity": "bfo:0000017",
+    "Role": "bfo:0000023",
+    "Disposition": "bfo:0000016",
+    "Function": "bfo:0000034",
+    "Process": "bfo:0000015",
+    "ProcessBoundary": "bfo:0000035",
+    "TemporalRegion": "bfo:0000008",
+    "SpatiotemporalRegion": "bfo:0000011",
+    "ZeroDimensionalTemporalRegion": "bfo:0000148",
+    "OneDimensionalTemporalRegion": "bfo:0000038",
+    "ZeroDimensionalSpatialRegion": "bfo:0000018",
+    "OneDimensionalSpatialRegion": "bfo:0000026",
+    "TwoDimensionalSpatialRegion": "bfo:0000009",
+    "ThreeDimensionalSpatialRegion": "bfo:0000028",
+    "Object": "bfo:0000030",
+    "ObjectAggregate": "bfo:0000027",
+    "FiatObjectPart": "bfo:0000024",
+    
+    "label": "rdfs:label",
+    "definition": "obo:IAO_0000115",
+    "elucidation": "obo:IAO_0000600",
+    "example": "obo:IAO_0000112",
+    "editor_note": "obo:IAO_0000116",
+    "alternative_term": "obo:IAO_0000118",
+    "has_part": {
+      "@id": "bfo:0000051",
+      "@type": "@id"
+    },
+    "part_of": {
+      "@id": "bfo:0000050",
+      "@type": "@id"
+    },
+    "exists_at": {
+      "@id": "bfo:0000108",
+      "@type": "@id"
+    },
+    "occurs_in": {
+      "@id": "bfo:0000066",
+      "@type": "@id"
+    },
+    "has_participant": {
+      "@id": "bfo:0000057",
+      "@type": "@id"
+    },
+    "participates_in": {
+      "@id": "bfo:0000056",
+      "@type": "@id"
+    },
+    "realizes": {
+      "@id": "bfo:0000055",
+      "@type": "@id"
+    },
+    "realized_in": {
+      "@id": "bfo:0000054",
+      "@type": "@id"
+    },
+    "has_quality": {
+      "@id": "bfo:0000086",
+      "@type": "@id"
+    },
+    "quality_of": {
+      "@id": "bfo:0000080",
+      "@type": "@id"
+    },
+    "has_role": {
+      "@id": "bfo:0000087",
+      "@type": "@id"
+    },
+    "role_of": {
+      "@id": "bfo:0000081",
+      "@type": "@id"
+    },
+    "has_function": {
+      "@id": "bfo:0000085",
+      "@type": "@id"
+    },
+    "function_of": {
+      "@id": "bfo:0000079",
+      "@type": "@id"
+    },
+    "has_disposition": {
+      "@id": "bfo:0000084",
+      "@type": "@id"
+    },
+    "disposition_of": {
+      "@id": "bfo:0000082",
+      "@type": "@id"
+    },
+    "located_in": {
+      "@id": "bfo:0000171",
+      "@type": "@id"
+    },
+    "location_of": {
+      "@id": "bfo:0000124",
+      "@type": "@id"
+    },
+    "@version": 1.1
+  }
+}

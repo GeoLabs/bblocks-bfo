@@ -1,0 +1,5 @@
+- title: TemporalRegion Example
+  description: Example of a BFO TemporalRegion
+  snippets:
+    - language: json
+      ref: examples/temporalregion.json

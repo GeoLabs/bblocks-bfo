@@ -1,0 +1,5 @@
+- title: Continuant Example
+  description: Example of a continuant entity (building)
+  snippets:
+    - language: json
+      ref: examples/continuant.json

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Relational Quality",
+  "abstract": "BFO relational quality class",
+  "description": "This building block defines the BFO relational quality class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).\n\nb is a relational quality =Def b is a quality & there exists c and d such that c and d are not identical & b specifically depends on c & b specifically depends on d",
+  "version": "2020",
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.RelationalQuality",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "context.jsonld",
+  "sourceLdContext": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/RelationalQuality/context.jsonld",
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/RelationalQuality/schema.yaml",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/RelationalQuality/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Quality"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-01-01"
+}

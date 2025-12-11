@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Temporal Interval",
+  "abstract": "BFO temporal interval class",
+  "description": "This building block defines the BFO temporal interval class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).\n\n(Elucidation) A temporal interval is a one-dimensional temporal region that is continuous, thus without gaps or breaks",
+  "version": "2020",
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.TemporalInterval",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "context.jsonld",
+  "sourceLdContext": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TemporalInterval/context.jsonld",
+  "sourceSchema": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TemporalInterval/schema.yaml",
+  "sourceFiles": "https://ogcincubator.github.io/bblocks-bfo/_sources/core/classes/TemporalInterval/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "temporal region"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-01-01"
+}

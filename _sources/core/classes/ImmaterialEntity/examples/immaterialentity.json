@@ -1,0 +1,5 @@
+{
+  "type": "ImmaterialEntity",
+  "id": "http://example.org/immaterialentity/001",
+  "label": "Example ImmaterialEntity"
+}

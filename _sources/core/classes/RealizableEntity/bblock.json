@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.RealizableEntity",
+  "name": "BFO Realizable Entity",
+  "abstract": "A specifically dependent continuant that can be realized in or during a process",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - RealizableEntity",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "realizable-entity",
+    "dependent-continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

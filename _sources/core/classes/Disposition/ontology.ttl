@@ -1,0 +1,15 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+bfo:0000016 a owl:Class ;
+    rdfs:label "disposition"@en ;
+    rdfs:subClassOf bfo:0000017 ;
+    dc:identifier "062-BFO" ;
+    skos:definition "(Elucidation) A disposition b is a realizable entity such that if b ceases to exist then its bearer is physically changed & there is some process which would be the realization of b"@en ;
+    skos:prefLabel "disposition"@en ;
+    skos:example "the disposition of a vase to break when dropped"@en,
+                 "the disposition of fish to die when taken out of water"@en,
+                 "the disposition of salt to dissolve in water"@en .

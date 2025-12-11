@@ -1,0 +1,6 @@
+{
+  "type": "Continuant",
+  "id": "http://example.org/continuant/building-001",
+  "label": "Example Building",
+  "exists_at": "http://example.org/time/2025"
+}

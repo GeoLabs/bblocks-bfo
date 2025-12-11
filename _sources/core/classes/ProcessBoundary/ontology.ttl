@@ -1,0 +1,15 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+bfo:0000035 a owl:Class ;
+    rdfs:label "process boundary"@en ;
+    rdfs:subClassOf bfo:0000003 ;
+    dc:identifier "084-BFO" ;
+    skos:definition "p is a process boundary =Def p is a temporal part of a process & p has no proper temporal parts"@en ;
+    skos:prefLabel "process boundary"@en ;
+    skos:example "The boundary between the 2nd and 3rd year of your life"@en,
+                 "the birth of an organism"@en,
+                 "the death of an organism"@en .

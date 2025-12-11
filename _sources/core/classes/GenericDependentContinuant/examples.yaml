@@ -1,0 +1,5 @@
+- title: GenericDependentContinuant Example
+  description: Example of a BFO GenericDependentContinuant
+  snippets:
+    - language: json
+      ref: examples/genericdependentcontinuant.json

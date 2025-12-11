@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
+  "name": "BFO Spatiotemporal Region",
+  "abstract": "A spatiotemporal region is an occurrent that is an occurrent part of spacetime",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Occurrent"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - SpatiotemporalRegion",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "spatiotemporal-region",
+    "occurrent"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

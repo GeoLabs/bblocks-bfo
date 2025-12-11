@@ -1,0 +1,14 @@
+$schema: http://json-schema.org/draft-07/schema#
+$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/OneDimensionalSpatialRegion
+title: One-Dimensional Spatial Region
+description: BFO one-dimensional spatial region (BFO_0000026)
+type: object
+properties:
+  id:
+    type: string
+    x-jsonld-id: '@id'
+  type:
+    const: onedimensionalspatialregion
+    x-jsonld-id: '@type'
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_

@@ -1,0 +1,5 @@
+- title: Simple Entity Example
+  description: Basic example of a BFO entity
+  snippets:
+    - language: json
+      ref: examples/entity.json

@@ -1,0 +1,5 @@
+- title: Site Example
+  description: Example of a BFO Site
+  snippets:
+    - language: json
+      ref: examples/site.json

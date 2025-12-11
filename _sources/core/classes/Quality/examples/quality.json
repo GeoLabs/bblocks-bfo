@@ -1,0 +1,6 @@
+{
+  "type": "Quality",
+  "id": "http://example.org/quality/color-001",
+  "label": "red color",
+  "quality_of": "http://example.org/object/tomato-001"
+}

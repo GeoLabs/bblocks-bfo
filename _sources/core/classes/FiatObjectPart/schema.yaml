@@ -1,0 +1,14 @@
+$schema: http://json-schema.org/draft-07/schema#
+$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/FiatObjectPart
+title: Fiat Object Part
+description: BFO fiat object part (BFO_0000024)
+type: object
+properties:
+  id:
+    type: string
+    x-jsonld-id: '@id'
+  type:
+    const: fiatobjectpart
+    x-jsonld-id: '@type'
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_

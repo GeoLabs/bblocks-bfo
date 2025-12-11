@@ -1,0 +1,17 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+bfo:0000002 a owl:Class ;
+    rdfs:label "continuant"@en ;
+    rdfs:subClassOf bfo:0000001 ;
+    dc:identifier "008-BFO" ;
+    skos:definition "(Elucidation) A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity"@en ;
+    skos:prefLabel "continuant"@en ;
+    skos:example "A human being"@en,
+                 "a tennis ball"@en,
+                 "a cave"@en,
+                 "a region of space"@en,
+                 "someone's temperature"@en .

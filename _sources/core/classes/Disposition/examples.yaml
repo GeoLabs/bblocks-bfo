@@ -1,0 +1,5 @@
+- title: Disposition Example
+  description: Example of a BFO Disposition
+  snippets:
+    - language: json
+      ref: examples/disposition.json

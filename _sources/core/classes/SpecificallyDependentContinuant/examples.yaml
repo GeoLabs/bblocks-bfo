@@ -1,0 +1,5 @@
+- title: SpecificallyDependentContinuant Example
+  description: Example of a BFO SpecificallyDependentContinuant
+  snippets:
+    - language: json
+      ref: examples/specificallydependentcontinuant.json

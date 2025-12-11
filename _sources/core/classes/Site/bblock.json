@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Site",
+  "name": "BFO Site",
+  "abstract": "A three-dimensional immaterial entity whose boundaries are determined by a material entity",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ImmaterialEntity"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Site",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "site",
+    "immaterial-entity"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

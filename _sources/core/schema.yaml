@@ -1,0 +1,235 @@
+$schema: https://json-schema.org/draft-07/schema#
+description: Basic Formal Ontology (BFO) 2020 schema - ISO/IEC 21838-2:2020
+$defs:
+  Entity:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Entity
+      id:
+        type: string
+        format: uri
+      label:
+        type: string
+        description: Human-readable label
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+    required:
+      - type
+  
+  Continuant:
+    type: object
+    properties:
+      type:
+        type: string
+        enum:
+          - Continuant
+          - IndependentContinuant
+          - SpecificallyDependentContinuant
+          - GenericallyDependentContinuant
+          - MaterialEntity
+          - ImmaterialEntity
+          - Site
+          - Quality
+          - RealizableEntity
+          - Role
+          - Disposition
+          - Function
+      id:
+        type: string
+        format: uri
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      exists_at:
+        type: string
+        format: uri
+        description: Temporal region at which the continuant exists
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000108
+        x-jsonld-type: "@id"
+    required:
+      - type
+  
+  MaterialEntity:
+    type: object
+    properties:
+      type:
+        type: string
+        const: MaterialEntity
+      id:
+        type: string
+        format: uri
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      has_quality:
+        oneOf:
+          - type: object
+          - type: array
+            items:
+              type: object
+        description: Quality inhering in this entity
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000086
+        x-jsonld-type: "@id"
+      has_role:
+        oneOf:
+          - type: object
+          - type: array
+            items:
+              type: object
+        description: Role inhering in this entity
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000087
+        x-jsonld-type: "@id"
+      has_disposition:
+        oneOf:
+          - type: object
+          - type: array
+            items:
+              type: object
+        description: Disposition inhering in this entity
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000084
+        x-jsonld-type: "@id"
+      participates_in:
+        oneOf:
+          - type: object
+          - type: array
+            items:
+              type: object
+        description: Process in which this entity participates
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000056
+        x-jsonld-type: "@id"
+      located_in:
+        type: string
+        format: uri
+        description: Spatial region where this entity is located
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000171
+        x-jsonld-type: "@id"
+    required:
+      - type
+  
+  Occurrent:
+    type: object
+    properties:
+      type:
+        type: string
+        enum:
+          - Occurrent
+          - Process
+          - ProcessBoundary
+          - TemporalRegion
+          - SpatiotemporalRegion
+      id:
+        type: string
+        format: uri
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+    required:
+      - type
+  
+  Process:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Process
+      id:
+        type: string
+        format: uri
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      has_participant:
+        oneOf:
+          - type: object
+          - type: array
+            items:
+              type: object
+        description: Continuant participating in this process
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000057
+        x-jsonld-type: "@id"
+      realizes:
+        oneOf:
+          - type: object
+          - type: array
+            items:
+              type: object
+        description: Realizable entity realized in this process
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000055
+        x-jsonld-type: "@id"
+      occurs_in:
+        type: string
+        format: uri
+        description: Material or immaterial entity in which this process occurs
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000066
+        x-jsonld-type: "@id"
+      exists_at:
+        type: string
+        format: uri
+        description: Temporal region at which this process exists
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000108
+        x-jsonld-type: "@id"
+    required:
+      - type
+  
+  Quality:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Quality
+      id:
+        type: string
+        format: uri
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      quality_of:
+        type: string
+        format: uri
+        description: Entity in which this quality inheres
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000080
+        x-jsonld-type: "@id"
+    required:
+      - type
+  
+  Role:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Role
+      id:
+        type: string
+        format: uri
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      role_of:
+        type: string
+        format: uri
+        description: Entity that bears this role
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000081
+        x-jsonld-type: "@id"
+      realized_in:
+        type: string
+        format: uri
+        description: Process in which this role is realized
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000054
+        x-jsonld-type: "@id"
+    required:
+      - type
+
+anyOf:
+  - $ref: '#/$defs/Entity'
+  - $ref: '#/$defs/Continuant'
+  - $ref: '#/$defs/MaterialEntity'
+  - $ref: '#/$defs/Occurrent'
+  - $ref: '#/$defs/Process'
+  - $ref: '#/$defs/Quality'
+  - $ref: '#/$defs/Role'
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_
+  obo: http://purl.obolibrary.org/obo/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  skos: http://www.w3.org/2004/02/skos/core#

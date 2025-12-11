@@ -1,0 +1,14 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000202 a owl:Class ;
+  rdfs:label "temporal interval" ;
+  dc:identifier "202-BFO" ;
+  skos:prefLabel "temporal interval" ;
+  skos:definition "(Elucidation) A temporal interval is a one-dimensional temporal region that is continuous, thus without gaps or breaks" ;
+  skos:example "The year 2018." ;
+  rdfs:subClassOf bfo:0000038 .

@@ -1,0 +1,13 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000026 a owl:Class ;
+  rdfs:label "one-dimensional spatial region" ;
+  dc:identifier "026-BFO" ;
+  skos:prefLabel "one-dimensional spatial region" ;
+  skos:definition "" ;
+  rdfs:subClassOf bfo:0000006 .

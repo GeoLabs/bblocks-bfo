@@ -1,0 +1,5 @@
+- title: SpatiotemporalRegion Example
+  description: Example of a BFO SpatiotemporalRegion
+  snippets:
+    - language: json
+      ref: examples/spatiotemporalregion.json

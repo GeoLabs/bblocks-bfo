@@ -1,0 +1,29 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Disposition",
+  "name": "BFO Disposition",
+  "abstract": "A realizable entity that essentially causes a specific process or transformation",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.RealizableEntity"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Disposition",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "disposition",
+    "realizable-entity"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

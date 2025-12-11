@@ -1,0 +1,10 @@
+- title: Material Entity Example
+  description: Example of a material entity (human organism) with qualities and roles
+  snippets:
+    - language: json
+      ref: examples/material-entity.json
+- title: Process Example
+  description: Example of a manufacturing process with participants and temporal/spatial location
+  snippets:
+    - language: json
+      ref: examples/process.json

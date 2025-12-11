@@ -1,0 +1,14 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+bfo:0000008 a owl:Class ;
+    rdfs:label "temporal region"@en ;
+    rdfs:subClassOf bfo:0000003 ;
+    dc:identifier "100-BFO" ;
+    skos:definition "(Elucidation) A temporal region is an occurrent over which processes can unfold"@en ;
+    skos:prefLabel "temporal region"@en ;
+    skos:example "the temporal region during which the Second World War took place"@en,
+                 "the first year of your life"@en .

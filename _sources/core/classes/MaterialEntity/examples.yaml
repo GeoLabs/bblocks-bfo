@@ -1,0 +1,5 @@
+- title: Material Entity Example
+  description: Example of a material entity (person) with qualities and roles
+  snippets:
+    - language: json
+      ref: examples/material-entity.json

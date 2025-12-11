@@ -1,0 +1,28 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Continuant",
+  "name": "BFO Continuant",
+  "abstract": "A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Entity"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Continuant",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

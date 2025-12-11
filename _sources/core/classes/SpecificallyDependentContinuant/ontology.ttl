@@ -1,0 +1,15 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+bfo:0000020 a owl:Class ;
+    rdfs:label "specifically dependent continuant"@en ;
+    rdfs:subClassOf bfo:0000002 ;
+    dc:identifier "050-BFO" ;
+    skos:definition "b is a specifically dependent continuant =Def b is a continuant & there is some independent continuant c which is not a spatial region such that b specifically depends on c"@en ;
+    skos:prefLabel "specifically dependent continuant"@en ;
+    skos:example "the mass of this tomato"@en,
+                 "the pink colour of a medium rare piece of grilled meat"@en,
+                 "John's love for Mary"@en .

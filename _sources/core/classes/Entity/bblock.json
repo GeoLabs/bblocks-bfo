@@ -1,0 +1,26 @@
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Entity",
+  "name": "BFO Entity",
+  "abstract": "An entity is anything that exists or has existed or will exist",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "sources": [
+    {
+      "title": "BFO 2020 - Entity",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "entity",
+    "top-level"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": []
+}

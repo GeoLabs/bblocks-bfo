@@ -1,0 +1,83 @@
+{
+  "name": "Basic Formal Ontology - Core",
+  "abstract": "BFO Core Ontology (ISO/IEC 21838-2:2020) - A top-level ontology providing classes and relations common to all areas of scientific investigation.",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2024-02-07",
+  "itemIdentifier": "ogc.bbr.bfo.core",
+  "sources": [
+    {
+      "title": "BFO 2020 GitHub Repository",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    },
+    {
+      "title": "ISO/IEC 21838-2:2020 - Information technology — Top-level ontologies (TLO) — Part 2: Basic Formal Ontology (BFO)",
+      "link": "https://www.iso.org/standard/74572.html"
+    },
+    {
+      "title": "Building Ontologies with Basic Formal Ontology",
+      "link": "https://mitpress.mit.edu/9780262527811/building-ontologies-with-basic-formal-ontology/"
+    },
+    {
+      "title": "BFO Documentation",
+      "link": "https://basic-formal-ontology.org/bfo-2020.html"
+    }
+  ],
+  "maturity": "stable",
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "top-level",
+    "iso-standard",
+    "continuant",
+    "occurrent",
+    "process",
+    "entity"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.skos.concept",
+    "ogc.bbr.bfo.core.classes.Entity",
+    "ogc.bbr.bfo.core.classes.Continuant",
+    "ogc.bbr.bfo.core.classes.Occurrent",
+    "ogc.bbr.bfo.core.classes.IndependentContinuant",
+    "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
+    "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
+    "ogc.bbr.bfo.core.classes.MaterialEntity",
+    "ogc.bbr.bfo.core.classes.ImmaterialEntity",
+    "ogc.bbr.bfo.core.classes.Site",
+    "ogc.bbr.bfo.core.classes.Quality",
+    "ogc.bbr.bfo.core.classes.RealizableEntity",
+    "ogc.bbr.bfo.core.classes.Role",
+    "ogc.bbr.bfo.core.classes.Disposition",
+    "ogc.bbr.bfo.core.classes.Function",
+    "ogc.bbr.bfo.core.classes.Process",
+    "ogc.bbr.bfo.core.classes.ProcessBoundary",
+    "ogc.bbr.bfo.core.classes.SpatialRegion",
+    "ogc.bbr.bfo.core.classes.TemporalRegion",
+    "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
+    "ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.Object",
+    "ogc.bbr.bfo.core.classes.FiatObjectPart",
+    "ogc.bbr.bfo.core.classes.ObjectAggregate",
+    "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary",
+    "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
+    "ogc.bbr.bfo.core.classes.FiatSurface",
+    "ogc.bbr.bfo.core.classes.FiatPoint",
+    "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion",
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
+    "ogc.bbr.bfo.core.classes.TemporalInterval",
+    "ogc.bbr.bfo.core.classes.TemporalInstant",
+    "ogc.bbr.bfo.core.classes.RelationalQuality",
+    "ogc.bbr.bfo.core.classes.History"
+  ],
+  "highlighted": true
+}
