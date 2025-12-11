@@ -1,0 +1,66 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.TemporalInstant",
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Temporal Instant",
+  "abstract": "BFO temporal instant class",
+  "description": "# Temporal Instant\n\n## Description\n\n(Elucidation) A temporal instant is a zero-dimensional temporal region that has no proper temporal part\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000203\n- **Identifier**: 203-BFO\n- **Label**: temporal instant\n- **SubClass Of**: BFO_0000148\n\n## Examples\n\n- The millennium\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000203](http://purl.obolibrary.org/obo/BFO_0000203)\n",
+  "version": "2020",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/context.jsonld",
+  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInstant/context.jsonld",
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInstant/schema.yaml",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInstant/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "temporal region"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-12-11",
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.json"
+  },
+  "rdfData": [],
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TemporalInstant/",
+  "examples": [
+    {
+      "title": "Simple TemporalInstant Example",
+      "description": "Basic example of a BFO temporalinstant",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/example1.json",
+          "code": "{\n  \"id\": \"http://example.org/temporalinstant/1\",\n  \"type\": \"temporalinstant\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInstant/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/context.jsonld\",\n  \"id\": \"http://example.org/temporalinstant/1\",\n  \"type\": \"temporalinstant\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInstant/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "\n<http://example.org/temporalinstant/1> a <file:///github/workspace/temporalinstant> .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInstant/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: http://json-schema.org/draft-07/schema#\n$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/TemporalInstant\ntitle: Temporal Instant\ndescription: BFO temporal instant (BFO_0000203)\ntype: object\nproperties:\n  id:\n    type: string\n    x-jsonld-id: '@id'\n  type:\n    const: temporalinstant\n    x-jsonld-id: '@type'\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/TemporalInstant"
+}

@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Site",
+  "name": "BFO Site",
+  "abstract": "A three-dimensional immaterial entity whose boundaries are determined by a material entity",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ImmaterialEntity"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Site",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "site",
+    "immaterial-entity"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Site/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Site/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Site/",
+  "description": "# Site\n\n## Description\n\nBFO Site\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000029\n- **Identifier**: 034-BFO\n- **Label**: Site\n- **SubClass Of**: BFO_0000141\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000029](http://purl.obolibrary.org/obo/BFO_0000029)\n",
+  "examples": [
+    {
+      "title": "Site Example",
+      "description": "Example of a BFO Site",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/site.json",
+          "code": "{\n  \"type\": \"Site\",\n  \"id\": \"http://example.org/site/001\",\n  \"label\": \"Example Site\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Site/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/context.jsonld\",\n  \"type\": \"Site\",\n  \"id\": \"http://example.org/site/001\",\n  \"label\": \"Example Site\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Site/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/site/001> a <file:///github/workspace/Site> ;\n    rdfs:label \"Example Site\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Site/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO Site - site\ntype: object\nproperties:\n  type:\n    type: string\n    const: Site\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/Site"
+}

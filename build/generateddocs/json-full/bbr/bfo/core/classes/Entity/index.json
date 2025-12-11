@@ -1,0 +1,68 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Entity",
+  "name": "BFO Entity",
+  "abstract": "An entity is anything that exists or has existed or will exist",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "sources": [
+    {
+      "title": "BFO 2020 - Entity",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "entity",
+    "top-level"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Entity/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Entity/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Entity/",
+  "description": "# Entity\n\n## Description\n\n(Elucidation) An entity is anything that exists or has existed or will exist\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000001\n- **Identifier**: 001-BFO\n- **Label**: entity\n\n## Examples\n\n- Julius Caesar; the Second World War; your body mass index; Verdi's Requiem\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000001](http://purl.obolibrary.org/obo/BFO_0000001)\n",
+  "examples": [
+    {
+      "title": "Simple Entity Example",
+      "description": "Basic example of a BFO entity",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/entity.json",
+          "code": "{\n  \"type\": \"Entity\",\n  \"id\": \"http://example.org/entity/001\",\n  \"label\": \"Example Entity\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Entity/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld\",\n  \"type\": \"Entity\",\n  \"id\": \"http://example.org/entity/001\",\n  \"label\": \"Example Entity\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Entity/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/entity/001> a <file:///github/workspace/Entity> ;\n    rdfs:label \"Example Entity\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Entity/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO Entity - the root class of all BFO entities\ntype: object\nproperties:\n  type:\n    type: string\n    const: Entity\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    description: Human-readable label for the entity\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n  skos: http://www.w3.org/2004/02/skos/core#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/Entity"
+}

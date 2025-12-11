@@ -1,0 +1,26 @@
+{
+  "@context": {
+    "type": "@type",
+    "id": "@id",
+    "label": "rdfs:label",
+    "has_quality": {
+      "@id": "bfo:0000086",
+      "@type": "@id"
+    },
+    "has_role": {
+      "@id": "bfo:0000087",
+      "@type": "@id"
+    },
+    "participates_in": {
+      "@id": "bfo:0000056",
+      "@type": "@id"
+    },
+    "located_in": {
+      "@id": "bfo:0000171",
+      "@type": "@id"
+    },
+    "bfo": "http://purl.obolibrary.org/obo/BFO_",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "@version": 1.1
+  }
+}

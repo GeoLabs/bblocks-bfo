@@ -1,0 +1,14 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000147 a owl:Class ;
+    rdfs:label "fiat point" ;
+    dc:identifier "147-BFO" ;
+    rdfs:subClassOf bfo:0000140 ;
+    skos:definition "(Elucidation) A fiat point is a zero-dimensional continuant fiat boundary that consists of a single point" ;
+    skos:example "The geographic North Pole; the quadripoint where the boundaries of Colorado, Utah, New Mexico and Arizona meet; the point of origin of some spatial coordinate system" ;
+    skos:prefLabel "fiat point" .
+

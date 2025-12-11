@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Disposition",
+  "name": "BFO Disposition",
+  "abstract": "A realizable entity that essentially causes a specific process or transformation",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.RealizableEntity"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Disposition",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "disposition",
+    "realizable-entity"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Disposition/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Disposition/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Disposition/",
+  "description": "# Disposition\n\n## Description\n\n(Elucidation) A disposition b is a realizable entity such that if b ceases to exist then its bearer is physically changed & b's realization occurs when and because this bearer is in some special physical circumstances & this realization occurs in virtue of the bearer's physical make-up\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000016\n- **Identifier**: 062-BFO\n- **Label**: disposition\n- **SubClass Of**: BFO_0000017\n\n## Examples\n\n- An atom of element X has the disposition to decay to an atom of element Y\n- the cell wall is disposed to transport cellular material through endocytosis and exocytosis\n- certain people have a predisposition to colon cancer\n- children are innately disposed to categorize objects in certain ways\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000016](http://purl.obolibrary.org/obo/BFO_0000016)\n",
+  "examples": [
+    {
+      "title": "Disposition Example",
+      "description": "Example of a BFO Disposition",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/disposition.json",
+          "code": "{\n  \"type\": \"Disposition\",\n  \"id\": \"http://example.org/disposition/001\",\n  \"label\": \"Example Disposition\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Disposition/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld\",\n  \"type\": \"Disposition\",\n  \"id\": \"http://example.org/disposition/001\",\n  \"label\": \"Example Disposition\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Disposition/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/disposition/001> a <file:///github/workspace/Disposition> ;\n    rdfs:label \"Example Disposition\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Disposition/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO Disposition - disposition\ntype: object\nproperties:\n  type:\n    type: string\n    const: Disposition\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/Disposition"
+}

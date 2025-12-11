@@ -1,0 +1,16 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000141 a owl:Class ;
+    rdfs:label "immaterial entity"@en ;
+    dc:identifier "028-BFO" ;
+    rdfs:subClassOf bfo:0000004 ;
+    skos:definition "b is an immaterial entity =Def b is an independent continuant which is such that there is no time t when it has a material entity as continuant part"@en ;
+    skos:example "a cave"@en,
+        "a hole in a piece of cheese"@en,
+        "a spatial region"@en ;
+    skos:prefLabel "immaterial entity"@en .
+

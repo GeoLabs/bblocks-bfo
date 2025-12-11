@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Process",
+  "name": "BFO Process",
+  "abstract": "A process is an occurrent that has temporal proper parts and depends on some material entity",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Occurrent"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Process",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "process",
+    "occurrent"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Process/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Process/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Process/",
+  "description": "# Process\n\n## Description\n\nA process is an occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t.\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000015\n- **Identifier**: 015-BFO\n- **Label**: process\n- **SubClass Of**: BFO_0000003\n\n## Examples\n\n- a process of cell division\n- a beating of the heart\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000015](http://purl.obolibrary.org/obo/BFO_0000015)\n",
+  "examples": [
+    {
+      "title": "Process Example",
+      "description": "Example of a manufacturing process with participants",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/process.json",
+          "code": "{\n  \"type\": \"Process\",\n  \"id\": \"http://example.org/process/manufacturing-001\",\n  \"label\": \"Manufacturing Process\",\n  \"has_participant\": [\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/machine/cnc-001\",\n      \"label\": \"CNC Machine\"\n    }\n  ],\n  \"occurs_in\": \"http://example.org/site/factory-001\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Process/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/context.jsonld\",\n  \"type\": \"Process\",\n  \"id\": \"http://example.org/process/manufacturing-001\",\n  \"label\": \"Manufacturing Process\",\n  \"has_participant\": [\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/machine/cnc-001\",\n      \"label\": \"CNC Machine\"\n    }\n  ],\n  \"occurs_in\": \"http://example.org/site/factory-001\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Process/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix ns1: <http://purl.obolibrary.org/obo/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/process/manufacturing-001> a <file:///github/workspace/Process> ;\n    rdfs:label \"Manufacturing Process\" ;\n    ns1:BFO_0000057 <http://example.org/machine/cnc-001> ;\n    ns1:BFO_0000066 <http://example.org/site/factory-001> .\n\n<http://example.org/machine/cnc-001> a <file:///github/workspace/MaterialEntity> ;\n    rdfs:label \"CNC Machine\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Process/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO Process - an occurrent that unfolds through time\ntype: object\nproperties:\n  type:\n    type: string\n    const: Process\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n  has_participant:\n    oneOf:\n    - type: object\n    - type: array\n      items:\n        type: object\n    description: Continuant participating in this process\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000057\n    x-jsonld-type: '@id'\n  realizes:\n    oneOf:\n    - type: object\n    - type: array\n      items:\n        type: object\n    description: Realizable entity realized in this process\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000055\n    x-jsonld-type: '@id'\n  occurs_in:\n    type: string\n    format: uri\n    description: Material or immaterial entity in which this process occurs\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000066\n    x-jsonld-type: '@id'\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/Process"
+}

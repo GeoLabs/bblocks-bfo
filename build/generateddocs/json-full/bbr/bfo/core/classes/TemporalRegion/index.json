@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.TemporalRegion",
+  "name": "BFO Temporal Region",
+  "abstract": "A temporal region is an occurrent over which processes can unfold",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Occurrent"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - TemporalRegion",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "temporal-region",
+    "occurrent"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalRegion/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalRegion/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TemporalRegion/",
+  "description": "# Temporal Region\n\n## Description\n\n(Elucidation) A temporal region is an occurrent over which processes can unfold\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000008\n- **Identifier**: 100-BFO\n- **Label**: temporal region\n- **SubClass Of**: BFO_0000003\n\n## Examples\n\n- As for zero-dimensional temporal region and one-dimensional temporal region\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000008](http://purl.obolibrary.org/obo/BFO_0000008)\n",
+  "examples": [
+    {
+      "title": "TemporalRegion Example",
+      "description": "Example of a BFO TemporalRegion",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/temporalregion.json",
+          "code": "{\n  \"type\": \"TemporalRegion\",\n  \"id\": \"http://example.org/temporalregion/001\",\n  \"label\": \"Example TemporalRegion\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalRegion/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/context.jsonld\",\n  \"type\": \"TemporalRegion\",\n  \"id\": \"http://example.org/temporalregion/001\",\n  \"label\": \"Example TemporalRegion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalRegion/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/temporalregion/001> a <file:///github/workspace/TemporalRegion> ;\n    rdfs:label \"Example TemporalRegion\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalRegion/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO TemporalRegion - temporal region\ntype: object\nproperties:\n  type:\n    type: string\n    const: TemporalRegion\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/TemporalRegion"
+}

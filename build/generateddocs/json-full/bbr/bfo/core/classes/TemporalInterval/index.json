@@ -1,0 +1,66 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.TemporalInterval",
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Temporal Interval",
+  "abstract": "BFO temporal interval class",
+  "description": "# Temporal Interval\n\n## Description\n\n(Elucidation) A temporal interval is a one-dimensional temporal region that is continuous, thus without gaps or breaks\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000202\n- **Identifier**: 202-BFO\n- **Label**: temporal interval\n- **SubClass Of**: BFO_0000038\n\n## Examples\n\n- The year 2018.\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000202](http://purl.obolibrary.org/obo/BFO_0000202)\n",
+  "version": "2020",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/context.jsonld",
+  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInterval/context.jsonld",
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInterval/schema.yaml",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInterval/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "temporal region"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-12-11",
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.json"
+  },
+  "rdfData": [],
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TemporalInterval/",
+  "examples": [
+    {
+      "title": "Simple TemporalInterval Example",
+      "description": "Basic example of a BFO temporalinterval",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/example1.json",
+          "code": "{\n  \"id\": \"http://example.org/temporalinterval/1\",\n  \"type\": \"temporalinterval\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInterval/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/context.jsonld\",\n  \"id\": \"http://example.org/temporalinterval/1\",\n  \"type\": \"temporalinterval\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInterval/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "\n<http://example.org/temporalinterval/1> a <file:///github/workspace/temporalinterval> .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInterval/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: http://json-schema.org/draft-07/schema#\n$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/TemporalInterval\ntitle: Temporal Interval\ndescription: BFO temporal interval (BFO_0000202)\ntype: object\nproperties:\n  id:\n    type: string\n    x-jsonld-id: '@id'\n  type:\n    const: temporalinterval\n    x-jsonld-id: '@type'\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/TemporalInterval"
+}

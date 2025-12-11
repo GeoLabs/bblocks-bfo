@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld",
+  "type": "Process",
+  "id": "http://example.org/process/manufacturing-001",
+  "label": "Manufacturing Process",
+  "definition": "A process of manufacturing a mechanical component",
+  "has_participant": [
+    {
+      "type": "MaterialEntity",
+      "id": "http://example.org/object/machine-001",
+      "label": "CNC Machine"
+    },
+    {
+      "type": "MaterialEntity",
+      "id": "http://example.org/object/operator-001",
+      "label": "Machine Operator"
+    }
+  ],
+  "occurs_in": {
+    "type": "Site",
+    "id": "http://example.org/site/factory-floor-001",
+    "label": "Factory Floor Area A"
+  },
+  "exists_at": {
+    "type": "TemporalRegion",
+    "id": "http://example.org/time/interval-001",
+    "label": "2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z"
+  }
+}

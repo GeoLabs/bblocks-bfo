@@ -1,0 +1,14 @@
+$schema: http://json-schema.org/draft-07/schema#
+$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/ZeroDimensionalTemporalRegion
+title: Zero-Dimensional Temporal Region
+description: BFO zero-dimensional temporal region (BFO_0000148)
+type: object
+properties:
+  id:
+    type: string
+    x-jsonld-id: '@id'
+  type:
+    const: zerodimensionaltemporalregion
+    x-jsonld-id: '@type'
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_

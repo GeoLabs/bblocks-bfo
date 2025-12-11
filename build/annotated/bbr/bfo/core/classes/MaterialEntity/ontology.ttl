@@ -1,0 +1,18 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000040 a owl:Class ;
+    rdfs:label "material entity"@en ;
+    dc:identifier "024-BFO" ;
+    rdfs:subClassOf bfo:0000004 ;
+    skos:definition "(Elucidation) A material entity is an independent continuant that has some portion of matter as proper or improper continuant part"@en ;
+    skos:example "a cell"@en,
+        "a human being"@en,
+        "an organism"@en,
+        "the planet earth"@en,
+        "this aggregate of molecules"@en ;
+    skos:prefLabel "material entity"@en .
+

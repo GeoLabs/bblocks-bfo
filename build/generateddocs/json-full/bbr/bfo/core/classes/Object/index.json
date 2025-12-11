@@ -1,0 +1,66 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.Object",
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Object",
+  "abstract": "BFO object class",
+  "description": "# Object\n\n## Description\n\n(Elucidation) An object is a material entity which manifests causal unity & is of a type instances of which are maximal relative to the sort of causal unity manifested\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000030\n- **Identifier**: 030-BFO\n- **Label**: object\n- **SubClass Of**: BFO_0000040\n\n## Examples\n\n- An organism; a fish tank; a planet; a laptop; a valve; a block of marble; an ice cube\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000030](http://purl.obolibrary.org/obo/BFO_0000030)\n",
+  "version": "2020",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/context.jsonld",
+  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/context.jsonld",
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/schema.yaml",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "material entity"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.MaterialEntity"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-12-11",
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.json"
+  },
+  "rdfData": [],
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Object/",
+  "examples": [
+    {
+      "title": "Simple Object Example",
+      "description": "Basic example of a BFO object",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/example1.json",
+          "code": "{\n  \"id\": \"http://example.org/object/1\",\n  \"type\": \"object\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Object/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/context.jsonld\",\n  \"id\": \"http://example.org/object/1\",\n  \"type\": \"object\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Object/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "\n<http://example.org/object/1> a <file:///github/workspace/object> .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Object/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: http://json-schema.org/draft-07/schema#\n$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/Object\ntitle: Object\ndescription: BFO object (BFO_0000030)\ntype: object\nproperties:\n  id:\n    type: string\n    x-jsonld-id: '@id'\n  type:\n    const: object\n    x-jsonld-id: '@type'\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/Object"
+}

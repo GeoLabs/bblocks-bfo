@@ -1,0 +1,66 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Zero-Dimensional Spatial Region",
+  "abstract": "BFO zero-dimensional spatial region class",
+  "description": "# Zero-Dimensional Spatial Region\n\n## Description\n\n(Elucidation) A zero-dimensional spatial region is one or a collection of more than one spatially disjoint points in space\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000018\n- **Identifier**: 018-BFO\n- **Label**: zero-dimensional spatial region\n- **SubClass Of**: BFO_0000006\n\n## Examples\n\n- The spatial region occupied at some time instant by the North Pole\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000018](http://purl.obolibrary.org/obo/BFO_0000018)\n",
+  "version": "2020",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/context.jsonld",
+  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalSpatialRegion/context.jsonld",
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalSpatialRegion/schema.yaml",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalSpatialRegion/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "spatial region"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.SpatialRegion"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-12-11",
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.json"
+  },
+  "rdfData": [],
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/",
+  "examples": [
+    {
+      "title": "Simple ZeroDimensionalSpatialRegion Example",
+      "description": "Basic example of a BFO zerodimensionalspatialregion",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/example1.json",
+          "code": "{\n  \"id\": \"http://example.org/zerodimensionalspatialregion/1\",\n  \"type\": \"zerodimensionalspatialregion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/context.jsonld\",\n  \"id\": \"http://example.org/zerodimensionalspatialregion/1\",\n  \"type\": \"zerodimensionalspatialregion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "\n<http://example.org/zerodimensionalspatialregion/1> a <file:///github/workspace/zerodimensionalspatialregion> .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: http://json-schema.org/draft-07/schema#\n$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/ZeroDimensionalSpatialRegion\ntitle: Zero-Dimensional Spatial Region\ndescription: BFO zero-dimensional spatial region (BFO_0000018)\ntype: object\nproperties:\n  id:\n    type: string\n    x-jsonld-id: '@id'\n  type:\n    const: zerodimensionalspatialregion\n    x-jsonld-id: '@type'\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/ZeroDimensionalSpatialRegion"
+}

@@ -1,0 +1,305 @@
+$schema: https://json-schema.org/draft-07/schema#
+description: Basic Formal Ontology (BFO) 2020 schema - ISO/IEC 21838-2:2020
+$defs:
+  Entity:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Entity
+        x-jsonld-id: '@type'
+        x-jsonld-type: '@id'
+      id:
+        type: string
+        format: uri
+        x-jsonld-id: '@id'
+      label:
+        type: string
+        description: Human-readable label
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+    required:
+    - type
+  Continuant:
+    type: object
+    properties:
+      type:
+        type: string
+        enum:
+        - Continuant
+        - IndependentContinuant
+        - SpecificallyDependentContinuant
+        - GenericallyDependentContinuant
+        - MaterialEntity
+        - ImmaterialEntity
+        - Site
+        - Quality
+        - RealizableEntity
+        - Role
+        - Disposition
+        - Function
+        x-jsonld-id: '@type'
+        x-jsonld-type: '@id'
+      id:
+        type: string
+        format: uri
+        x-jsonld-id: '@id'
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      exists_at:
+        type: string
+        format: uri
+        description: Temporal region at which the continuant exists
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000108
+        x-jsonld-type: '@id'
+    required:
+    - type
+  MaterialEntity:
+    type: object
+    properties:
+      type:
+        type: string
+        const: MaterialEntity
+        x-jsonld-id: '@type'
+        x-jsonld-type: '@id'
+      id:
+        type: string
+        format: uri
+        x-jsonld-id: '@id'
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      has_quality:
+        oneOf:
+        - type: object
+        - type: array
+          items:
+            type: object
+        description: Quality inhering in this entity
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000086
+        x-jsonld-type: '@id'
+      has_role:
+        oneOf:
+        - type: object
+        - type: array
+          items:
+            type: object
+        description: Role inhering in this entity
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000087
+        x-jsonld-type: '@id'
+      has_disposition:
+        oneOf:
+        - type: object
+        - type: array
+          items:
+            type: object
+        description: Disposition inhering in this entity
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000084
+        x-jsonld-type: '@id'
+      participates_in:
+        oneOf:
+        - type: object
+        - type: array
+          items:
+            type: object
+        description: Process in which this entity participates
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000056
+        x-jsonld-type: '@id'
+      located_in:
+        type: string
+        format: uri
+        description: Spatial region where this entity is located
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000171
+        x-jsonld-type: '@id'
+    required:
+    - type
+  Occurrent:
+    type: object
+    properties:
+      type:
+        type: string
+        enum:
+        - Occurrent
+        - Process
+        - ProcessBoundary
+        - TemporalRegion
+        - SpatiotemporalRegion
+        x-jsonld-id: '@type'
+        x-jsonld-type: '@id'
+      id:
+        type: string
+        format: uri
+        x-jsonld-id: '@id'
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+    required:
+    - type
+  Process:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Process
+        x-jsonld-id: '@type'
+        x-jsonld-type: '@id'
+      id:
+        type: string
+        format: uri
+        x-jsonld-id: '@id'
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      has_participant:
+        oneOf:
+        - type: object
+        - type: array
+          items:
+            type: object
+        description: Continuant participating in this process
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000057
+        x-jsonld-type: '@id'
+      realizes:
+        oneOf:
+        - type: object
+        - type: array
+          items:
+            type: object
+        description: Realizable entity realized in this process
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000055
+        x-jsonld-type: '@id'
+      occurs_in:
+        type: string
+        format: uri
+        description: Material or immaterial entity in which this process occurs
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000066
+        x-jsonld-type: '@id'
+      exists_at:
+        type: string
+        format: uri
+        description: Temporal region at which this process exists
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000108
+        x-jsonld-type: '@id'
+    required:
+    - type
+  Quality:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Quality
+        x-jsonld-id: '@type'
+        x-jsonld-type: '@id'
+      id:
+        type: string
+        format: uri
+        x-jsonld-id: '@id'
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      quality_of:
+        type: string
+        format: uri
+        description: Entity in which this quality inheres
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000080
+        x-jsonld-type: '@id'
+    required:
+    - type
+  Role:
+    type: object
+    properties:
+      type:
+        type: string
+        const: Role
+        x-jsonld-id: '@type'
+        x-jsonld-type: '@id'
+      id:
+        type: string
+        format: uri
+        x-jsonld-id: '@id'
+      label:
+        type: string
+        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+      role_of:
+        type: string
+        format: uri
+        description: Entity that bears this role
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000081
+        x-jsonld-type: '@id'
+      realized_in:
+        type: string
+        format: uri
+        description: Process in which this role is realized
+        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000054
+        x-jsonld-type: '@id'
+    required:
+    - type
+anyOf:
+- $ref: '#/$defs/Entity'
+- $ref: '#/$defs/Continuant'
+- $ref: '#/$defs/MaterialEntity'
+- $ref: '#/$defs/Occurrent'
+- $ref: '#/$defs/Process'
+- $ref: '#/$defs/Quality'
+- $ref: '#/$defs/Role'
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  obo: http://purl.obolibrary.org/obo/
+  skos: http://www.w3.org/2004/02/skos/core#
+  owl: http://www.w3.org/2002/07/owl#
+  dc: http://purl.org/dc/elements/1.1/
+  dct: http://purl.org/dc/terms/
+  oboInOwl: http://www.geneontology.org/formats/oboInOwl#
+x-jsonld-extra-terms:
+  Entity: http://purl.obolibrary.org/obo/BFO_0000001
+  Continuant: http://purl.obolibrary.org/obo/BFO_0000002
+  Occurrent: http://purl.obolibrary.org/obo/BFO_0000003
+  IndependentContinuant: http://purl.obolibrary.org/obo/BFO_0000004
+  SpecificallyDependentContinuant: http://purl.obolibrary.org/obo/BFO_0000020
+  GenericallyDependentContinuant: http://purl.obolibrary.org/obo/BFO_0000031
+  MaterialEntity: http://purl.obolibrary.org/obo/BFO_0000040
+  ImmaterialEntity: http://purl.obolibrary.org/obo/BFO_0000141
+  Site: http://purl.obolibrary.org/obo/BFO_0000029
+  SpatialRegion: http://purl.obolibrary.org/obo/BFO_0000006
+  Quality: http://purl.obolibrary.org/obo/BFO_0000019
+  RealizableEntity: http://purl.obolibrary.org/obo/BFO_0000017
+  Role: http://purl.obolibrary.org/obo/BFO_0000023
+  Disposition: http://purl.obolibrary.org/obo/BFO_0000016
+  Function: http://purl.obolibrary.org/obo/BFO_0000034
+  Process: http://purl.obolibrary.org/obo/BFO_0000015
+  ProcessBoundary: http://purl.obolibrary.org/obo/BFO_0000035
+  TemporalRegion: http://purl.obolibrary.org/obo/BFO_0000008
+  SpatiotemporalRegion: http://purl.obolibrary.org/obo/BFO_0000011
+  ZeroDimensionalTemporalRegion: http://purl.obolibrary.org/obo/BFO_0000148
+  OneDimensionalTemporalRegion: http://purl.obolibrary.org/obo/BFO_0000038
+  ZeroDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000018
+  OneDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000026
+  TwoDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000009
+  ThreeDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000028
+  Object: http://purl.obolibrary.org/obo/BFO_0000030
+  ObjectAggregate: http://purl.obolibrary.org/obo/BFO_0000027
+  FiatObjectPart: http://purl.obolibrary.org/obo/BFO_0000024
+  definition: http://purl.obolibrary.org/obo/IAO_0000115
+  elucidation: http://purl.obolibrary.org/obo/IAO_0000600
+  example: http://purl.obolibrary.org/obo/IAO_0000112
+  editor_note: http://purl.obolibrary.org/obo/IAO_0000116
+  alternative_term: http://purl.obolibrary.org/obo/IAO_0000118
+  has_part:
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000051
+    x-jsonld-type: '@id'
+  part_of:
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000050
+    x-jsonld-type: '@id'
+  has_function:
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000085
+    x-jsonld-type: '@id'
+  function_of:
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000079
+    x-jsonld-type: '@id'
+  disposition_of:
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000082
+    x-jsonld-type: '@id'
+  location_of:
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000124
+    x-jsonld-type: '@id'

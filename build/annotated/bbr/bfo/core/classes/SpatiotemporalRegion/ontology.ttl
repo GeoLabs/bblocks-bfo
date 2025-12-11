@@ -1,0 +1,15 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000011 a owl:Class ;
+    rdfs:label "spatiotemporal region"@en ;
+    dc:identifier "095-BFO" ;
+    rdfs:subClassOf bfo:0000003 ;
+    skos:definition "(Elucidation) A spatiotemporal region is an occurrent that is an occurrent part of spacetime"@en ;
+    skos:example "The spatiotemporal region occupied by the development of a cancer tumor"@en,
+        "the spatiotemporal region you occupy during your life"@en ;
+    skos:prefLabel "spatiotemporal region"@en .
+

@@ -1,0 +1,53 @@
+$schema: https://json-schema.org/draft-07/schema#
+description: BFO Material Entity - an independent continuant with material parts
+type: object
+properties:
+  type:
+    type: string
+    const: MaterialEntity
+    x-jsonld-id: '@type'
+  id:
+    type: string
+    format: uri
+    x-jsonld-id: '@id'
+  label:
+    type: string
+    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+  has_quality:
+    oneOf:
+    - type: object
+    - type: array
+      items:
+        type: object
+    description: Quality inhering in this material entity
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000086
+    x-jsonld-type: '@id'
+  has_role:
+    oneOf:
+    - type: object
+    - type: array
+      items:
+        type: object
+    description: Role inhering in this material entity
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000087
+    x-jsonld-type: '@id'
+  participates_in:
+    oneOf:
+    - type: object
+    - type: array
+      items:
+        type: object
+    description: Process in which this material entity participates
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000056
+    x-jsonld-type: '@id'
+  located_in:
+    type: string
+    format: uri
+    description: Spatial region where this material entity is located
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000171
+    x-jsonld-type: '@id'
+required:
+- type
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_
+  rdfs: http://www.w3.org/2000/01/rdf-schema#

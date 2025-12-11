@@ -1,0 +1,155 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core",
+  "name": "Basic Formal Ontology - Core",
+  "abstract": "BFO Core Ontology (ISO/IEC 21838-2:2020) - A top-level ontology providing classes and relations common to all areas of scientific investigation.",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-19T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "sources": [
+    {
+      "title": "BFO 2020 GitHub Repository",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    },
+    {
+      "title": "ISO/IEC 21838-2:2020 - Information technology \u2014 Top-level ontologies (TLO) \u2014 Part 2: Basic Formal Ontology (BFO)",
+      "link": "https://www.iso.org/standard/74572.html"
+    },
+    {
+      "title": "Building Ontologies with Basic Formal Ontology",
+      "link": "https://mitpress.mit.edu/9780262527811/building-ontologies-with-basic-formal-ontology/"
+    },
+    {
+      "title": "BFO Documentation",
+      "link": "https://basic-formal-ontology.org/bfo-2020.html"
+    }
+  ],
+  "maturity": "stable",
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "top-level",
+    "iso-standard",
+    "continuant",
+    "occurrent",
+    "process",
+    "entity"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
+    "ogc.bbr.bfo.core.classes.TemporalInterval",
+    "ogc.bbr.bfo.core.classes.FiatPoint",
+    "ogc.bbr.bfo.core.classes.Disposition",
+    "ogc.bbr.bfo.core.classes.ProcessBoundary",
+    "ogc.bbr.bfo.core.classes.MaterialEntity",
+    "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
+    "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary",
+    "ogc.bbr.bfo.core.classes.FiatObjectPart",
+    "ogc.bbr.bfo.core.classes.Role",
+    "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
+    "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.ImmaterialEntity",
+    "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
+    "ogc.bbr.bfo.core.classes.Process",
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
+    "ogc.bbr.bfo.core.classes.TemporalInstant",
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.RealizableEntity",
+    "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion",
+    "ogc.bbr.bfo.core.classes.Occurrent",
+    "ogc.bbr.bfo.core.classes.Entity",
+    "ogc.bbr.bfo.core.classes.RelationalQuality",
+    "ogc.bbr.bfo.core.classes.History",
+    "ogc.bbr.bfo.core.classes.Site",
+    "ogc.bbr.bfo.core.classes.TemporalRegion",
+    "ogc.bbr.bfo.core.classes.SpatialRegion",
+    "ogc.bbr.bfo.core.classes.Object",
+    "ogc.bbr.bfo.core.classes.Function",
+    "ogc.bbr.bfo.core.classes.Quality",
+    "ogc.skos.concept",
+    "ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.FiatSurface",
+    "ogc.bbr.bfo.core.classes.IndependentContinuant",
+    "ogc.bbr.bfo.core.classes.ObjectAggregate",
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "highlighted": true,
+  "shaclShapes": {
+    "ogc.skos.concept": [
+      "https://ogcincubator.github.io/bblocks-skos/_sources/concept/rules.shacl"
+    ],
+    "ogc.skos.common": [
+      "https://ogcincubator.github.io/bblocks-skos/_sources/common/rules.shacl"
+    ]
+  },
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld",
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/schema.yaml",
+  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/",
+  "description": "# Basic Formal Ontology (BFO) - Core\n\n## Description\n\nBasic Formal Ontology (BFO) is a top-level ontology conformant to the requirements specified in ISO/IEC 21838-1 for top-level ontologies. BFO contains classes and relations representing content common to all areas of scientific investigation, such as:\n\n- **Entity**: The root class of all things\n- **Continuant**: Entities that persist through time (objects, qualities, sites)\n- **Occurrent**: Entities that occur or happen in time (processes, temporal regions)\n- **Material Entity**: Physical entities like organisms, artifacts\n- **Process**: Occurrent entities that unfold through time\n\nBFO is used as a top-level architecture by numerous ontologies in:\n- The Open Biomedical and Biomedical Ontologies (OBO) Foundry\n- The Industrial Ontologies Foundry (IOF)  \n- The Common Core Ontologies (CCO) suite\n\nOntologies conformant to BFO promote interoperability, standardization, and reuse among domain-level ontologies.\n\n## Hierarchy\n\nBFO organizes entities into two main branches:\n\n```\nEntity\n\u251c\u2500\u2500 Continuant\n\u2502   \u251c\u2500\u2500 Specifically Dependent Continuant\n\u2502   \u2502   \u251c\u2500\u2500 Quality\n\u2502   \u2502   \u251c\u2500\u2500 Realizable Entity\n\u2502   \u2502   \u2502   \u251c\u2500\u2500 Role\n\u2502   \u2502   \u2502   \u251c\u2500\u2500 Disposition\n\u2502   \u2502   \u2502   \u2514\u2500\u2500 Function\n\u2502   \u251c\u2500\u2500 Generically Dependent Continuant\n\u2502   \u2514\u2500\u2500 Independent Continuant\n\u2502       \u251c\u2500\u2500 Material Entity\n\u2502       \u251c\u2500\u2500 Immaterial Entity\n\u2502       \u2514\u2500\u2500 Site\n\u2514\u2500\u2500 Occurrent\n    \u251c\u2500\u2500 Process\n    \u251c\u2500\u2500 Process Boundary\n    \u251c\u2500\u2500 Temporal Region\n    \u2514\u2500\u2500 Spatiotemporal Region\n```\n\n## Standards Conformance\n\n- **ISO/IEC 21838-2:2020**: Information technology \u2014 Top-level ontologies (TLO) \u2014 Part 2: Basic Formal Ontology (BFO)\n- **OWL2**: Web Ontology Language implementation\n- **Common Logic**: CLIF implementation for formal axiomatization\n\n## References\n\n- [BFO 2020 GitHub Repository](https://github.com/BFO-ontology/BFO-2020)\n- [BFO Documentation](https://basic-formal-ontology.org/bfo-2020.html)\n- [Building Ontologies with Basic Formal Ontology (MIT Press)](https://mitpress.mit.edu/9780262527811/building-ontologies-with-basic-formal-ontology/)\n- [ISO/IEC 21838-2:2020 Standard](https://www.iso.org/standard/74572.html)\n\n## License\n\nBFO is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).\n\n## Development Team\n\n- Barry Smith - SUNY Distinguished Professor of Philosophy, University at Buffalo\n- Alan Ruttenberg - University at Buffalo\n- John Beverley - Assistant Professor, University at Buffalo\n",
+  "examples": [
+    {
+      "title": "Material Entity Example",
+      "description": "Example of a material entity (human organism) with qualities and roles",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/material-entity.json",
+          "code": "{\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/human-001\",\n  \"label\": \"John Doe\",\n  \"definition\": \"A particular human organism\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/patient-001\",\n      \"label\": \"patient role\"\n    }\n  ],\n  \"participates_in\": [\n    {\n      \"type\": \"Process\",\n      \"id\": \"http://example.org/process/surgery-001\",\n      \"label\": \"surgical procedure\"\n    }\n  ]\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld\",\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/human-001\",\n  \"label\": \"John Doe\",\n  \"definition\": \"A particular human organism\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/patient-001\",\n      \"label\": \"patient role\"\n    }\n  ],\n  \"participates_in\": [\n    {\n      \"type\": \"Process\",\n      \"id\": \"http://example.org/process/surgery-001\",\n      \"label\": \"surgical procedure\"\n    }\n  ]\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix obo: <http://purl.obolibrary.org/obo/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/organism/human-001> a obo:BFO_0000040 ;\n    rdfs:label \"John Doe\" ;\n    obo:BFO_0000056 <http://example.org/process/surgery-001> ;\n    obo:BFO_0000086 <http://example.org/quality/mass-001> ;\n    obo:BFO_0000087 <http://example.org/role/patient-001> ;\n    obo:IAO_0000115 \"A particular human organism\" .\n\n<http://example.org/process/surgery-001> a obo:BFO_0000015 ;\n    rdfs:label \"surgical procedure\" .\n\n<http://example.org/quality/mass-001> a obo:BFO_0000019 ;\n    rdfs:label \"mass of 75kg\" .\n\n<http://example.org/role/patient-001> a obo:BFO_0000023 ;\n    rdfs:label \"patient role\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_1_1.ttl"
+        }
+      ]
+    },
+    {
+      "title": "Process Example",
+      "description": "Example of a manufacturing process with participants and temporal/spatial location",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/process.json",
+          "code": "{\n  \"type\": \"Process\",\n  \"id\": \"http://example.org/process/manufacturing-001\",\n  \"label\": \"Manufacturing Process\",\n  \"definition\": \"A process of manufacturing a mechanical component\",\n  \"has_participant\": [\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/machine-001\",\n      \"label\": \"CNC Machine\"\n    },\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/operator-001\",\n      \"label\": \"Machine Operator\"\n    }\n  ],\n  \"occurs_in\": {\n    \"type\": \"Site\",\n    \"id\": \"http://example.org/site/factory-floor-001\",\n    \"label\": \"Factory Floor Area A\"\n  },\n  \"exists_at\": {\n    \"type\": \"TemporalRegion\",\n    \"id\": \"http://example.org/time/interval-001\",\n    \"label\": \"2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z\"\n  }\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_2_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld\",\n  \"type\": \"Process\",\n  \"id\": \"http://example.org/process/manufacturing-001\",\n  \"label\": \"Manufacturing Process\",\n  \"definition\": \"A process of manufacturing a mechanical component\",\n  \"has_participant\": [\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/machine-001\",\n      \"label\": \"CNC Machine\"\n    },\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/operator-001\",\n      \"label\": \"Machine Operator\"\n    }\n  ],\n  \"occurs_in\": {\n    \"type\": \"Site\",\n    \"id\": \"http://example.org/site/factory-floor-001\",\n    \"label\": \"Factory Floor Area A\"\n  },\n  \"exists_at\": {\n    \"type\": \"TemporalRegion\",\n    \"id\": \"http://example.org/time/interval-001\",\n    \"label\": \"2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z\"\n  }\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_2_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix obo: <http://purl.obolibrary.org/obo/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/process/manufacturing-001> a obo:BFO_0000015 ;\n    rdfs:label \"Manufacturing Process\" ;\n    obo:BFO_0000057 <http://example.org/object/machine-001>,\n        <http://example.org/object/operator-001> ;\n    obo:BFO_0000066 <http://example.org/site/factory-floor-001> ;\n    obo:BFO_0000108 <http://example.org/time/interval-001> ;\n    obo:IAO_0000115 \"A process of manufacturing a mechanical component\" .\n\n<http://example.org/object/machine-001> a obo:BFO_0000040 ;\n    rdfs:label \"CNC Machine\" .\n\n<http://example.org/object/operator-001> a obo:BFO_0000040 ;\n    rdfs:label \"Machine Operator\" .\n\n<http://example.org/site/factory-floor-001> a obo:BFO_0000029 ;\n    rdfs:label \"Factory Floor Area A\" .\n\n<http://example.org/time/interval-001> a obo:BFO_0000008 ;\n    rdfs:label \"2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_2_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: Basic Formal Ontology (BFO) 2020 schema - ISO/IEC 21838-2:2020\n$defs:\n  Entity:\n    type: object\n    properties:\n      type:\n        type: string\n        const: Entity\n        x-jsonld-id: '@type'\n        x-jsonld-type: '@id'\n      id:\n        type: string\n        format: uri\n        x-jsonld-id: '@id'\n      label:\n        type: string\n        description: Human-readable label\n        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n    required:\n    - type\n  Continuant:\n    type: object\n    properties:\n      type:\n        type: string\n        enum:\n        - Continuant\n        - IndependentContinuant\n        - SpecificallyDependentContinuant\n        - GenericallyDependentContinuant\n        - MaterialEntity\n        - ImmaterialEntity\n        - Site\n        - Quality\n        - RealizableEntity\n        - Role\n        - Disposition\n        - Function\n        x-jsonld-id: '@type'\n        x-jsonld-type: '@id'\n      id:\n        type: string\n        format: uri\n        x-jsonld-id: '@id'\n      label:\n        type: string\n        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n      exists_at:\n        type: string\n        format: uri\n        description: Temporal region at which the continuant exists\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000108\n        x-jsonld-type: '@id'\n    required:\n    - type\n  MaterialEntity:\n    type: object\n    properties:\n      type:\n        type: string\n        const: MaterialEntity\n        x-jsonld-id: '@type'\n        x-jsonld-type: '@id'\n      id:\n        type: string\n        format: uri\n        x-jsonld-id: '@id'\n      label:\n        type: string\n        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n      has_quality:\n        oneOf:\n        - type: object\n        - type: array\n          items:\n            type: object\n        description: Quality inhering in this entity\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000086\n        x-jsonld-type: '@id'\n      has_role:\n        oneOf:\n        - type: object\n        - type: array\n          items:\n            type: object\n        description: Role inhering in this entity\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000087\n        x-jsonld-type: '@id'\n      has_disposition:\n        oneOf:\n        - type: object\n        - type: array\n          items:\n            type: object\n        description: Disposition inhering in this entity\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000084\n        x-jsonld-type: '@id'\n      participates_in:\n        oneOf:\n        - type: object\n        - type: array\n          items:\n            type: object\n        description: Process in which this entity participates\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000056\n        x-jsonld-type: '@id'\n      located_in:\n        type: string\n        format: uri\n        description: Spatial region where this entity is located\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000171\n        x-jsonld-type: '@id'\n    required:\n    - type\n  Occurrent:\n    type: object\n    properties:\n      type:\n        type: string\n        enum:\n        - Occurrent\n        - Process\n        - ProcessBoundary\n        - TemporalRegion\n        - SpatiotemporalRegion\n        x-jsonld-id: '@type'\n        x-jsonld-type: '@id'\n      id:\n        type: string\n        format: uri\n        x-jsonld-id: '@id'\n      label:\n        type: string\n        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n    required:\n    - type\n  Process:\n    type: object\n    properties:\n      type:\n        type: string\n        const: Process\n        x-jsonld-id: '@type'\n        x-jsonld-type: '@id'\n      id:\n        type: string\n        format: uri\n        x-jsonld-id: '@id'\n      label:\n        type: string\n        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n      has_participant:\n        oneOf:\n        - type: object\n        - type: array\n          items:\n            type: object\n        description: Continuant participating in this process\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000057\n        x-jsonld-type: '@id'\n      realizes:\n        oneOf:\n        - type: object\n        - type: array\n          items:\n            type: object\n        description: Realizable entity realized in this process\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000055\n        x-jsonld-type: '@id'\n      occurs_in:\n        type: string\n        format: uri\n        description: Material or immaterial entity in which this process occurs\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000066\n        x-jsonld-type: '@id'\n      exists_at:\n        type: string\n        format: uri\n        description: Temporal region at which this process exists\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000108\n        x-jsonld-type: '@id'\n    required:\n    - type\n  Quality:\n    type: object\n    properties:\n      type:\n        type: string\n        const: Quality\n        x-jsonld-id: '@type'\n        x-jsonld-type: '@id'\n      id:\n        type: string\n        format: uri\n        x-jsonld-id: '@id'\n      label:\n        type: string\n        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n      quality_of:\n        type: string\n        format: uri\n        description: Entity in which this quality inheres\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000080\n        x-jsonld-type: '@id'\n    required:\n    - type\n  Role:\n    type: object\n    properties:\n      type:\n        type: string\n        const: Role\n        x-jsonld-id: '@type'\n        x-jsonld-type: '@id'\n      id:\n        type: string\n        format: uri\n        x-jsonld-id: '@id'\n      label:\n        type: string\n        x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\n      role_of:\n        type: string\n        format: uri\n        description: Entity that bears this role\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000081\n        x-jsonld-type: '@id'\n      realized_in:\n        type: string\n        format: uri\n        description: Process in which this role is realized\n        x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000054\n        x-jsonld-type: '@id'\n    required:\n    - type\nanyOf:\n- $ref: '#/$defs/Entity'\n- $ref: '#/$defs/Continuant'\n- $ref: '#/$defs/MaterialEntity'\n- $ref: '#/$defs/Occurrent'\n- $ref: '#/$defs/Process'\n- $ref: '#/$defs/Quality'\n- $ref: '#/$defs/Role'\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n  obo: http://purl.obolibrary.org/obo/\n  skos: http://www.w3.org/2004/02/skos/core#\n  owl: http://www.w3.org/2002/07/owl#\n  dc: http://purl.org/dc/elements/1.1/\n  dct: http://purl.org/dc/terms/\n  oboInOwl: http://www.geneontology.org/formats/oboInOwl#\nx-jsonld-extra-terms:\n  Entity: http://purl.obolibrary.org/obo/BFO_0000001\n  Continuant: http://purl.obolibrary.org/obo/BFO_0000002\n  Occurrent: http://purl.obolibrary.org/obo/BFO_0000003\n  IndependentContinuant: http://purl.obolibrary.org/obo/BFO_0000004\n  SpecificallyDependentContinuant: http://purl.obolibrary.org/obo/BFO_0000020\n  GenericallyDependentContinuant: http://purl.obolibrary.org/obo/BFO_0000031\n  MaterialEntity: http://purl.obolibrary.org/obo/BFO_0000040\n  ImmaterialEntity: http://purl.obolibrary.org/obo/BFO_0000141\n  Site: http://purl.obolibrary.org/obo/BFO_0000029\n  SpatialRegion: http://purl.obolibrary.org/obo/BFO_0000006\n  Quality: http://purl.obolibrary.org/obo/BFO_0000019\n  RealizableEntity: http://purl.obolibrary.org/obo/BFO_0000017\n  Role: http://purl.obolibrary.org/obo/BFO_0000023\n  Disposition: http://purl.obolibrary.org/obo/BFO_0000016\n  Function: http://purl.obolibrary.org/obo/BFO_0000034\n  Process: http://purl.obolibrary.org/obo/BFO_0000015\n  ProcessBoundary: http://purl.obolibrary.org/obo/BFO_0000035\n  TemporalRegion: http://purl.obolibrary.org/obo/BFO_0000008\n  SpatiotemporalRegion: http://purl.obolibrary.org/obo/BFO_0000011\n  ZeroDimensionalTemporalRegion: http://purl.obolibrary.org/obo/BFO_0000148\n  OneDimensionalTemporalRegion: http://purl.obolibrary.org/obo/BFO_0000038\n  ZeroDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000018\n  OneDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000026\n  TwoDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000009\n  ThreeDimensionalSpatialRegion: http://purl.obolibrary.org/obo/BFO_0000028\n  Object: http://purl.obolibrary.org/obo/BFO_0000030\n  ObjectAggregate: http://purl.obolibrary.org/obo/BFO_0000027\n  FiatObjectPart: http://purl.obolibrary.org/obo/BFO_0000024\n  definition: http://purl.obolibrary.org/obo/IAO_0000115\n  elucidation: http://purl.obolibrary.org/obo/IAO_0000600\n  example: http://purl.obolibrary.org/obo/IAO_0000112\n  editor_note: http://purl.obolibrary.org/obo/IAO_0000116\n  alternative_term: http://purl.obolibrary.org/obo/IAO_0000118\n  has_part:\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000051\n    x-jsonld-type: '@id'\n  part_of:\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000050\n    x-jsonld-type: '@id'\n  has_function:\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000085\n    x-jsonld-type: '@id'\n  function_of:\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000079\n    x-jsonld-type: '@id'\n  disposition_of:\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000082\n    x-jsonld-type: '@id'\n  location_of:\n    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000124\n    x-jsonld-type: '@id'\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core"
+}

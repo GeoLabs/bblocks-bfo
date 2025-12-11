@@ -1,0 +1,66 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Zero-Dimensional Temporal Region",
+  "abstract": "BFO zero-dimensional temporal region class",
+  "description": "# Zero-Dimensional Temporal Region\n\n## Description\n\n(Elucidation) A zero-dimensional temporal region is a temporal region that is a whole consisting of one or more separated temporal instants as parts\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000148\n- **Identifier**: 148-BFO\n- **Label**: zero-dimensional temporal region\n- **SubClass Of**: BFO_0000008\n\n## Examples\n\n- A temporal region that is occupied by a process boundary\n- the moment at which a finger is detached in an industrial accident\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000148](http://purl.obolibrary.org/obo/BFO_0000148)\n",
+  "version": "2020",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/context.jsonld",
+  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalTemporalRegion/context.jsonld",
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalTemporalRegion/schema.yaml",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalTemporalRegion/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "temporal region"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.TemporalRegion"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-12-11",
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.json"
+  },
+  "rdfData": [],
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/",
+  "examples": [
+    {
+      "title": "Simple ZeroDimensionalTemporalRegion Example",
+      "description": "Basic example of a BFO zerodimensionaltemporalregion",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/example1.json",
+          "code": "{\n  \"id\": \"http://example.org/zerodimensionaltemporalregion/1\",\n  \"type\": \"zerodimensionaltemporalregion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/context.jsonld\",\n  \"id\": \"http://example.org/zerodimensionaltemporalregion/1\",\n  \"type\": \"zerodimensionaltemporalregion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "\n<http://example.org/zerodimensionaltemporalregion/1> a <file:///github/workspace/zerodimensionaltemporalregion> .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: http://json-schema.org/draft-07/schema#\n$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/ZeroDimensionalTemporalRegion\ntitle: Zero-Dimensional Temporal Region\ndescription: BFO zero-dimensional temporal region (BFO_0000148)\ntype: object\nproperties:\n  id:\n    type: string\n    x-jsonld-id: '@id'\n  type:\n    const: zerodimensionaltemporalregion\n    x-jsonld-id: '@type'\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/ZeroDimensionalTemporalRegion"
+}

@@ -1,0 +1,16 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000034 a owl:Class ;
+    rdfs:label "function"@en ;
+    dc:identifier "064-BFO" ;
+    rdfs:subClassOf bfo:0000016 ;
+    skos:definition "(Elucidation) A function is a disposition that exists in virtue of its bearer's physical make-up & this physical make-up is something the bearer possesses because it came into being through evolution or through intentional design"@en ;
+    skos:example "The function of a hammer to drive in nails"@en,
+        "the function of a heart to pump blood"@en,
+        "the function of a kidney to filter blood"@en ;
+    skos:prefLabel "function"@en .
+

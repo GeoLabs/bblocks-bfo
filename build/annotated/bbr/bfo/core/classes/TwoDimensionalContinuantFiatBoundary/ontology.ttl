@@ -1,0 +1,13 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000142 a owl:Class ;
+    rdfs:label "two-dimensional continuant fiat boundary" ;
+    dc:identifier "142-BFO" ;
+    rdfs:subClassOf bfo:0000140 ;
+    skos:definition "" ;
+    skos:prefLabel "two-dimensional continuant fiat boundary" .
+

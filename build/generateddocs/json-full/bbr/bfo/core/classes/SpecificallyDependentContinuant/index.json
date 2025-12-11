@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
+  "name": "BFO SpecificallyDependent Continuant",
+  "abstract": "A continuant that inheres in or is borne by other entities",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - SpecificallyDependentContinuant",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "specifically-dependent-continuant",
+    "dependent-continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpecificallyDependentContinuant/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpecificallyDependentContinuant/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/",
+  "description": "# Specifically Dependent Continuant\n\n## Description\n\nb is a specifically dependent continuant =Def b is a continuant & there is some independent continuant c which is not a spatial region & which is such that b specifically depends on c\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000020\n- **Identifier**: 050-BFO\n- **Label**: specifically dependent continuant\n- **SubClass Of**: BFO_0000002\n\n## Examples\n\n- (with multiple bearers) John&apos\n- s love for Mary\n- the ownership relation between John and this statue\n- the relation of authority between John and his subordinates\n- (with one bearer) The mass of this tomato\n- the pink colour of a medium rare piece of grilled filet mignon at its centre\n- the smell of this portion of mozzarella\n- the disposition of this fish to decay\n- the role of being a doctor\n- the function of this heart to pump blood\n- the shape of this hole\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000020](http://purl.obolibrary.org/obo/BFO_0000020)\n",
+  "examples": [
+    {
+      "title": "SpecificallyDependentContinuant Example",
+      "description": "Example of a BFO SpecificallyDependentContinuant",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/specificallydependentcontinuant.json",
+          "code": "{\n  \"type\": \"SpecificallyDependentContinuant\",\n  \"id\": \"http://example.org/specificallydependentcontinuant/001\",\n  \"label\": \"Example SpecificallyDependentContinuant\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/context.jsonld\",\n  \"type\": \"SpecificallyDependentContinuant\",\n  \"id\": \"http://example.org/specificallydependentcontinuant/001\",\n  \"label\": \"Example SpecificallyDependentContinuant\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/specificallydependentcontinuant/001> a <file:///github/workspace/SpecificallyDependentContinuant> ;\n    rdfs:label \"Example SpecificallyDependentContinuant\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO SpecificallyDependentContinuant - specifically dependent continuant\ntype: object\nproperties:\n  type:\n    type: string\n    const: SpecificallyDependentContinuant\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/SpecificallyDependentContinuant"
+}

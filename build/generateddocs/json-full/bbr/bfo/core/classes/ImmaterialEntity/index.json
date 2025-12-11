@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.ImmaterialEntity",
+  "name": "BFO Immaterial Entity",
+  "abstract": "An independent continuant that is not a material entity",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.IndependentContinuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - ImmaterialEntity",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "immaterial-entity",
+    "continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ImmaterialEntity/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ImmaterialEntity/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ImmaterialEntity/",
+  "description": "# Immaterial Entity\n\n## Description\n\nb is an immaterial entity =Def b is an independent continuant which is such that there is no time t when it has a material entity as continuant part\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000141\n- **Identifier**: 028-BFO\n- **Label**: immaterial entity\n- **SubClass Of**: BFO_0000004\n\n## Examples\n\n- As for fiat point, fiat line, fiat surface, site\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000141](http://purl.obolibrary.org/obo/BFO_0000141)\n",
+  "examples": [
+    {
+      "title": "ImmaterialEntity Example",
+      "description": "Example of a BFO ImmaterialEntity",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/immaterialentity.json",
+          "code": "{\n  \"type\": \"ImmaterialEntity\",\n  \"id\": \"http://example.org/immaterialentity/001\",\n  \"label\": \"Example ImmaterialEntity\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld\",\n  \"type\": \"ImmaterialEntity\",\n  \"id\": \"http://example.org/immaterialentity/001\",\n  \"label\": \"Example ImmaterialEntity\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/immaterialentity/001> a <file:///github/workspace/ImmaterialEntity> ;\n    rdfs:label \"Example ImmaterialEntity\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO ImmaterialEntity - immaterial entity\ntype: object\nproperties:\n  type:\n    type: string\n    const: ImmaterialEntity\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/ImmaterialEntity"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ogcincubator.github.io/bblocks-bfo/core/classes/ObjectAggregate",
+  "title": "Object Aggregate",
+  "description": "BFO object aggregate (BFO_0000027)",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "x-jsonld-id": "@id"
+    },
+    "type": {
+      "const": "objectaggregate",
+      "x-jsonld-id": "@type"
+    }
+  },
+  "x-jsonld-prefixes": {
+    "bfo": "http://purl.obolibrary.org/obo/BFO_"
+  }
+}

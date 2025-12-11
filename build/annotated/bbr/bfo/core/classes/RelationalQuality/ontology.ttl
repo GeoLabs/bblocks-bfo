@@ -1,0 +1,14 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000145 a owl:Class ;
+    rdfs:label "relational quality" ;
+    dc:identifier "145-BFO" ;
+    rdfs:subClassOf bfo:0000019 ;
+    skos:definition "b is a relational quality =Def b is a quality & there exists c and d such that c and d are not identical & b specifically depends on c & b specifically depends on d" ;
+    skos:example "A marriage bond; an instance of love; an obligation between one person and another" ;
+    skos:prefLabel "relational quality" .
+

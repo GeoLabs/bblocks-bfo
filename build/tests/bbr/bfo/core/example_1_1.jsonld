@@ -1,0 +1,28 @@
+{
+  "@context": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld",
+  "type": "MaterialEntity",
+  "id": "http://example.org/organism/human-001",
+  "label": "John Doe",
+  "definition": "A particular human organism",
+  "has_quality": [
+    {
+      "type": "Quality",
+      "id": "http://example.org/quality/mass-001",
+      "label": "mass of 75kg"
+    }
+  ],
+  "has_role": [
+    {
+      "type": "Role",
+      "id": "http://example.org/role/patient-001",
+      "label": "patient role"
+    }
+  ],
+  "participates_in": [
+    {
+      "type": "Process",
+      "id": "http://example.org/process/surgery-001",
+      "label": "surgical procedure"
+    }
+  ]
+}

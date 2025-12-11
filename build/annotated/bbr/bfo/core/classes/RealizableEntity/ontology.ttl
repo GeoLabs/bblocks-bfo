@@ -1,0 +1,15 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000017 a owl:Class ;
+    rdfs:label "realizable entity"@en ;
+    dc:identifier "058-BFO" ;
+    rdfs:subClassOf bfo:0000020 ;
+    skos:definition "(Elucidation) A realizable entity is a specifically dependent continuant that inheres in some independent continuant which is not a spatial region & is of a type instances of which are realized in processes of a correlated type"@en ;
+    skos:example "The role of being a doctor"@en,
+        "the disposition of this piece of metal to conduct electricity"@en ;
+    skos:prefLabel "realizable entity"@en .
+

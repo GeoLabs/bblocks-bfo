@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
+  "name": "BFO Spatiotemporal Region",
+  "abstract": "A spatiotemporal region is an occurrent that is an occurrent part of spacetime",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Occurrent"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - SpatiotemporalRegion",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "spatiotemporal-region",
+    "occurrent"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatiotemporalRegion/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatiotemporalRegion/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/",
+  "description": "# Spatiotemporal Region\n\n## Description\n\n(Elucidation) A spatiotemporal region is an occurrent that is an occurrent part of spacetime\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000011\n- **Identifier**: 095-BFO\n- **Label**: spatiotemporal region\n- **SubClass Of**: BFO_0000003\n\n## Examples\n\n- The spatiotemporal region occupied by the development of a cancer tumour\n- the spatiotemporal region occupied by an orbiting satellite\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000011](http://purl.obolibrary.org/obo/BFO_0000011)\n",
+  "examples": [
+    {
+      "title": "SpatiotemporalRegion Example",
+      "description": "Example of a BFO SpatiotemporalRegion",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/spatiotemporalregion.json",
+          "code": "{\n  \"type\": \"SpatiotemporalRegion\",\n  \"id\": \"http://example.org/spatiotemporalregion/001\",\n  \"label\": \"Example SpatiotemporalRegion\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/context.jsonld\",\n  \"type\": \"SpatiotemporalRegion\",\n  \"id\": \"http://example.org/spatiotemporalregion/001\",\n  \"label\": \"Example SpatiotemporalRegion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/spatiotemporalregion/001> a <file:///github/workspace/SpatiotemporalRegion> ;\n    rdfs:label \"Example SpatiotemporalRegion\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO SpatiotemporalRegion - spatiotemporal region\ntype: object\nproperties:\n  type:\n    type: string\n    const: SpatiotemporalRegion\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/SpatiotemporalRegion"
+}

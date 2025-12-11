@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
+  "name": "BFO GenericDependent Continuant",
+  "abstract": "An entity that exists in virtue of the fact that there is at least one of what may be multiple copies",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - GenericDependentContinuant",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "generic-dependent-continuant",
+    "continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/GenericDependentContinuant/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/GenericDependentContinuant/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/GenericDependentContinuant/",
+  "description": "# Generically Dependent Continuant\n\n## Description\n\n(Elucidation) A generically dependent continuant is an entity that exists in virtue of the fact that there is at least one of what may be multiple copies which is the content or the pattern that multiple copies would share\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000031\n- **Identifier**: 074-BFO\n- **Label**: generically dependent continuant\n- **SubClass Of**: BFO_0000002\n\n## Examples\n\n- The pdf file on your laptop\n- the pdf file that is a copy thereof on my laptop\n- the sequence of this protein molecule\n- the sequence that is a copy thereof in that protein molecule\n- the content that is shared by a string of dots and dashes written on a page and the transmitted Morse code signal\n- the content of a sentence\n- an engineering blueprint\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000031](http://purl.obolibrary.org/obo/BFO_0000031)\n",
+  "examples": [
+    {
+      "title": "GenericDependentContinuant Example",
+      "description": "Example of a BFO GenericDependentContinuant",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/genericdependentcontinuant.json",
+          "code": "{\n  \"type\": \"GenericDependentContinuant\",\n  \"id\": \"http://example.org/genericdependentcontinuant/001\",\n  \"label\": \"Example GenericDependentContinuant\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/GenericDependentContinuant/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/context.jsonld\",\n  \"type\": \"GenericDependentContinuant\",\n  \"id\": \"http://example.org/genericdependentcontinuant/001\",\n  \"label\": \"Example GenericDependentContinuant\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/GenericDependentContinuant/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/genericdependentcontinuant/001> a <file:///github/workspace/GenericDependentContinuant> ;\n    rdfs:label \"Example GenericDependentContinuant\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/GenericDependentContinuant/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO GenericDependentContinuant - generically dependent continuant\ntype: object\nproperties:\n  type:\n    type: string\n    const: GenericDependentContinuant\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/GenericDependentContinuant"
+}

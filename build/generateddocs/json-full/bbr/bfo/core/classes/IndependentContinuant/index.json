@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.IndependentContinuant",
+  "name": "BFO Independent Continuant",
+  "abstract": "An independent continuant that is a bearer of qualities and roles",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Continuant"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - IndependentContinuant",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "independent-continuant",
+    "continuant"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/IndependentContinuant/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/IndependentContinuant/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/IndependentContinuant/",
+  "description": "# Independent Continuant\n\n## Description\n\nb is an independent continuant =Def b is a continuant & there is no c such that b specifically depends on c or b generically depends on c\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000004\n- **Identifier**: 017-BFO\n- **Label**: independent continuant\n- **SubClass Of**: BFO_0000002\n\n## Examples\n\n- An atom\n- a molecule\n- an organism\n- a heart\n- a chair\n- the bottom right portion of a human torso\n- a leg\n- the interior of your mouth\n- a spatial region\n- an orchestra\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000004](http://purl.obolibrary.org/obo/BFO_0000004)\n",
+  "examples": [
+    {
+      "title": "IndependentContinuant Example",
+      "description": "Example of a BFO IndependentContinuant",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/independentcontinuant.json",
+          "code": "{\n  \"type\": \"IndependentContinuant\",\n  \"id\": \"http://example.org/independentcontinuant/001\",\n  \"label\": \"Example IndependentContinuant\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/IndependentContinuant/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/context.jsonld\",\n  \"type\": \"IndependentContinuant\",\n  \"id\": \"http://example.org/independentcontinuant/001\",\n  \"label\": \"Example IndependentContinuant\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/IndependentContinuant/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/independentcontinuant/001> a <file:///github/workspace/IndependentContinuant> ;\n    rdfs:label \"Example IndependentContinuant\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/IndependentContinuant/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO IndependentContinuant - independent continuant\ntype: object\nproperties:\n  type:\n    type: string\n    const: IndependentContinuant\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/IndependentContinuant"
+}

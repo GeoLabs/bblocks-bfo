@@ -1,0 +1,26 @@
+$schema: https://json-schema.org/draft-07/schema#
+description: BFO Quality - a specifically dependent continuant
+type: object
+properties:
+  type:
+    type: string
+    const: Quality
+    x-jsonld-id: '@type'
+  id:
+    type: string
+    format: uri
+    x-jsonld-id: '@id'
+  label:
+    type: string
+    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
+  quality_of:
+    type: string
+    format: uri
+    description: Entity in which this quality inheres
+    x-jsonld-id: http://purl.obolibrary.org/obo/BFO_0000080
+    x-jsonld-type: '@id'
+required:
+- type
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_
+  rdfs: http://www.w3.org/2000/01/rdf-schema#

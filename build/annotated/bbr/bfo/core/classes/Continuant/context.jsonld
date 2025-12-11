@@ -1,0 +1,14 @@
+{
+  "@context": {
+    "type": "@type",
+    "id": "@id",
+    "label": "rdfs:label",
+    "exists_at": {
+      "@id": "bfo:0000108",
+      "@type": "@id"
+    },
+    "bfo": "http://purl.obolibrary.org/obo/BFO_",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "@version": 1.1
+  }
+}

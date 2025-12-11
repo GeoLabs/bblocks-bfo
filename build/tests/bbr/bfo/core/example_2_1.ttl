@@ -1,0 +1,23 @@
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/process/manufacturing-001> a obo:BFO_0000015 ;
+    rdfs:label "Manufacturing Process" ;
+    obo:BFO_0000057 <http://example.org/object/machine-001>,
+        <http://example.org/object/operator-001> ;
+    obo:BFO_0000066 <http://example.org/site/factory-floor-001> ;
+    obo:BFO_0000108 <http://example.org/time/interval-001> ;
+    obo:IAO_0000115 "A process of manufacturing a mechanical component" .
+
+<http://example.org/object/machine-001> a obo:BFO_0000040 ;
+    rdfs:label "CNC Machine" .
+
+<http://example.org/object/operator-001> a obo:BFO_0000040 ;
+    rdfs:label "Machine Operator" .
+
+<http://example.org/site/factory-floor-001> a obo:BFO_0000029 ;
+    rdfs:label "Factory Floor Area A" .
+
+<http://example.org/time/interval-001> a obo:BFO_0000008 ;
+    rdfs:label "2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z" .
+

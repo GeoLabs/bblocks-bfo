@@ -1,0 +1,19 @@
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/organism/human-001> a obo:BFO_0000040 ;
+    rdfs:label "John Doe" ;
+    obo:BFO_0000056 <http://example.org/process/surgery-001> ;
+    obo:BFO_0000086 <http://example.org/quality/mass-001> ;
+    obo:BFO_0000087 <http://example.org/role/patient-001> ;
+    obo:IAO_0000115 "A particular human organism" .
+
+<http://example.org/process/surgery-001> a obo:BFO_0000015 ;
+    rdfs:label "surgical procedure" .
+
+<http://example.org/quality/mass-001> a obo:BFO_0000019 ;
+    rdfs:label "mass of 75kg" .
+
+<http://example.org/role/patient-001> a obo:BFO_0000023 ;
+    rdfs:label "patient role" .
+

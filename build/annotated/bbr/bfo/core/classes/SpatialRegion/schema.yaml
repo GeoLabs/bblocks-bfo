@@ -1,0 +1,14 @@
+$schema: http://json-schema.org/draft-07/schema#
+$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/SpatialRegion
+title: Spatial Region
+description: BFO spatial region (BFO_0000006)
+type: object
+properties:
+  id:
+    type: string
+    x-jsonld-id: '@id'
+  type:
+    const: spatialregion
+    x-jsonld-id: '@type'
+x-jsonld-prefixes:
+  bfo: http://purl.obolibrary.org/obo/BFO_

@@ -1,0 +1,511 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000015 a owl:Class ;
+    rdfs:label "process"@en ;
+    rdfs:subClassOf bfo:0000003 ;
+    skos:definition "A process is an occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t."@en ;
+    skos:example "a beating of the heart",
+        "a process of cell division" ;
+    skos:prefLabel "process"@en .
+
+bfo:0000019 a owl:Class ;
+    rdfs:label "quality"@en ;
+    rdfs:subClassOf bfo:0000020 ;
+    skos:definition "A quality is a specifically dependent continuant that, in contrast to roles and dispositions, does not require any further process in order to be realized."@en ;
+    skos:example "the ambient temperature of a room",
+        "the color of a tomato" ;
+    skos:prefLabel "quality"@en .
+
+bfo:0000023 a owl:Class ;
+    rdfs:label "role"@en ;
+    rdfs:subClassOf bfo:0000017 ;
+    skos:definition "A role is a realizable entity that exists because its bearer is in some special physical, social, or institutional set of circumstances."@en ;
+    skos:example "the role of a judge",
+        "the role of a student" ;
+    skos:prefLabel "role"@en .
+
+bfo:0000029 a owl:Class ;
+    rdfs:label "site"@en ;
+    rdfs:subClassOf bfo:0000141 ;
+    skos:definition "A three-dimensional immaterial entity that is (partially or wholly) bounded by a material entity or is a three-dimensional immaterial part thereof."@en ;
+    skos:example "a region of space bounded by the interior surface of a bottle" ;
+    skos:prefLabel "site"@en .
+
+bfo:0000034 a owl:Class ;
+    rdfs:label "function"@en ;
+    rdfs:subClassOf bfo:0000016 ;
+    skos:definition "A function is a disposition that exists in virtue of the bearer's physical make-up and this physical make-up is something the bearer possesses because it came into being as a result of some intentional process."@en ;
+    skos:example "the function of a heart to pump blood" ;
+    skos:prefLabel "function"@en .
+
+bfo:0000035 a owl:Class ;
+    rdfs:label "process boundary"@en ;
+    rdfs:subClassOf bfo:0000003 ;
+    skos:definition "A process boundary is a temporal part of a process on the instant at which it starts or ends."@en ;
+    skos:example "the birth of an organism",
+        "the death of an organism" ;
+    skos:prefLabel "process boundary"@en .
+
+bfo:0000051 a owl:ObjectProperty ;
+    rdfs:label "has part"@en ;
+    owl:inverseOf bfo:0000050 ;
+    skos:definition "a has_part b if and only if b part_of a."@en ;
+    skos:prefLabel "has part"@en .
+
+bfo:0000055 a owl:ObjectProperty ;
+    rdfs:label "realizes"@en ;
+    owl:inverseOf bfo:0000054 ;
+    skos:definition "a realizes b if and only if b realized_in a."@en ;
+    skos:prefLabel "realizes"@en .
+
+bfo:0000057 a owl:ObjectProperty ;
+    rdfs:label "has participant"@en ;
+    owl:inverseOf bfo:0000056 ;
+    skos:definition "a has_participant b if and only if b participates_in a."@en ;
+    skos:prefLabel "has participant"@en .
+
+bfo:0000058 a owl:ObjectProperty ;
+    rdfs:label "is concretized by" ;
+    dc:identifier "258-BFO" ;
+    rdfs:domain bfo:0000031 ;
+    owl:inverseOf bfo:0000059 ;
+    skos:definition "c is concretized by b =Def b concretizes c" ;
+    skos:prefLabel "is concretized by" .
+
+bfo:0000062 a owl:ObjectProperty ;
+    rdfs:label "preceded by" ;
+    dc:identifier "213-BFO" ;
+    rdfs:domain bfo:0000003 ;
+    rdfs:range bfo:0000003 ;
+    owl:inverseOf bfo:0000063 ;
+    skos:definition "b preceded by c =Def b precedes c" ;
+    skos:prefLabel "preceded by" .
+
+bfo:0000080 a owl:ObjectProperty ;
+    rdfs:label "quality of"@en ;
+    skos:definition "a quality_of b if and only if a is a quality and b is an entity and a inheres_in b."@en ;
+    skos:prefLabel "quality of"@en .
+
+bfo:0000081 a owl:ObjectProperty ;
+    rdfs:label "role of"@en ;
+    skos:definition "a role_of b if and only if a is a role and b is an entity and a inheres_in b."@en ;
+    skos:prefLabel "role of"@en .
+
+bfo:0000084 a owl:ObjectProperty ;
+    rdfs:label "generically depends on" ;
+    dc:identifier "252-BFO" ;
+    rdfs:domain bfo:0000031 ;
+    owl:inverseOf bfo:0000101 ;
+    skos:definition "b generically depends on c =Def b is a generically dependent continuant & c is an independent continuant that is not a spatial region & at some time t there inheres in c a specifically dependent continuant which concretizes b at t" ;
+    skos:prefLabel "generically depends on" .
+
+bfo:0000086 a owl:ObjectProperty ;
+    rdfs:label "has quality"@en ;
+    skos:definition "a has_quality b if and only if b quality_of a."@en ;
+    skos:prefLabel "has quality"@en .
+
+bfo:0000087 a owl:ObjectProperty ;
+    rdfs:label "has role"@en ;
+    skos:definition "a has_role b if and only if b role_of a."@en ;
+    skos:prefLabel "has role"@en .
+
+bfo:0000108 a owl:ObjectProperty ;
+    rdfs:label "exists at"@en ;
+    skos:definition "a exists_at b if and only if a is a continuant entity and b is a temporal region."@en ;
+    skos:prefLabel "exists at"@en .
+
+bfo:0000115 a owl:ObjectProperty ;
+    rdfs:label "has member part" ;
+    dc:identifier "230-BFO" ;
+    owl:inverseOf bfo:0000129 ;
+    skos:definition "b has member part c =Def c member part of b" ;
+    skos:prefLabel "has member part" .
+
+bfo:0000117 a owl:ObjectProperty ;
+    rdfs:label "has occurrent part" ;
+    dc:identifier "202-BFO" ;
+    owl:inverseOf bfo:0000132 ;
+    skos:definition "b has occurrent part c =Def c occurrent part of b" ;
+    skos:prefLabel "has occurrent part" .
+
+bfo:0000121 a owl:ObjectProperty ;
+    rdfs:label "has temporal part" ;
+    dc:identifier "211-BFO" ;
+    owl:inverseOf bfo:0000139 ;
+    skos:definition "b has temporal part c =Def c temporal part of b" ;
+    skos:prefLabel "has temporal part" .
+
+bfo:0000124 a owl:ObjectProperty ;
+    rdfs:label "location of"@en ;
+    owl:inverseOf bfo:0000171 ;
+    skos:definition "a location_of b if and only if b located_in a."@en ;
+    skos:prefLabel "location of"@en .
+
+bfo:0000127 a owl:ObjectProperty ;
+    rdfs:label "material basis of" ;
+    dc:identifier "244-BFO" ;
+    owl:inverseOf bfo:0000218 ;
+    skos:definition "b material basis of c =Def c has material basis b" ;
+    skos:prefLabel "material basis of" .
+
+bfo:0000153 a owl:ObjectProperty ;
+    rdfs:label "temporally projects onto" ;
+    dc:identifier "080-BFO" ;
+    rdfs:domain bfo:0000011 ;
+    rdfs:range bfo:0000008 ;
+    skos:definition "(Elucidation) temporally projects onto is a relation between a spatiotemporal region s and some temporal region which is the temporal extent of s" ;
+    skos:prefLabel "temporally projects onto" .
+
+bfo:0000178 a owl:ObjectProperty ;
+    rdfs:label "has continuant part" ;
+    dc:identifier "271-BFO" ;
+    rdfs:domain bfo:0000002 ;
+    rdfs:range bfo:0000002 ;
+    owl:inverseOf bfo:0000176 ;
+    skos:definition "b has continuant part c =Def c continuant part of b" ;
+    skos:prefLabel "has continuant part" .
+
+bfo:0000183 a owl:ObjectProperty ;
+    rdfs:label "environs" ;
+    dc:identifier "267-BFO" ;
+    owl:inverseOf bfo:0000066 ;
+    skos:definition "b environs c =Def c occurs in b" ;
+    skos:prefLabel "environs" .
+
+bfo:0000184 a owl:ObjectProperty ;
+    rdfs:label "history of" ;
+    dc:identifier "144-BFO" ;
+    rdfs:domain bfo:0000182 ;
+    rdfs:range bfo:0000040 ;
+    owl:inverseOf bfo:0000185 ;
+    skos:definition "(Elucidation) history of is a relation between history b and material entity c such that b is the unique history of c" ;
+    skos:prefLabel "history of" .
+
+bfo:0000194 a owl:ObjectProperty ;
+    rdfs:label "specifically depended on by" ;
+    dc:identifier "260-BFO" ;
+    owl:inverseOf bfo:0000195 ;
+    skos:definition "b specifically depended on by c =Def c specifically depends on b" ;
+    skos:prefLabel "specifically depended on by" .
+
+bfo:0000196 a owl:ObjectProperty ;
+    rdfs:label "bearer of" ;
+    dc:identifier "053-BFO" ;
+    rdfs:domain bfo:0000004 ;
+    rdfs:range bfo:0000020 ;
+    owl:inverseOf bfo:0000197 ;
+    skos:definition "b bearer of c =Def c inheres in b" ;
+    skos:prefLabel "bearer of" .
+
+bfo:0000199 a owl:ObjectProperty ;
+    rdfs:label "occupies temporal region" ;
+    dc:identifier "132-BFO" ;
+    rdfs:range bfo:0000008 ;
+    skos:definition "p occupies temporal region t =Def p is a process or process boundary & the spatiotemporal region q which p occupies spatiotemporal region is such that q temporally projects onto t" ;
+    skos:prefLabel "occupies temporal region" .
+
+bfo:0000200 a owl:ObjectProperty ;
+    rdfs:label "occupies spatiotemporal region" ;
+    dc:identifier "082-BFO" ;
+    rdfs:range bfo:0000011 ;
+    skos:definition "(Elucidation) occupies spatiotemporal region is a relation between a process or process boundary and the spatiotemporal region which is its spatiotemporal extent" ;
+    skos:prefLabel "occupies spatiotemporal region" .
+
+bfo:0000210 a owl:ObjectProperty ;
+    rdfs:label "occupies spatial region" ;
+    dc:identifier "232-BFO" ;
+    rdfs:domain bfo:0000004 ;
+    rdfs:range bfo:0000006 ;
+    skos:definition "b occupies spatial region r =Def b is an independent continuant that is not a spatial region & there is some time t such that r is the exact spatial region which b occupies at t" ;
+    skos:prefLabel "occupies spatial region" .
+
+bfo:0000216 a owl:ObjectProperty ;
+    rdfs:label "spatially projects onto" ;
+    dc:identifier "246-BFO" ;
+    rdfs:domain bfo:0000011 ;
+    rdfs:range bfo:0000006 ;
+    skos:definition "(Elucidation) spatially projects onto is a relation between some spatiotemporal region s and some spatial region" ;
+    skos:prefLabel "spatially projects onto" .
+
+bfo:0000221 a owl:ObjectProperty ;
+    rdfs:label "first instant of" ;
+    dc:identifier "268-BFO" ;
+    rdfs:domain bfo:0000203 ;
+    rdfs:range bfo:0000008 ;
+    owl:inverseOf bfo:0000222 ;
+    skos:definition "t first instant of t' =Def t is a temporal instant & t' is a temporal region & t is a temporal part of t' & there is no temporal instant t'' such that t'' is a temporal part of t' & t'' precedes t" ;
+    skos:prefLabel "first instant of" .
+
+bfo:0000223 a owl:ObjectProperty ;
+    rdfs:label "last instant of" ;
+    dc:identifier "269-BFO" ;
+    rdfs:domain bfo:0000203 ;
+    rdfs:range bfo:0000008 ;
+    owl:inverseOf bfo:0000224 ;
+    skos:definition "t last instant of t' =Def t is a temporal instant & t' is a temporal region & t is a temporal part of t' & there is no temporal instant t'' such that t'' is a temporal part of t' & t precedes t''" ;
+    skos:prefLabel "last instant of" .
+
+obo:bfo.owl a owl:Ontology ;
+    rdfs:label "Basic Formal Ontology 2020"@en ;
+    dc:contributor "Alan Ruttenberg",
+        "Albert Goldfain",
+        "Barry Smith",
+        "Bill Duncan",
+        "Bjoern Peters",
+        "Chris Mungall",
+        "David Osumi-Sutherland",
+        "Fabian Neuhaus",
+        "James A. Overton",
+        "Janna Hastings",
+        "Jie Zheng",
+        "John Beverley",
+        "Jonathan Bona",
+        "Larry Hunter",
+        "Leonard Jacuzzo",
+        "Ludger Jansen",
+        "Mark Jensen",
+        "Mark Ressler",
+        "Mathias Brochhausen",
+        "Mauricio Almeida",
+        "Melanie Courtot",
+        "Neil Otte",
+        "Pierre Grenon",
+        "Randall Dipert",
+        "Robert Rovetto",
+        "Ron Rudnicki",
+        "Stefan Schulz",
+        "Thomas Bittner",
+        "Werner Ceusters",
+        "Yongqun \"Oliver\" He" ;
+    dcterms:description "Basic Formal Ontology implemented in the Web Ontology Language (OWL 2) with direct semantics."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source <https://github.com/BFO-ontology/BFO-2020> ;
+    dcterms:title "BFO 2020" ;
+    rdfs:comment "The most recent version of this file will always be in the GitHub repository https://github.com/bfo-ontology/bfo-2020",
+        "BFO 2020 is a small, upper level ontology that is designed for use in supporting information retrieval, analysis and integration in scientific and other domains."@en ;
+    owl:versionIRI <http://purl.obolibrary.org/obo/bfo/2020/bfo-core.owl> ;
+    owl:versionInfo "ISO/IEC 21838-2:2020" .
+
+bfo:0000030 a owl:Class ;
+    rdfs:label "object"@en ;
+    rdfs:subClassOf bfo:0000040 ;
+    skos:definition "A material entity that is spatially extended, maximally self-connected and self-contained."@en ;
+    skos:example "a cell",
+        "a machine",
+        "an organism" ;
+    skos:prefLabel "object"@en .
+
+bfo:0000050 a owl:ObjectProperty ;
+    rdfs:label "part of"@en ;
+    skos:definition "a part_of b if and only if a is a part of b."@en ;
+    skos:prefLabel "part of"@en .
+
+bfo:0000054 a owl:ObjectProperty ;
+    rdfs:label "realized in"@en ;
+    skos:definition "a realized_in b if and only if a is a realizable entity and b is a process and a is realized by b."@en ;
+    skos:prefLabel "realized in"@en .
+
+bfo:0000056 a owl:ObjectProperty ;
+    rdfs:label "participates in"@en ;
+    skos:definition "a participates_in b if a is a continuant, b is an occurrent, and a participates in b."@en ;
+    skos:prefLabel "participates in"@en .
+
+bfo:0000059 a owl:ObjectProperty ;
+    rdfs:label "concretizes" ;
+    dc:identifier "256-BFO" ;
+    rdfs:range bfo:0000031 ;
+    skos:definition "b concretizes c =Def b is a process or a specifically dependent continuant & c is a generically dependent continuant & there is some time t such that c is the pattern or content which b shares at t with actual or potential copies" ;
+    skos:prefLabel "concretizes" .
+
+bfo:0000063 a owl:ObjectProperty ;
+    rdfs:label "precedes" ;
+    dc:identifier "270-BFO" ;
+    rdfs:domain bfo:0000003 ;
+    rdfs:range bfo:0000003 ;
+    skos:definition "(Elucidation) precedes is a relation between occurrents o, o' such that if t is the temporal extent of o & t' is the temporal extent of o' then either the last instant of o is before the first instant of o' or the last instant of o is the first instant of o' & neither o nor o' are temporal instants" ;
+    skos:prefLabel "precedes" .
+
+bfo:0000066 a owl:ObjectProperty ;
+    rdfs:label "occurs in"@en ;
+    skos:definition "a occurs_in b if and only if a is a process and b is a material entity or immaterial entity."@en ;
+    skos:prefLabel "occurs in"@en .
+
+bfo:0000101 a owl:ObjectProperty ;
+    rdfs:label "is carrier of" ;
+    dc:identifier "254-BFO" ;
+    rdfs:range bfo:0000031 ;
+    skos:definition "b is carrier of c =Def there is some time t such that c generically depends on b at t" ;
+    skos:prefLabel "is carrier of" .
+
+bfo:0000129 a owl:ObjectProperty ;
+    rdfs:label "member part of" ;
+    dc:identifier "228-BFO" ;
+    rdfs:domain bfo:0000030 ;
+    rdfs:range bfo:0000040 ;
+    skos:definition "b member part of c =Def b is an object & c is a material entity & there is some time t such that there is a spatial region r such that b and c both occupy r at t & b is not a spatial part of c at t & b is demarcated from the remainder of c by a fiat boundary at t" ;
+    skos:prefLabel "member part of" .
+
+bfo:0000132 a owl:ObjectProperty ;
+    rdfs:label "occurrent part of" ;
+    dc:identifier "003-BFO" ;
+    rdfs:domain bfo:0000003 ;
+    rdfs:range bfo:0000003 ;
+    skos:definition "(Elucidation) occurrent part of is a relation between occurrents b and c when b is part of c" ;
+    skos:prefLabel "occurrent part of" .
+
+bfo:0000139 a owl:ObjectProperty ;
+    rdfs:label "temporal part of" ;
+    dc:identifier "078-BFO" ;
+    rdfs:domain bfo:0000003 ;
+    rdfs:range bfo:0000003 ;
+    skos:definition "b temporal part of c =Def b occurrent part of c & (b and c are temporal regions) or (b and c are spatiotemporal regions) or (b and c are processes) or (b and c are process boundaries)" ;
+    skos:prefLabel "temporal part of" .
+
+bfo:0000171 a owl:ObjectProperty ;
+    rdfs:label "located in"@en ;
+    skos:definition "a located_in b if and only if a and b are independent continuants and some spatial region occupied by a is part of some spatial region occupied by b."@en ;
+    skos:prefLabel "located in"@en .
+
+bfo:0000176 a owl:ObjectProperty ;
+    rdfs:label "continuant part of" ;
+    dc:identifier "221-BFO" ;
+    rdfs:domain bfo:0000002 ;
+    rdfs:range bfo:0000002 ;
+    skos:definition "b continuant part of c =Def b and c are continuants & there is some time t such that b is part of c at t" ;
+    skos:prefLabel "continuant part of" .
+
+bfo:0000185 a owl:ObjectProperty ;
+    rdfs:label "has history" ;
+    dc:identifier "145-BFO" ;
+    rdfs:domain bfo:0000040 ;
+    rdfs:range bfo:0000182 ;
+    skos:definition "b has history c =Def c history of b" ;
+    skos:prefLabel "has history" .
+
+bfo:0000195 a owl:ObjectProperty ;
+    rdfs:label "specifically depends on" ;
+    dc:identifier "012-BFO" ;
+    rdfs:domain bfo:0000020 ;
+    rdfs:range bfo:0000004 ;
+    skos:definition "(Elucidation) specifically depends on is a relation between a specifically dependent continuant and an independent continuant which serves as its bearer" ;
+    skos:prefLabel "specifically depends on" .
+
+bfo:0000197 a owl:ObjectProperty ;
+    rdfs:label "inheres in" ;
+    dc:identifier "051-BFO" ;
+    rdfs:domain bfo:0000020 ;
+    rdfs:range bfo:0000004 ;
+    skos:definition "b inheres in c =Def b is a specifically dependent continuant & c is an independent continuant that is not a spatial region & b specifically depends on c" ;
+    skos:prefLabel "inheres in" .
+
+bfo:0000218 a owl:ObjectProperty ;
+    rdfs:label "has material basis" ;
+    dc:identifier "242-BFO" ;
+    rdfs:domain bfo:0000016 ;
+    rdfs:range bfo:0000040 ;
+    skos:definition "b has material basis c =Def b is a disposition & c is a material entity & there is some time t such that b exists at t & c exists at t & c is a bearer of b at t" ;
+    skos:prefLabel "has material basis" .
+
+bfo:0000222 a owl:ObjectProperty ;
+    rdfs:label "has first instant" ;
+    dc:identifier "261-BFO" ;
+    rdfs:domain bfo:0000008 ;
+    rdfs:range bfo:0000203 ;
+    skos:definition "t has first instant t' =Def t' first instant of t" ;
+    skos:prefLabel "has first instant" .
+
+bfo:0000224 a owl:ObjectProperty ;
+    rdfs:label "has last instant" ;
+    dc:identifier "215-BFO" ;
+    rdfs:domain bfo:0000008 ;
+    rdfs:range bfo:0000203 ;
+    skos:definition "t has last instant t' =Def t' last instant of t" ;
+    skos:prefLabel "has last instant" .
+
+bfo:0000001 a owl:Class ;
+    rdfs:label "entity"@en ;
+    skos:definition "An entity is anything that exists or has existed or will exist."@en ;
+    skos:prefLabel "entity"@en .
+
+bfo:0000006 a owl:Class ;
+    rdfs:label "spatial region"@en ;
+    rdfs:subClassOf bfo:0000141 ;
+    skos:definition "A spatial region is a continuant entity that is a continuant part of the spatial projection of a portion of spacetime at a time."@en ;
+    skos:prefLabel "spatial region"@en .
+
+bfo:0000016 a owl:Class ;
+    rdfs:label "disposition"@en ;
+    rdfs:subClassOf bfo:0000017 ;
+    skos:definition "A disposition is a realizable entity that essentially causes a specific process or transformation in the object in which it inheres."@en ;
+    skos:example "the disposition of salt to dissolve in water" ;
+    skos:prefLabel "disposition"@en .
+
+bfo:0000017 a owl:Class ;
+    rdfs:label "realizable entity"@en ;
+    rdfs:subClassOf bfo:0000020 ;
+    skos:definition "A realizable entity is a specifically dependent continuant that can be realized in or during a process."@en ;
+    skos:prefLabel "realizable entity"@en .
+
+bfo:0000141 a owl:Class ;
+    rdfs:label "immaterial entity"@en ;
+    rdfs:subClassOf bfo:0000004 ;
+    skos:definition "An independent continuant that is not a material entity."@en ;
+    skos:prefLabel "immaterial entity"@en .
+
+bfo:0000011 a owl:Class ;
+    rdfs:label "spatiotemporal region"@en ;
+    rdfs:subClassOf bfo:0000003 ;
+    skos:definition "A spatiotemporal region is an occurrent that is part of spacetime."@en ;
+    skos:prefLabel "spatiotemporal region"@en .
+
+bfo:0000031 a owl:Class ;
+    rdfs:label "generically dependent continuant"@en ;
+    rdfs:subClassOf bfo:0000002 ;
+    skos:definition "A continuant that is dependent on one or more other entities in such a way that, if one or more of the latter entities ceases to exist, then it ceases to exist."@en ;
+    skos:prefLabel "generically dependent continuant"@en .
+
+bfo:0000020 a owl:Class ;
+    rdfs:label "specifically dependent continuant"@en ;
+    rdfs:subClassOf bfo:0000002 ;
+    skos:definition "A continuant that inheres in or is borne by other entities."@en ;
+    skos:prefLabel "specifically dependent continuant"@en .
+
+bfo:0000040 a owl:Class ;
+    rdfs:label "material entity"@en ;
+    rdfs:subClassOf bfo:0000004 ;
+    skos:definition "A material entity is an independent continuant that has some portion of matter as proper or improper continuant part."@en ;
+    skos:example "a human being",
+        "the planet earth",
+        "this aggregate of molecules" ;
+    skos:prefLabel "material entity"@en .
+
+bfo:0000004 a owl:Class ;
+    rdfs:label "independent continuant"@en ;
+    rdfs:subClassOf bfo:0000002 ;
+    skos:definition "An independent continuant that is a bearer of qualities and roles."@en ;
+    skos:prefLabel "independent continuant"@en .
+
+bfo:0000008 a owl:Class ;
+    rdfs:label "temporal region"@en ;
+    rdfs:subClassOf bfo:0000003 ;
+    skos:definition "A temporal region is an occurrent that is part of time."@en ;
+    skos:prefLabel "temporal region"@en .
+
+bfo:0000002 a owl:Class ;
+    rdfs:label "continuant"@en ;
+    rdfs:subClassOf bfo:0000001 ;
+    skos:definition "A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity."@en ;
+    skos:prefLabel "continuant"@en .
+
+bfo:0000003 a owl:Class ;
+    rdfs:label "occurrent"@en ;
+    rdfs:subClassOf bfo:0000001 ;
+    skos:definition "An occurrent is an entity that unfolds itself in time or it is the start or end of such an entity or it is a temporal or spatiotemporal region."@en ;
+    skos:prefLabel "occurrent"@en .
+

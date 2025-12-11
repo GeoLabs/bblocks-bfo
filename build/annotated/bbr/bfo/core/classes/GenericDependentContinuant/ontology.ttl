@@ -1,0 +1,16 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000031 a owl:Class ;
+    rdfs:label "generically dependent continuant"@en ;
+    dc:identifier "074-BFO" ;
+    rdfs:subClassOf bfo:0000002 ;
+    skos:definition "(Elucidation) A generically dependent continuant is an entity that exists in virtue of the fact that there is at least one of what may be multiple copies"@en ;
+    skos:example "The pdf file on your laptop"@en,
+        "the content of a book"@en,
+        "the pattern of a musical score"@en ;
+    skos:prefLabel "generically dependent continuant"@en .
+

@@ -1,0 +1,14 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000146 a owl:Class ;
+    rdfs:label "fiat surface" ;
+    dc:identifier "146-BFO" ;
+    rdfs:subClassOf bfo:0000140 ;
+    skos:definition "(Elucidation) A fiat surface is a two-dimensional continuant fiat boundary that is self-connected" ;
+    skos:example "The surface of the Earth; the plane separating the smoking from the non-smoking zone in a restaurant" ;
+    skos:prefLabel "fiat surface" .
+

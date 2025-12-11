@@ -1,0 +1,71 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.ProcessBoundary",
+  "name": "BFO Process Boundary",
+  "abstract": "A process boundary is a temporal part of a process on the instant at which the process starts or ends",
+  "status": "under-development",
+  "dateTimeAddition": "2025-11-26T00:00:00Z",
+  "itemClass": "schema",
+  "register": "ogc-bfo",
+  "version": "2020",
+  "dateOfLastChange": "2025-12-11",
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.Occurrent"
+  ],
+  "sources": [
+    {
+      "title": "BFO 2020 - Process Boundary",
+      "link": "https://github.com/BFO-ontology/BFO-2020"
+    }
+  ],
+  "scope": "stable",
+  "tags": [
+    "ontology",
+    "bfo",
+    "process-boundary",
+    "occurrent"
+  ],
+  "group": "Basic Formal Ontology",
+  "shaclRules": [],
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ProcessBoundary/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/context.jsonld",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ProcessBoundary/",
+  "rdfData": [],
+  "validationPassed": true,
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ProcessBoundary/",
+  "description": "# Processboundary\n\n## Description\n\nBFO ProcessBoundary\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000035\n- **Identifier**: 084-BFO\n- **Label**: ProcessBoundary\n- **SubClass Of**: BFO_0000003\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000035](http://purl.obolibrary.org/obo/BFO_0000035)\n",
+  "examples": [
+    {
+      "title": "Process Boundary Example",
+      "description": "Example of a process boundary (birth event)",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/process-boundary.json",
+          "code": "{\n  \"type\": \"ProcessBoundary\",\n  \"id\": \"http://example.org/process-boundary/birth-001\",\n  \"label\": \"Birth of John Doe\"\n}\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ProcessBoundary/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/context.jsonld\",\n  \"type\": \"ProcessBoundary\",\n  \"id\": \"http://example.org/process-boundary/birth-001\",\n  \"label\": \"Birth of John Doe\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ProcessBoundary/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/process-boundary/birth-001> a <file:///github/workspace/ProcessBoundary> ;\n    rdfs:label \"Birth of John Doe\" .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ProcessBoundary/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft-07/schema#\ndescription: BFO Process Boundary - a temporal part of a process at its start or end\ntype: object\nproperties:\n  type:\n    type: string\n    const: ProcessBoundary\n    x-jsonld-id: '@type'\n  id:\n    type: string\n    format: uri\n    x-jsonld-id: '@id'\n  label:\n    type: string\n    x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label\nrequired:\n- type\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n  rdfs: http://www.w3.org/2000/01/rdf-schema#\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/ProcessBoundary"
+}

@@ -1,0 +1,66 @@
+
+
+{
+  "itemIdentifier": "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
+  "$schema": "https://raw.githubusercontent.com/opengeospatial/bblocks-postprocess/master/ogc/bblocks/metadata-schema.yaml",
+  "name": "Two-Dimensional Spatial Region",
+  "abstract": "BFO two-dimensional spatial region class",
+  "description": "# Twodimensionalspatialregion\n\n## Description\n\nBFO TwoDimensionalSpatialRegion\n\n## BFO Specification\n\n- **IRI**: http://purl.obolibrary.org/obo/BFO_0000009\n- **Identifier**: 009-BFO\n- **Label**: TwoDimensionalSpatialRegion\n- **SubClass Of**: BFO_0000006\n\n## References\n\n- [BFO 2020 Specification](https://basic-formal-ontology.org/bfo-2020.html)\n- [OBO Foundry BFO_0000009](http://purl.obolibrary.org/obo/BFO_0000009)\n",
+  "version": "2020",
+  "register": "ogc-building-block-register",
+  "status": "stable",
+  "dateTimeAddition": "2025-01-01T00:00:00Z",
+  "itemClass": "schema",
+  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/context.jsonld",
+  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalSpatialRegion/context.jsonld",
+  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalSpatialRegion/schema.yaml",
+  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalSpatialRegion/",
+  "validationPassed": true,
+  "tags": [
+    "BFO",
+    "ontology",
+    "spatial region"
+  ],
+  "shaclRules": [],
+  "dependsOn": [
+    "ogc.bbr.bfo.core.classes.SpatialRegion"
+  ],
+  "scope": "unstable",
+  "group": "BFO Core",
+  "dateOfLastChange": "2025-12-11",
+  "shaclShapes": {},
+  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/ontology.ttl",
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.json"
+  },
+  "rdfData": [],
+  "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/",
+  "examples": [
+    {
+      "title": "Simple TwoDimensionalSpatialRegion Example",
+      "description": "Basic example of a BFO twodimensionalspatialregion",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "examples/example1.json",
+          "code": "{\n  \"id\": \"http://example.org/twodimensionalspatialregion/1\",\n  \"type\": \"twodimensionalspatialregion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/example_1_1.json"
+        },
+        {
+          "language": "jsonld",
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/context.jsonld\",\n  \"id\": \"http://example.org/twodimensionalspatialregion/1\",\n  \"type\": \"twodimensionalspatialregion\"\n}",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/example_1_1.jsonld"
+        },
+        {
+          "language": "ttl",
+          "code": "\n<http://example.org/twodimensionalspatialregion/1> a <file:///github/workspace/twodimensionalspatialregion> .\n\n",
+          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/example_1_1.ttl"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: http://json-schema.org/draft-07/schema#\n$id: https://ogcincubator.github.io/bblocks-bfo/core/classes/TwoDimensionalSpatialRegion\ntitle: Two-Dimensional Spatial Region\ndescription: BFO two-dimensional spatial region (BFO_0000009)\ntype: object\nproperties:\n  id:\n    type: string\n    x-jsonld-id: '@id'\n  type:\n    const: twodimensionalspatialregion\n    x-jsonld-id: '@type'\nx-jsonld-prefixes:\n  bfo: http://purl.obolibrary.org/obo/BFO_\n",
+  "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
+  "gitPath": "_sources/core/classes/TwoDimensionalSpatialRegion"
+}

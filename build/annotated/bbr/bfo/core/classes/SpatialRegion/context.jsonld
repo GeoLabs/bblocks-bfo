@@ -1,0 +1,8 @@
+{
+  "@context": {
+    "id": "@id",
+    "type": "@type",
+    "bfo": "http://purl.obolibrary.org/obo/BFO_",
+    "@version": 1.1
+  }
+}

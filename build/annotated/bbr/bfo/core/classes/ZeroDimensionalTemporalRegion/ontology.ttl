@@ -1,0 +1,14 @@
+@prefix bfo: <http://purl.obolibrary.org/obo/BFO_> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+bfo:0000148 a owl:Class ;
+    rdfs:label "zero-dimensional temporal region" ;
+    dc:identifier "148-BFO" ;
+    rdfs:subClassOf bfo:0000008 ;
+    skos:definition "(Elucidation) A zero-dimensional temporal region is a temporal region that is a whole consisting of one or more separated temporal instants as parts" ;
+    skos:example "A temporal region that is occupied by a process boundary; the moment at which a finger is detached in an industrial accident" ;
+    skos:prefLabel "zero-dimensional temporal region" .
+

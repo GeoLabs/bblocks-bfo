@@ -1,0 +1,6 @@
+path	@id
+/type	@type
+/id	@id
+/label	http://www.w3.org/2000/01/rdf-schema#label
+/role_of	http://purl.obolibrary.org/obo/BFO_0000081
+/realized_in	http://purl.obolibrary.org/obo/BFO_0000054
