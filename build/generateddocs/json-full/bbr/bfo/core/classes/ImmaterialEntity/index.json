@@ -9,7 +9,7 @@
   "itemClass": "schema",
   "register": "ogc-bfo",
   "version": "2020",
-  "dateOfLastChange": "2025-12-11",
+  "dateOfLastChange": "2025-12-15",
   "dependsOn": [
     "ogc.bbr.bfo.core.classes.IndependentContinuant"
   ],
@@ -29,14 +29,14 @@
   "group": "Basic Formal Ontology",
   "shaclRules": [],
   "shaclShapes": {},
-  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/ontology.ttl",
+  "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/ontology.ttl",
   "schema": {
-    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.yaml",
-    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.json"
+    "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.yaml",
+    "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.json"
   },
-  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ImmaterialEntity/schema.yaml",
-  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld",
-  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ImmaterialEntity/",
+  "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ImmaterialEntity/schema.yaml",
+  "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld",
+  "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ImmaterialEntity/",
   "rdfData": [],
   "validationPassed": true,
   "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ImmaterialEntity/",
@@ -50,17 +50,17 @@
           "language": "json",
           "ref": "examples/immaterialentity.json",
           "code": "{\n  \"type\": \"ImmaterialEntity\",\n  \"id\": \"http://example.org/immaterialentity/001\",\n  \"label\": \"Example ImmaterialEntity\"\n}\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.json"
         },
         {
           "language": "jsonld",
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld\",\n  \"type\": \"ImmaterialEntity\",\n  \"id\": \"http://example.org/immaterialentity/001\",\n  \"label\": \"Example ImmaterialEntity\"\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.jsonld"
+          "code": "{\n  \"@context\": \"https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld\",\n  \"type\": \"ImmaterialEntity\",\n  \"id\": \"http://example.org/immaterialentity/001\",\n  \"label\": \"Example ImmaterialEntity\"\n}",
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.jsonld"
         },
         {
           "language": "ttl",
           "code": "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/immaterialentity/001> a <file:///github/workspace/ImmaterialEntity> ;\n    rdfs:label \"Example ImmaterialEntity\" .\n\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.ttl"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.ttl"
         }
       ]
     }

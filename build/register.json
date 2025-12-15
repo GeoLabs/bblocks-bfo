@@ -2,20 +2,20 @@
   "name": "Basic Formal Ontology Building Blocks",
   "abstract": "Building blocks for Basic Formal Ontology (BFO) - ISO/IEC 21838-2:2020 compliant top-level \nontology providing classes and relations common to all areas of scientific investigation.\n",
   "description": "This repository contains building blocks for **Basic Formal Ontology (BFO)** 2020, a top-level \nontology conformant to the requirements specified in ISO/IEC 21838-1 for top-level ontologies.\n\nBFO contains classes and relations representing content common to all areas of scientific \ninvestigation, such as:\n\n- **Entity**: The root class of all things\n- **Continuant**: Entities that persist through time (objects, qualities, sites)\n- **Occurrent**: Entities that occur or happen in time (processes, temporal regions)\n- **Material Entity**: Physical entities like organisms, artifacts\n- **Process**: Occurrent entities that unfold through time\n- **Quality**: Dependent continuants that are qualities\n- **Role**: Realizable entities that are roles\n\nBFO is used as a top-level architecture by numerous ontologies in:\n\n- The Open Biomedical and Biomedical Ontologies (OBO) Foundry\n- The Industrial Ontologies Foundry (IOF)\n- The Common Core Ontologies (CCO) suite\n\nOntologies conformant to BFO promote interoperability, standardization, and reuse among \ndomain-level ontologies.\n",
-  "modified": "2025-12-11T16:02:18.023493",
+  "modified": "2025-12-15T11:45:58.094841",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"68167baf1c7280295a0aecc42e40ac421e1a4a6d",
-      "shortCommitId": "\"68167b",
-      "date": "2025-12-03T13:13:23+00:00\""
+      "commitId": "\"0e287a8535ea70bdb748af399722b18f2d8f6788",
+      "shortCommitId": "\"0e287a",
+      "date": "2025-12-15T08:49:24+00:00\""
     }
   },
   "gitRepository": "https://github.com/GeoLabs/bblocks-bfo",
   "gitHubRepository": "https://github.com/GeoLabs/bblocks-bfo/blob/master/",
-  "baseURL": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/",
-  "viewerURL": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/",
-  "validationReport": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/report.html",
-  "validationReportJson": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/report.json",
+  "baseURL": "https://geolabs.github.io/bblocks-bfo/",
+  "viewerURL": "https://geolabs.github.io/bblocks-bfo/",
+  "validationReport": "https://geolabs.github.io/bblocks-bfo/build/tests/report.html",
+  "validationReportJson": "https://geolabs.github.io/bblocks-bfo/build/tests/report.json",
   "imports": [
     "https://opengeospatial.github.io/bblocks/register.json",
     "https://ogcincubator.github.io/bblocks-skos/build/register.json"
@@ -30,7 +30,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "sources": [
         {
           "title": "BFO 2020 - Entity",
@@ -47,29 +47,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Entity/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Entity/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Entity/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Entity/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Entity/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Entity/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Entity/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Entity/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Entity/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Entity"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Entity"
         }
       }
     },
@@ -82,7 +82,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Entity"
       ],
@@ -101,29 +101,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Continuant/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Continuant/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Continuant/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Continuant/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Continuant/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Continuant/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Continuant/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Continuant/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Continuant/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Continuant"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Continuant"
         }
       }
     },
@@ -136,7 +136,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Entity"
       ],
@@ -156,29 +156,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Occurrent/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Occurrent/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Occurrent/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Occurrent/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Occurrent/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Occurrent/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Occurrent/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Occurrent/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Occurrent/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Occurrent"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Occurrent"
         }
       }
     },
@@ -191,7 +191,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Continuant"
       ],
@@ -211,29 +211,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/GenericDependentContinuant/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/GenericDependentContinuant/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/GenericDependentContinuant/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/GenericDependentContinuant/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/GenericDependentContinuant/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/GenericDependentContinuant/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/GenericDependentContinuant/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/GenericDependentContinuant/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/GenericDependentContinuant/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.GenericDependentContinuant"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.GenericDependentContinuant"
         }
       }
     },
@@ -246,7 +246,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Continuant"
       ],
@@ -266,29 +266,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/IndependentContinuant/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/IndependentContinuant/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/IndependentContinuant/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/IndependentContinuant/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/IndependentContinuant/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/IndependentContinuant/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/IndependentContinuant/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/IndependentContinuant/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/IndependentContinuant/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/IndependentContinuant/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/IndependentContinuant/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.IndependentContinuant"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.IndependentContinuant"
         }
       }
     },
@@ -301,7 +301,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Continuant"
       ],
@@ -321,29 +321,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/MaterialEntity/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/MaterialEntity/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/MaterialEntity/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/MaterialEntity/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/MaterialEntity/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/MaterialEntity/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/MaterialEntity/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/MaterialEntity/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/MaterialEntity/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.MaterialEntity"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.MaterialEntity"
         }
       }
     },
@@ -356,7 +356,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Continuant"
       ],
@@ -376,29 +376,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Quality/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Quality/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Quality/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Quality/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Quality/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Quality/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Quality/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Quality/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Quality/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Quality/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Quality/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Quality/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Quality/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Quality/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Quality/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Quality/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Quality/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Quality"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Quality"
         }
       }
     },
@@ -411,7 +411,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Continuant"
       ],
@@ -431,29 +431,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Role/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Role/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Role/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Role/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Role/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Role/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Role/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Role/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Role/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Role/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Role/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Role/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Role/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Role/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Role/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Role/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Role/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Role"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Role"
         }
       }
     },
@@ -466,7 +466,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Continuant"
       ],
@@ -486,29 +486,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpecificallyDependentContinuant/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpecificallyDependentContinuant/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpecificallyDependentContinuant/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpecificallyDependentContinuant/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant"
         }
       }
     },
@@ -521,7 +521,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Occurrent"
       ],
@@ -541,29 +541,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Process/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Process/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Process/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Process/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Process/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Process/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Process/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Process/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Process/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Process/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Process/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Process/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Process/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Process"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Process"
         }
       }
     },
@@ -576,7 +576,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Occurrent"
       ],
@@ -596,29 +596,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ProcessBoundary/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ProcessBoundary/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ProcessBoundary/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ProcessBoundary/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ProcessBoundary/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ProcessBoundary/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ProcessBoundary/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ProcessBoundary/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ProcessBoundary/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ProcessBoundary/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ProcessBoundary/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ProcessBoundary"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ProcessBoundary"
         }
       }
     },
@@ -631,7 +631,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Occurrent"
       ],
@@ -651,29 +651,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatiotemporalRegion/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatiotemporalRegion/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpatiotemporalRegion/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpatiotemporalRegion/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/SpatiotemporalRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/SpatiotemporalRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/SpatiotemporalRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/SpatiotemporalRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.SpatiotemporalRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.SpatiotemporalRegion"
         }
       }
     },
@@ -686,7 +686,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Occurrent"
       ],
@@ -706,29 +706,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalRegion/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalRegion/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalRegion/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalRegion/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalRegion/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TemporalRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TemporalRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TemporalRegion"
         }
       }
     },
@@ -741,7 +741,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.IndependentContinuant"
       ],
@@ -761,29 +761,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ImmaterialEntity/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ImmaterialEntity/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ImmaterialEntity/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ImmaterialEntity/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ImmaterialEntity/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ImmaterialEntity/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ImmaterialEntity/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ImmaterialEntity/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ImmaterialEntity/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ImmaterialEntity"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ImmaterialEntity"
         }
       }
     },
@@ -798,10 +798,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatObjectPart/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatObjectPart/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatObjectPart/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatObjectPart/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatObjectPart/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatObjectPart/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatObjectPart/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatObjectPart/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -814,27 +814,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatObjectPart/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatObjectPart/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/FiatObjectPart/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/FiatObjectPart/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/FiatObjectPart/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/FiatObjectPart/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/FiatObjectPart/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.FiatObjectPart"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.FiatObjectPart"
         }
       }
     },
@@ -849,10 +849,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Object/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Object/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Object/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -865,27 +865,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Object/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Object/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Object/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Object/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Object/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Object"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Object"
         }
       }
     },
@@ -900,10 +900,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ObjectAggregate/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ObjectAggregate/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ObjectAggregate/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ObjectAggregate/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ObjectAggregate/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ObjectAggregate/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ObjectAggregate/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ObjectAggregate/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -916,27 +916,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ObjectAggregate/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ObjectAggregate/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ObjectAggregate/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ObjectAggregate/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ObjectAggregate/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ObjectAggregate/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ObjectAggregate/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ObjectAggregate"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ObjectAggregate"
         }
       }
     },
@@ -951,10 +951,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RelationalQuality/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/RelationalQuality/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/RelationalQuality/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/RelationalQuality/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RelationalQuality/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/RelationalQuality/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/RelationalQuality/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/RelationalQuality/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -966,27 +966,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RelationalQuality/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RelationalQuality/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/RelationalQuality/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/RelationalQuality/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/RelationalQuality/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/RelationalQuality/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/RelationalQuality/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.RelationalQuality"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.RelationalQuality"
         }
       }
     },
@@ -999,7 +999,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant"
       ],
@@ -1019,29 +1019,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RealizableEntity/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RealizableEntity/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/RealizableEntity/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RealizableEntity/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/RealizableEntity/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/RealizableEntity/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RealizableEntity/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/RealizableEntity/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/RealizableEntity/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/RealizableEntity/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/RealizableEntity/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/RealizableEntity/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/RealizableEntity/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.RealizableEntity"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.RealizableEntity"
         }
       }
     },
@@ -1056,10 +1056,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/History/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/History/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/History/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/History/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/History/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/History/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/History/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/History/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1071,27 +1071,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/History/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/History/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/History/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/History/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/History/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/History/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/History/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/History/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/History/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/History/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/History/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.History"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.History"
         }
       }
     },
@@ -1106,10 +1106,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalTemporalRegion/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalTemporalRegion/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalTemporalRegion/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalTemporalRegion/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalTemporalRegion/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalTemporalRegion/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1122,27 +1122,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/OneDimensionalTemporalRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion"
         }
       }
     },
@@ -1157,10 +1157,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalTemporalRegion/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalTemporalRegion/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalTemporalRegion/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalTemporalRegion/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalTemporalRegion/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalTemporalRegion/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1173,27 +1173,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion"
         }
       }
     },
@@ -1208,10 +1208,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ContinuantFiatBoundary/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ContinuantFiatBoundary/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ContinuantFiatBoundary/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ContinuantFiatBoundary/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ContinuantFiatBoundary/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ContinuantFiatBoundary/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1224,27 +1224,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ContinuantFiatBoundary/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ContinuantFiatBoundary/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ContinuantFiatBoundary/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ContinuantFiatBoundary/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ContinuantFiatBoundary/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ContinuantFiatBoundary"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ContinuantFiatBoundary"
         }
       }
     },
@@ -1257,7 +1257,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.ImmaterialEntity"
       ],
@@ -1277,29 +1277,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Site/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Site/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Site/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Site/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Site/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Site/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Site/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Site/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Site/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Site/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Site/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Site/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Site/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Site"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Site"
         }
       }
     },
@@ -1314,10 +1314,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatialRegion/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatialRegion/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatialRegion/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatialRegion/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatialRegion/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpatialRegion/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpatialRegion/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpatialRegion/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1330,27 +1330,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatialRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatialRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/SpatialRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/SpatialRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/SpatialRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/SpatialRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/SpatialRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.SpatialRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.SpatialRegion"
         }
       }
     },
@@ -1363,7 +1363,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.RealizableEntity"
       ],
@@ -1383,29 +1383,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Disposition/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Disposition/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Disposition/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Disposition/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Disposition/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Disposition/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Disposition/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Disposition/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Disposition/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Disposition"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Disposition"
         }
       }
     },
@@ -1420,10 +1420,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInterval/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInterval/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInterval/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInterval/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInterval/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInterval/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInterval/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1436,27 +1436,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInterval/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TemporalInterval/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInterval/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInterval/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInterval/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInterval/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TemporalInterval"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TemporalInterval"
         }
       }
     },
@@ -1471,10 +1471,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInstant/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInstant/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInstant/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInstant/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInstant/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInstant/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInstant/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1487,27 +1487,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInstant/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TemporalInstant/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInstant/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInstant/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInstant/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInstant/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TemporalInstant"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TemporalInstant"
         }
       }
     },
@@ -1522,10 +1522,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatPoint/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatPoint/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatPoint/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatPoint/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatPoint/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatPoint/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatPoint/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatPoint/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1538,27 +1538,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatPoint/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatPoint/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/FiatPoint/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/FiatPoint/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/FiatPoint/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/FiatPoint/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/FiatPoint/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.FiatPoint"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.FiatPoint"
         }
       }
     },
@@ -1573,10 +1573,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatSurface/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatSurface/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatSurface/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatSurface/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatSurface/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatSurface/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatSurface/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatSurface/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1589,27 +1589,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatSurface/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatSurface/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/FiatSurface/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/FiatSurface/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/FiatSurface/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/FiatSurface/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/FiatSurface/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.FiatSurface"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.FiatSurface"
         }
       }
     },
@@ -1624,10 +1624,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1640,27 +1640,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary"
         }
       }
     },
@@ -1675,10 +1675,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalSpatialRegion/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalSpatialRegion/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalSpatialRegion/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalSpatialRegion/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalSpatialRegion/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalSpatialRegion/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1691,27 +1691,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/OneDimensionalSpatialRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion"
         }
       }
     },
@@ -1726,10 +1726,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ThreeDimensionalSpatialRegion/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ThreeDimensionalSpatialRegion/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1742,27 +1742,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion"
         }
       }
     },
@@ -1777,10 +1777,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalSpatialRegion/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalSpatialRegion/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalSpatialRegion/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalSpatialRegion/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalSpatialRegion/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalSpatialRegion/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1793,27 +1793,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion"
         }
       }
     },
@@ -1828,10 +1828,10 @@
       "status": "stable",
       "dateTimeAddition": "2025-01-01T00:00:00Z",
       "itemClass": "schema",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/context.jsonld",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalSpatialRegion/context.jsonld",
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalSpatialRegion/schema.yaml",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalSpatialRegion/",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/context.jsonld",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalSpatialRegion/context.jsonld",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalSpatialRegion/schema.yaml",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalSpatialRegion/",
       "validationPassed": true,
       "tags": [
         "BFO",
@@ -1844,27 +1844,27 @@
       ],
       "scope": "unstable",
       "group": "BFO Core",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.json"
       },
       "rdfData": [],
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion"
         }
       }
     },
@@ -1877,7 +1877,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "dependsOn": [
         "ogc.bbr.bfo.core.classes.Disposition"
       ],
@@ -1897,29 +1897,29 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "shaclShapes": {},
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Function/ontology.ttl",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Function/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Function/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Function/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Function/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Function/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Function/schema.yaml",
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Function/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Function/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Function/schema.yaml",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Function/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Function/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Function/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Function/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Function/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Function/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Function/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Function"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Function"
         }
       }
     },
@@ -1932,7 +1932,7 @@
       "itemClass": "schema",
       "register": "ogc-bfo",
       "version": "2020",
-      "dateOfLastChange": "2025-12-11",
+      "dateOfLastChange": "2025-12-15",
       "sources": [
         {
           "title": "BFO 2020 GitHub Repository",
@@ -1966,43 +1966,43 @@
       "group": "Basic Formal Ontology",
       "shaclRules": [],
       "dependsOn": [
-        "ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion",
-        "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
-        "ogc.bbr.bfo.core.classes.TemporalInterval",
-        "ogc.bbr.bfo.core.classes.FiatPoint",
-        "ogc.bbr.bfo.core.classes.Disposition",
-        "ogc.bbr.bfo.core.classes.ProcessBoundary",
-        "ogc.bbr.bfo.core.classes.MaterialEntity",
-        "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
-        "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary",
-        "ogc.bbr.bfo.core.classes.FiatObjectPart",
-        "ogc.bbr.bfo.core.classes.Role",
-        "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
-        "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
-        "ogc.bbr.bfo.core.classes.ImmaterialEntity",
-        "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
-        "ogc.bbr.bfo.core.classes.Process",
-        "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
-        "ogc.bbr.bfo.core.classes.TemporalInstant",
-        "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
         "ogc.bbr.bfo.core.classes.RealizableEntity",
-        "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion",
-        "ogc.bbr.bfo.core.classes.Occurrent",
-        "ogc.bbr.bfo.core.classes.Entity",
-        "ogc.bbr.bfo.core.classes.RelationalQuality",
-        "ogc.bbr.bfo.core.classes.History",
-        "ogc.bbr.bfo.core.classes.Site",
         "ogc.bbr.bfo.core.classes.TemporalRegion",
-        "ogc.bbr.bfo.core.classes.SpatialRegion",
+        "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
         "ogc.bbr.bfo.core.classes.Object",
-        "ogc.bbr.bfo.core.classes.Function",
-        "ogc.bbr.bfo.core.classes.Quality",
-        "ogc.skos.concept",
-        "ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion",
-        "ogc.bbr.bfo.core.classes.FiatSurface",
-        "ogc.bbr.bfo.core.classes.IndependentContinuant",
         "ogc.bbr.bfo.core.classes.ObjectAggregate",
-        "ogc.bbr.bfo.core.classes.Continuant"
+        "ogc.bbr.bfo.core.classes.FiatObjectPart",
+        "ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion",
+        "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
+        "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
+        "ogc.bbr.bfo.core.classes.FiatPoint",
+        "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion",
+        "ogc.bbr.bfo.core.classes.IndependentContinuant",
+        "ogc.skos.concept",
+        "ogc.bbr.bfo.core.classes.FiatSurface",
+        "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
+        "ogc.bbr.bfo.core.classes.TemporalInstant",
+        "ogc.bbr.bfo.core.classes.Process",
+        "ogc.bbr.bfo.core.classes.History",
+        "ogc.bbr.bfo.core.classes.ImmaterialEntity",
+        "ogc.bbr.bfo.core.classes.ProcessBoundary",
+        "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
+        "ogc.bbr.bfo.core.classes.Quality",
+        "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
+        "ogc.bbr.bfo.core.classes.Disposition",
+        "ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion",
+        "ogc.bbr.bfo.core.classes.Entity",
+        "ogc.bbr.bfo.core.classes.Continuant",
+        "ogc.bbr.bfo.core.classes.SpatialRegion",
+        "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary",
+        "ogc.bbr.bfo.core.classes.Occurrent",
+        "ogc.bbr.bfo.core.classes.Role",
+        "ogc.bbr.bfo.core.classes.RelationalQuality",
+        "ogc.bbr.bfo.core.classes.TemporalInterval",
+        "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
+        "ogc.bbr.bfo.core.classes.Function",
+        "ogc.bbr.bfo.core.classes.Site",
+        "ogc.bbr.bfo.core.classes.MaterialEntity"
       ],
       "highlighted": true,
       "shaclShapes": {
@@ -2013,33 +2013,33 @@
           "https://ogcincubator.github.io/bblocks-skos/_sources/common/rules.shacl"
         ]
       },
-      "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld",
-      "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/ontology.ttl",
+      "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/context.jsonld",
+      "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/ontology.ttl",
       "schema": {
-        "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.yaml",
-        "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.json"
+        "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/schema.yaml",
+        "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/schema.json"
       },
-      "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/schema.yaml",
-      "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/context.jsonld",
-      "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/",
+      "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/schema.yaml",
+      "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/context.jsonld",
+      "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/",
       "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/",
       "documentation": {
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/index.md"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/index.md"
         },
         "json-full": {
           "mediatype": "application/json",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/index.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core"
+          "url": "https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core"
         }
       }
     }
   ],
-  "remoteCacheDir": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/_cache"
+  "remoteCacheDir": "https://geolabs.github.io/bblocks-bfo/build/annotated/_cache"
 }

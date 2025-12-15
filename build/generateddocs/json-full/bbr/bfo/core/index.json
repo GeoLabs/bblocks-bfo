@@ -9,7 +9,7 @@
   "itemClass": "schema",
   "register": "ogc-bfo",
   "version": "2020",
-  "dateOfLastChange": "2025-12-11",
+  "dateOfLastChange": "2025-12-15",
   "sources": [
     {
       "title": "BFO 2020 GitHub Repository",
@@ -43,43 +43,43 @@
   "group": "Basic Formal Ontology",
   "shaclRules": [],
   "dependsOn": [
-    "ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion",
-    "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
-    "ogc.bbr.bfo.core.classes.TemporalInterval",
-    "ogc.bbr.bfo.core.classes.FiatPoint",
-    "ogc.bbr.bfo.core.classes.Disposition",
-    "ogc.bbr.bfo.core.classes.ProcessBoundary",
-    "ogc.bbr.bfo.core.classes.MaterialEntity",
-    "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
-    "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary",
-    "ogc.bbr.bfo.core.classes.FiatObjectPart",
-    "ogc.bbr.bfo.core.classes.Role",
-    "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
-    "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
-    "ogc.bbr.bfo.core.classes.ImmaterialEntity",
-    "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
-    "ogc.bbr.bfo.core.classes.Process",
-    "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
-    "ogc.bbr.bfo.core.classes.TemporalInstant",
-    "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
     "ogc.bbr.bfo.core.classes.RealizableEntity",
-    "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion",
-    "ogc.bbr.bfo.core.classes.Occurrent",
-    "ogc.bbr.bfo.core.classes.Entity",
-    "ogc.bbr.bfo.core.classes.RelationalQuality",
-    "ogc.bbr.bfo.core.classes.History",
-    "ogc.bbr.bfo.core.classes.Site",
     "ogc.bbr.bfo.core.classes.TemporalRegion",
-    "ogc.bbr.bfo.core.classes.SpatialRegion",
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
     "ogc.bbr.bfo.core.classes.Object",
-    "ogc.bbr.bfo.core.classes.Function",
-    "ogc.bbr.bfo.core.classes.Quality",
-    "ogc.skos.concept",
-    "ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion",
-    "ogc.bbr.bfo.core.classes.FiatSurface",
-    "ogc.bbr.bfo.core.classes.IndependentContinuant",
     "ogc.bbr.bfo.core.classes.ObjectAggregate",
-    "ogc.bbr.bfo.core.classes.Continuant"
+    "ogc.bbr.bfo.core.classes.FiatObjectPart",
+    "ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
+    "ogc.bbr.bfo.core.classes.FiatPoint",
+    "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion",
+    "ogc.bbr.bfo.core.classes.IndependentContinuant",
+    "ogc.skos.concept",
+    "ogc.bbr.bfo.core.classes.FiatSurface",
+    "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.TemporalInstant",
+    "ogc.bbr.bfo.core.classes.Process",
+    "ogc.bbr.bfo.core.classes.History",
+    "ogc.bbr.bfo.core.classes.ImmaterialEntity",
+    "ogc.bbr.bfo.core.classes.ProcessBoundary",
+    "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
+    "ogc.bbr.bfo.core.classes.Quality",
+    "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
+    "ogc.bbr.bfo.core.classes.Disposition",
+    "ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion",
+    "ogc.bbr.bfo.core.classes.Entity",
+    "ogc.bbr.bfo.core.classes.Continuant",
+    "ogc.bbr.bfo.core.classes.SpatialRegion",
+    "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary",
+    "ogc.bbr.bfo.core.classes.Occurrent",
+    "ogc.bbr.bfo.core.classes.Role",
+    "ogc.bbr.bfo.core.classes.RelationalQuality",
+    "ogc.bbr.bfo.core.classes.TemporalInterval",
+    "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
+    "ogc.bbr.bfo.core.classes.Function",
+    "ogc.bbr.bfo.core.classes.Site",
+    "ogc.bbr.bfo.core.classes.MaterialEntity"
   ],
   "highlighted": true,
   "shaclShapes": {
@@ -90,15 +90,15 @@
       "https://ogcincubator.github.io/bblocks-skos/_sources/common/rules.shacl"
     ]
   },
-  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld",
-  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/ontology.ttl",
+  "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/context.jsonld",
+  "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/ontology.ttl",
   "schema": {
-    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.yaml",
-    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.json"
+    "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/schema.yaml",
+    "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/schema.json"
   },
-  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/schema.yaml",
-  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/context.jsonld",
-  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/",
+  "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/schema.yaml",
+  "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/context.jsonld",
+  "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/",
   "rdfData": [],
   "validationPassed": true,
   "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/",
@@ -112,17 +112,17 @@
           "language": "json",
           "ref": "examples/material-entity.json",
           "code": "{\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/human-001\",\n  \"label\": \"John Doe\",\n  \"definition\": \"A particular human organism\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/patient-001\",\n      \"label\": \"patient role\"\n    }\n  ],\n  \"participates_in\": [\n    {\n      \"type\": \"Process\",\n      \"id\": \"http://example.org/process/surgery-001\",\n      \"label\": \"surgical procedure\"\n    }\n  ]\n}\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_1_1.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_1_1.json"
         },
         {
           "language": "jsonld",
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld\",\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/human-001\",\n  \"label\": \"John Doe\",\n  \"definition\": \"A particular human organism\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/patient-001\",\n      \"label\": \"patient role\"\n    }\n  ],\n  \"participates_in\": [\n    {\n      \"type\": \"Process\",\n      \"id\": \"http://example.org/process/surgery-001\",\n      \"label\": \"surgical procedure\"\n    }\n  ]\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_1_1.jsonld"
+          "code": "{\n  \"@context\": \"https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/context.jsonld\",\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/human-001\",\n  \"label\": \"John Doe\",\n  \"definition\": \"A particular human organism\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/patient-001\",\n      \"label\": \"patient role\"\n    }\n  ],\n  \"participates_in\": [\n    {\n      \"type\": \"Process\",\n      \"id\": \"http://example.org/process/surgery-001\",\n      \"label\": \"surgical procedure\"\n    }\n  ]\n}",
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_1_1.jsonld"
         },
         {
           "language": "ttl",
           "code": "@prefix obo: <http://purl.obolibrary.org/obo/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/organism/human-001> a obo:BFO_0000040 ;\n    rdfs:label \"John Doe\" ;\n    obo:BFO_0000056 <http://example.org/process/surgery-001> ;\n    obo:BFO_0000086 <http://example.org/quality/mass-001> ;\n    obo:BFO_0000087 <http://example.org/role/patient-001> ;\n    obo:IAO_0000115 \"A particular human organism\" .\n\n<http://example.org/process/surgery-001> a obo:BFO_0000015 ;\n    rdfs:label \"surgical procedure\" .\n\n<http://example.org/quality/mass-001> a obo:BFO_0000019 ;\n    rdfs:label \"mass of 75kg\" .\n\n<http://example.org/role/patient-001> a obo:BFO_0000023 ;\n    rdfs:label \"patient role\" .\n\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_1_1.ttl"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_1_1.ttl"
         }
       ]
     },
@@ -134,17 +134,17 @@
           "language": "json",
           "ref": "examples/process.json",
           "code": "{\n  \"type\": \"Process\",\n  \"id\": \"http://example.org/process/manufacturing-001\",\n  \"label\": \"Manufacturing Process\",\n  \"definition\": \"A process of manufacturing a mechanical component\",\n  \"has_participant\": [\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/machine-001\",\n      \"label\": \"CNC Machine\"\n    },\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/operator-001\",\n      \"label\": \"Machine Operator\"\n    }\n  ],\n  \"occurs_in\": {\n    \"type\": \"Site\",\n    \"id\": \"http://example.org/site/factory-floor-001\",\n    \"label\": \"Factory Floor Area A\"\n  },\n  \"exists_at\": {\n    \"type\": \"TemporalRegion\",\n    \"id\": \"http://example.org/time/interval-001\",\n    \"label\": \"2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z\"\n  }\n}\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_2_1.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_2_1.json"
         },
         {
           "language": "jsonld",
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld\",\n  \"type\": \"Process\",\n  \"id\": \"http://example.org/process/manufacturing-001\",\n  \"label\": \"Manufacturing Process\",\n  \"definition\": \"A process of manufacturing a mechanical component\",\n  \"has_participant\": [\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/machine-001\",\n      \"label\": \"CNC Machine\"\n    },\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/operator-001\",\n      \"label\": \"Machine Operator\"\n    }\n  ],\n  \"occurs_in\": {\n    \"type\": \"Site\",\n    \"id\": \"http://example.org/site/factory-floor-001\",\n    \"label\": \"Factory Floor Area A\"\n  },\n  \"exists_at\": {\n    \"type\": \"TemporalRegion\",\n    \"id\": \"http://example.org/time/interval-001\",\n    \"label\": \"2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z\"\n  }\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_2_1.jsonld"
+          "code": "{\n  \"@context\": \"https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/context.jsonld\",\n  \"type\": \"Process\",\n  \"id\": \"http://example.org/process/manufacturing-001\",\n  \"label\": \"Manufacturing Process\",\n  \"definition\": \"A process of manufacturing a mechanical component\",\n  \"has_participant\": [\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/machine-001\",\n      \"label\": \"CNC Machine\"\n    },\n    {\n      \"type\": \"MaterialEntity\",\n      \"id\": \"http://example.org/object/operator-001\",\n      \"label\": \"Machine Operator\"\n    }\n  ],\n  \"occurs_in\": {\n    \"type\": \"Site\",\n    \"id\": \"http://example.org/site/factory-floor-001\",\n    \"label\": \"Factory Floor Area A\"\n  },\n  \"exists_at\": {\n    \"type\": \"TemporalRegion\",\n    \"id\": \"http://example.org/time/interval-001\",\n    \"label\": \"2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z\"\n  }\n}",
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_2_1.jsonld"
         },
         {
           "language": "ttl",
           "code": "@prefix obo: <http://purl.obolibrary.org/obo/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/process/manufacturing-001> a obo:BFO_0000015 ;\n    rdfs:label \"Manufacturing Process\" ;\n    obo:BFO_0000057 <http://example.org/object/machine-001>,\n        <http://example.org/object/operator-001> ;\n    obo:BFO_0000066 <http://example.org/site/factory-floor-001> ;\n    obo:BFO_0000108 <http://example.org/time/interval-001> ;\n    obo:IAO_0000115 \"A process of manufacturing a mechanical component\" .\n\n<http://example.org/object/machine-001> a obo:BFO_0000040 ;\n    rdfs:label \"CNC Machine\" .\n\n<http://example.org/object/operator-001> a obo:BFO_0000040 ;\n    rdfs:label \"Machine Operator\" .\n\n<http://example.org/site/factory-floor-001> a obo:BFO_0000029 ;\n    rdfs:label \"Factory Floor Area A\" .\n\n<http://example.org/time/interval-001> a obo:BFO_0000008 ;\n    rdfs:label \"2025-11-19T09:00:00Z to 2025-11-19T11:30:00Z\" .\n\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_2_1.ttl"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_2_1.ttl"
         }
       ]
     }

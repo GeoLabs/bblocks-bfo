@@ -1,7 +1,7 @@
 Validation report for ogc.bbr.bfo.core - Basic Formal Ontology - Core
-Generated 2025-12-11T16:02:25.142640+00:00
+Generated 2025-12-15T11:46:05.224203+00:00
 === Files ===
-Using example_1_1.json from examples
+Using example_1_1.json (example_1_1) from examples
 JSON-LD context is present - uplifting
 Output JSON-LD example_1_1.jsonld created
 Output Turtle example_1_1.ttl created

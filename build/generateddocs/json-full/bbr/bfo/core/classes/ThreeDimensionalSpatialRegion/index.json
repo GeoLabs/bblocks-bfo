@@ -11,10 +11,10 @@
   "status": "stable",
   "dateTimeAddition": "2025-01-01T00:00:00Z",
   "itemClass": "schema",
-  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
-  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
-  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
-  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ThreeDimensionalSpatialRegion/",
+  "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
+  "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ThreeDimensionalSpatialRegion/context.jsonld",
+  "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
+  "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ThreeDimensionalSpatialRegion/",
   "validationPassed": true,
   "tags": [
     "BFO",
@@ -27,12 +27,12 @@
   ],
   "scope": "unstable",
   "group": "BFO Core",
-  "dateOfLastChange": "2025-12-11",
+  "dateOfLastChange": "2025-12-15",
   "shaclShapes": {},
-  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/ontology.ttl",
+  "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/ontology.ttl",
   "schema": {
-    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
-    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.json"
+    "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.yaml",
+    "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.json"
   },
   "rdfData": [],
   "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/",
@@ -45,17 +45,17 @@
           "language": "json",
           "ref": "examples/example1.json",
           "code": "{\n  \"id\": \"http://example.org/threedimensionalspatialregion/1\",\n  \"type\": \"threedimensionalspatialregion\"\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.json"
         },
         {
           "language": "jsonld",
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld\",\n  \"id\": \"http://example.org/threedimensionalspatialregion/1\",\n  \"type\": \"threedimensionalspatialregion\"\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.jsonld"
+          "code": "{\n  \"@context\": \"https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld\",\n  \"id\": \"http://example.org/threedimensionalspatialregion/1\",\n  \"type\": \"threedimensionalspatialregion\"\n}",
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.jsonld"
         },
         {
           "language": "ttl",
           "code": "\n<http://example.org/threedimensionalspatialregion/1> a <file:///github/workspace/threedimensionalspatialregion> .\n\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.ttl"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.ttl"
         }
       ]
     }

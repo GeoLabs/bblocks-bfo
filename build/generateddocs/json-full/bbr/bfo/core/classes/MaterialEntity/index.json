@@ -9,7 +9,7 @@
   "itemClass": "schema",
   "register": "ogc-bfo",
   "version": "2020",
-  "dateOfLastChange": "2025-12-11",
+  "dateOfLastChange": "2025-12-15",
   "dependsOn": [
     "ogc.bbr.bfo.core.classes.Continuant"
   ],
@@ -29,14 +29,14 @@
   "group": "Basic Formal Ontology",
   "shaclRules": [],
   "shaclShapes": {},
-  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/ontology.ttl",
+  "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/ontology.ttl",
   "schema": {
-    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.yaml",
-    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.json"
+    "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.yaml",
+    "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.json"
   },
-  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/MaterialEntity/schema.yaml",
-  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld",
-  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/MaterialEntity/",
+  "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/MaterialEntity/schema.yaml",
+  "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld",
+  "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/MaterialEntity/",
   "rdfData": [],
   "validationPassed": true,
   "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/MaterialEntity/",
@@ -50,17 +50,17 @@
           "language": "json",
           "ref": "examples/material-entity.json",
           "code": "{\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/person-001\",\n  \"label\": \"John Doe\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/engineer-001\",\n      \"label\": \"engineer role\"\n    }\n  ]\n}\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.json"
         },
         {
           "language": "jsonld",
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld\",\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/person-001\",\n  \"label\": \"John Doe\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/engineer-001\",\n      \"label\": \"engineer role\"\n    }\n  ]\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.jsonld"
+          "code": "{\n  \"@context\": \"https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld\",\n  \"type\": \"MaterialEntity\",\n  \"id\": \"http://example.org/organism/person-001\",\n  \"label\": \"John Doe\",\n  \"has_quality\": [\n    {\n      \"type\": \"Quality\",\n      \"id\": \"http://example.org/quality/mass-001\",\n      \"label\": \"mass of 75kg\"\n    }\n  ],\n  \"has_role\": [\n    {\n      \"type\": \"Role\",\n      \"id\": \"http://example.org/role/engineer-001\",\n      \"label\": \"engineer role\"\n    }\n  ]\n}",
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.jsonld"
         },
         {
           "language": "ttl",
           "code": "@prefix ns1: <http://purl.obolibrary.org/obo/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/organism/person-001> a <file:///github/workspace/MaterialEntity> ;\n    rdfs:label \"John Doe\" ;\n    ns1:BFO_0000086 <http://example.org/quality/mass-001> ;\n    ns1:BFO_0000087 <http://example.org/role/engineer-001> .\n\n<http://example.org/quality/mass-001> a <file:///github/workspace/Quality> ;\n    rdfs:label \"mass of 75kg\" .\n\n<http://example.org/role/engineer-001> a <file:///github/workspace/Role> ;\n    rdfs:label \"engineer role\" .\n\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.ttl"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.ttl"
         }
       ]
     }

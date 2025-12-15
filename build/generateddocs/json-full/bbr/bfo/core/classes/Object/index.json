@@ -11,10 +11,10 @@
   "status": "stable",
   "dateTimeAddition": "2025-01-01T00:00:00Z",
   "itemClass": "schema",
-  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/context.jsonld",
-  "sourceLdContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/context.jsonld",
-  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/schema.yaml",
-  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/",
+  "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/context.jsonld",
+  "sourceLdContext": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Object/context.jsonld",
+  "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Object/schema.yaml",
+  "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Object/",
   "validationPassed": true,
   "tags": [
     "BFO",
@@ -27,12 +27,12 @@
   ],
   "scope": "unstable",
   "group": "BFO Core",
-  "dateOfLastChange": "2025-12-11",
+  "dateOfLastChange": "2025-12-15",
   "shaclShapes": {},
-  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/ontology.ttl",
+  "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/ontology.ttl",
   "schema": {
-    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.yaml",
-    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.json"
+    "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/schema.yaml",
+    "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/schema.json"
   },
   "rdfData": [],
   "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Object/",
@@ -45,17 +45,17 @@
           "language": "json",
           "ref": "examples/example1.json",
           "code": "{\n  \"id\": \"http://example.org/object/1\",\n  \"type\": \"object\"\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Object/example_1_1.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Object/example_1_1.json"
         },
         {
           "language": "jsonld",
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/context.jsonld\",\n  \"id\": \"http://example.org/object/1\",\n  \"type\": \"object\"\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Object/example_1_1.jsonld"
+          "code": "{\n  \"@context\": \"https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/context.jsonld\",\n  \"id\": \"http://example.org/object/1\",\n  \"type\": \"object\"\n}",
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Object/example_1_1.jsonld"
         },
         {
           "language": "ttl",
           "code": "\n<http://example.org/object/1> a <file:///github/workspace/object> .\n\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Object/example_1_1.ttl"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Object/example_1_1.ttl"
         }
       ]
     }

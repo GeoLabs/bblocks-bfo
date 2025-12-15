@@ -46,7 +46,7 @@ An entity is anything that exists or has existed or will exist
 #### jsonld
 ```jsonld
 {
-  "@context": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld",
+  "@context": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld",
   "type": "Entity",
   "id": "http://example.org/entity/001",
   "label": "Example Entity"
@@ -93,8 +93,8 @@ x-jsonld-prefixes:
 
 Links to the schema:
 
-* YAML version: [schema.yaml](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.json)
-* JSON version: [schema.json](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.yaml)
+* YAML version: [schema.yaml](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/schema.json)
+* JSON version: [schema.json](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/schema.yaml)
 
 
 # JSON-LD Context
@@ -114,7 +114,7 @@ Links to the schema:
 ```
 
 You can find the full JSON-LD context here:
-[context.jsonld](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld)
+[context.jsonld](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld)
 
 ## Sources
 

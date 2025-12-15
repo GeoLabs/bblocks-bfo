@@ -12,20 +12,20 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/bblocks.ttl> a prov:Entity ;
+<https://geolabs.github.io/bblocks-bfo/build/bblocks.ttl> a prov:Entity ;
     dct:format "text/turtle" ;
-    prov:wasAttributedTo _:N5c6268d520ed4dc0bf03f18f588b0426 ;
+    prov:wasAttributedTo _:N991dc757868342609c76d317730686df ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2025-12-11T16:02:25.324487"^^xsd:dateTime ;
-            prov:startedAtTime "2025-12-11T16:02:25.174653"^^xsd:dateTime ;
+            prov:endedAtTime "2025-12-15T11:46:05.411066"^^xsd:dateTime ;
+            prov:startedAtTime "2025-12-15T11:46:05.256921"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
-                    dct:format "application/yaml" ;
-                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
-                [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:5f5b7d4e6cbc4d5e7172fcc669eedecbbf1655c8" ;
-                    rdfs:seeAlso <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/register.json> ] ;
-            prov:wasAssociatedWith _:N5c6268d520ed4dc0bf03f18f588b0426 ] .
+                    dct:hasVersion "git:21f6cf39783a72092952d932ad38b73e46d29a2c" ;
+                    rdfs:seeAlso <https://geolabs.github.io/bblocks-bfo/build/register.json> ],
+                [ a prov:Entity ;
+                    dct:format "application/yaml" ;
+                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ] ;
+            prov:wasAssociatedWith _:N991dc757868342609c76d317730686df ] .
 
 <bblocks://ogc.bbr.bfo.core> a skos:Concept,
         dcat:Dataset,
@@ -33,21 +33,21 @@
     rdfs:label "Basic Formal Ontology - Core" ;
     dct:abstract "BFO Core Ontology (ISO/IEC 21838-2:2020) - A top-level ontology providing classes and relations common to all areas of scientific investigation."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/index.md> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://basic-formal-ontology.org/bfo-2020.html>,
         <https://github.com/BFO-ontology/BFO-2020>,
         <https://mitpress.mit.edu/9780262527811/building-ontologies-with-basic-formal-ontology/>,
         <https://www.iso.org/standard/74572.html> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Basic Formal Ontology - Core" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "continuant",
         "entity",
@@ -57,22 +57,22 @@
         "process",
         "top-level" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.skos.common> ;
             prof:hasArtifact <https://ogcincubator.github.io/bblocks-skos/_sources/common/rules.shacl> ;
             prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/context.jsonld> ;
             prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/schema.json> ;
-            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.skos.concept> ;
@@ -115,7 +115,7 @@
         <bblocks://ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion>,
         <bblocks://ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion>,
         <bblocks://ogc.skos.concept> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
@@ -132,37 +132,37 @@
     rdfs:label "Fiat Object Part" ;
     dct:abstract "BFO fiat object part class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.FiatObjectPart> ],
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/FiatObjectPart/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/FiatObjectPart/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/FiatObjectPart/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/FiatObjectPart/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.FiatObjectPart> ],
         """This building block defines the BFO fiat object part class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A fiat object part b is a material entity & such that if b exists then it is continuant part of some object c & demarcated from the remainder of c by one or more fiat surfaces"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Fiat Object Part" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "material entity",
         "ontology" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatObjectPart/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.json> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatObjectPart/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatObjectPart/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.MaterialEntity> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatObjectPart/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatObjectPart/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -173,37 +173,37 @@
     rdfs:label "Fiat Point" ;
     dct:abstract "BFO fiat point class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/FiatPoint/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/FiatPoint/index.json> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/FiatPoint/index.json> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.FiatPoint> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.FiatPoint> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/FiatPoint/index.md> ],
         """This building block defines the BFO fiat point class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A fiat point is a zero-dimensional continuant fiat boundary that consists of a single point"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Fiat Point" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "fiat boundary",
         "ontology" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.yaml> ;
-            prof:hasRole role:schema ],
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatPoint/context.jsonld> ;
+            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.json> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatPoint/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatPoint/schema.yaml> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.ContinuantFiatBoundary> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatPoint/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatPoint/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -214,37 +214,37 @@
     rdfs:label "Fiat Surface" ;
     dct:abstract "BFO fiat surface class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.FiatSurface> ],
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/FiatSurface/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/FiatSurface/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/FiatSurface/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/FiatSurface/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.FiatSurface> ],
         """This building block defines the BFO fiat surface class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A fiat surface is a two-dimensional continuant fiat boundary that is self-connected"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Fiat Surface" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "fiat boundary",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatSurface/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/FiatSurface/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/FiatSurface/context.jsonld> ;
             prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.ContinuantFiatBoundary> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/FiatSurface/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/FiatSurface/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -256,32 +256,32 @@
     dct:abstract "A disposition that exists in virtue of the bearer's physical make-up"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Function/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Function> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Function/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Function/index.md> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Function/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Function> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Function" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "disposition",
         "function",
         "ontology" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Function/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Function/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Function/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Function/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Function/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Function/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Disposition> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -294,33 +294,33 @@
     rdfs:label "BFO GenericDependent Continuant" ;
     dct:abstract "An entity that exists in virtue of the fact that there is at least one of what may be multiple copies"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.GenericDependentContinuant> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/GenericDependentContinuant/index.md> ],
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/GenericDependentContinuant/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/GenericDependentContinuant/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/GenericDependentContinuant/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.GenericDependentContinuant> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO GenericDependent Continuant" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "continuant",
         "generic-dependent-continuant",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/GenericDependentContinuant/schema.yaml> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Continuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -333,36 +333,36 @@
     rdfs:label "History" ;
     dct:abstract "BFO history class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/History/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/History/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/History/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.History> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/History/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.History> ],
         """This building block defines the BFO history class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A history is a process that is the sum of the totality of processes taking place in the spatiotemporal region occupied by the material part of a material entity"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "History" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/History/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/History/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/History/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/History/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/History/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/History/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Process> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/History/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/History/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -373,37 +373,37 @@
     rdfs:label "Object" ;
     dct:abstract "BFO object class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Object/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Object> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Object> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Object/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Object/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Object/index.md> ],
         """This building block defines the BFO object class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) An object is a material entity which manifests causal unity & is of a type instances of which are maximal relative to the sort of causal unity manifested"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Object" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "material entity",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Object/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Object/schema.yaml> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.MaterialEntity> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Object/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Object/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -415,36 +415,36 @@
     dct:abstract "BFO object aggregate class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ObjectAggregate> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ObjectAggregate> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ObjectAggregate/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ObjectAggregate/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ObjectAggregate/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ObjectAggregate/index.json> ],
         """This building block defines the BFO object aggregate class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) An object aggregate is a material entity consisting exactly of a plurality (≥1) of objects as member parts which together form a unit"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Object Aggregate" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "material entity",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ObjectAggregate/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ObjectAggregate/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ObjectAggregate/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.MaterialEntity> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ObjectAggregate/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ObjectAggregate/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -455,37 +455,37 @@
     rdfs:label "One-Dimensional Spatial Region" ;
     dct:abstract "BFO one-dimensional spatial region class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.json> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalSpatialRegion/index.md> ],
         """This building block defines the BFO one-dimensional spatial region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "One-Dimensional Spatial Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "spatial region" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalSpatialRegion/schema.json> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.SpatialRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalSpatialRegion/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalSpatialRegion/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -497,33 +497,33 @@
     dct:abstract "A process boundary is a temporal part of a process on the instant at which the process starts or ends"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ProcessBoundary/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ProcessBoundary> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ProcessBoundary/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ProcessBoundary/index.md> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ProcessBoundary/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ProcessBoundary> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Process Boundary" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "occurrent",
         "ontology",
         "process-boundary" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ProcessBoundary/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ProcessBoundary/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Occurrent> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -536,35 +536,35 @@
     dct:abstract "BFO relational quality class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/RelationalQuality/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/RelationalQuality/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/RelationalQuality/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/RelationalQuality/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.RelationalQuality> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.RelationalQuality> ],
         """This building block defines the BFO relational quality class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 b is a relational quality =Def b is a quality & there exists c and d such that c and d are not identical & b specifically depends on c & b specifically depends on d"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Relational Quality" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RelationalQuality/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RelationalQuality/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RelationalQuality/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Quality> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/RelationalQuality/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/RelationalQuality/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -576,33 +576,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     dct:abstract "A role is a realizable entity that exists because its bearer is in some special physical, social, or institutional set of circumstances"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Role> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Role> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Role/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Role/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Role/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Role/index.json> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Role" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "ontology",
         "realizable-entity",
         "role" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Role/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Role/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Role/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Role/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Role/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Role/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Continuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -614,33 +614,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Site" ;
     dct:abstract "A three-dimensional immaterial entity whose boundaries are determined by a material entity"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Site/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Site> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Site/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Site> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Site/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Site/index.md> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Site" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "immaterial-entity",
         "ontology",
         "site" ;
     prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Site/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Site/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Site/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Site/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.ImmaterialEntity> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -653,34 +653,34 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Spatiotemporal Region" ;
     dct:abstract "A spatiotemporal region is an occurrent that is an occurrent part of spacetime"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/SpatiotemporalRegion/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/SpatiotemporalRegion/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/SpatiotemporalRegion/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.SpatiotemporalRegion> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/SpatiotemporalRegion/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.SpatiotemporalRegion> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Spatiotemporal Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "occurrent",
         "ontology",
         "spatiotemporal-region" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatiotemporalRegion/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Occurrent> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -692,37 +692,37 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "Temporal Instant" ;
     dct:abstract "BFO temporal instant class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TemporalInstant> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInstant/index.md> ],
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInstant/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TemporalInstant> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInstant/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInstant/index.json> ],
         """This building block defines the BFO temporal instant class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A temporal instant is a zero-dimensional temporal region that has no proper temporal part"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Temporal Instant" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "temporal region" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInstant/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInstant/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInstant/context.jsonld> ;
             prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInstant/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInstant/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -734,36 +734,36 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     dct:abstract "BFO temporal interval class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInterval/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalInterval/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInterval/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalInterval/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TemporalInterval> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TemporalInterval> ],
         """This building block defines the BFO temporal interval class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A temporal interval is a one-dimensional temporal region that is continuous, thus without gaps or breaks"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Temporal Interval" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "temporal region" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalInterval/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInterval/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalInterval/schema.json> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TemporalInterval/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TemporalInterval/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -775,36 +775,36 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     dct:abstract "BFO three-dimensional spatial region class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.json> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/index.md> ],
         """This building block defines the BFO three-dimensional spatial region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A three-dimensional spatial region is a whole consisting of a spatial volume together with zero or more spatial volumes which may have spatial regions of lower dimension as parts"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Three-Dimensional Spatial Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "spatial region" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.SpatialRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ThreeDimensionalSpatialRegion/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ThreeDimensionalSpatialRegion/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -815,37 +815,37 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "Two-Dimensional Continuant Fiat Boundary" ;
     dct:abstract "BFO two-dimensional continuant fiat boundary class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/index.json> ],
         """This building block defines the BFO two-dimensional continuant fiat boundary class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Two-Dimensional Continuant Fiat Boundary" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "fiat boundary",
         "ontology" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/schema.yaml> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.ContinuantFiatBoundary> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalContinuantFiatBoundary/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -857,36 +857,36 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     dct:abstract "BFO two-dimensional spatial region class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/index.json> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion> ],
         """This building block defines the BFO two-dimensional spatial region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Two-Dimensional Spatial Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "spatial region" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.SpatialRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/TwoDimensionalSpatialRegion/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/TwoDimensionalSpatialRegion/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -898,36 +898,36 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     dct:abstract "BFO zero-dimensional spatial region class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/index.json> ],
         """This building block defines the BFO zero-dimensional spatial region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A zero-dimensional spatial region is one or a collection of more than one spatially disjoint points in space"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Zero-Dimensional Spatial Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "spatial region" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.SpatialRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalSpatialRegion/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalSpatialRegion/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -938,33 +938,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Disposition" ;
     dct:abstract "A realizable entity that essentially causes a specific process or transformation"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Disposition/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Disposition> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Disposition/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Disposition> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Disposition/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Disposition/index.md> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Disposition" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "disposition",
         "ontology",
         "realizable-entity" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.RealizableEntity> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -977,33 +977,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Independent Continuant" ;
     dct:abstract "An independent continuant that is a bearer of qualities and roles"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/IndependentContinuant/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.IndependentContinuant> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.IndependentContinuant> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/IndependentContinuant/index.md> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/IndependentContinuant/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/IndependentContinuant/index.json> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Independent Continuant" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "continuant",
         "independent-continuant",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/IndependentContinuant/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/IndependentContinuant/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/IndependentContinuant/context.jsonld> ;
             prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Continuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -1016,37 +1016,37 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "One-Dimensional Temporal Region" ;
     dct:abstract "BFO one-dimensional temporal region class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.md> ],
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/OneDimensionalTemporalRegion/index.json> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion> ],
         """This building block defines the BFO one-dimensional temporal region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "One-Dimensional Temporal Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "temporal region" ;
     prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/OneDimensionalTemporalRegion/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.TemporalRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/OneDimensionalTemporalRegion/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/OneDimensionalTemporalRegion/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -1058,33 +1058,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     dct:abstract "A process is an occurrent that has temporal proper parts and depends on some material entity"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Process/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Process> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Process/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Process/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Process/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Process> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Process" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "occurrent",
         "ontology",
         "process" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Process/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Process/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Process/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Process/schema.json> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Occurrent> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -1097,33 +1097,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     dct:abstract "A quality is a specifically dependent continuant that does not require any further process in order to be realized"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Quality/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Quality/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Quality/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Quality/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Quality> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Quality> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Quality" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "dependent-continuant",
         "ontology",
         "quality" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Quality/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Quality/schema.json> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Quality/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Quality/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Quality/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Quality/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Continuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -1135,34 +1135,34 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Realizable Entity" ;
     dct:abstract "A specifically dependent continuant that can be realized in or during a process"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/RealizableEntity/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.RealizableEntity> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/RealizableEntity/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.RealizableEntity> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/RealizableEntity/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/RealizableEntity/index.md> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Realizable Entity" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "dependent-continuant",
         "ontology",
         "realizable-entity" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RealizableEntity/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/RealizableEntity/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/RealizableEntity/schema.json> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -1174,34 +1174,34 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO SpecificallyDependent Continuant" ;
     dct:abstract "A continuant that inheres in or is borne by other entities"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.md> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/SpecificallyDependentContinuant/index.json> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO SpecificallyDependent Continuant" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "dependent-continuant",
         "ontology",
         "specifically-dependent-continuant" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpecificallyDependentContinuant/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Continuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -1213,37 +1213,37 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "Zero-Dimensional Temporal Region" ;
     dct:abstract "BFO zero-dimensional temporal region class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.json> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion> ],
         """This building block defines the BFO zero-dimensional temporal region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A zero-dimensional temporal region is a temporal region that is a whole consisting of one or more separated temporal instants as parts"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Zero-Dimensional Temporal Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "temporal region" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/context.jsonld> ;
             prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.TemporalRegion> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ZeroDimensionalTemporalRegion/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ZeroDimensionalTemporalRegion/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -1254,34 +1254,34 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Entity" ;
     dct:abstract "An entity is anything that exists or has existed or will exist"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Entity/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Entity> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Entity> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Entity/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Entity/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Entity/index.json> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Entity" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "entity",
         "ontology",
         "top-level" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Entity/schema.yaml> ;
+            prof:hasRole role:schema ] ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
@@ -1292,33 +1292,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Temporal Region" ;
     dct:abstract "A temporal region is an occurrent over which processes can unfold"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalRegion/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.TemporalRegion> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalRegion/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.TemporalRegion> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/TemporalRegion/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/TemporalRegion/index.md> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Temporal Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "occurrent",
         "ontology",
         "temporal-region" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalRegion/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/TemporalRegion/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Occurrent> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -1331,37 +1331,37 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "Continuant Fiat Boundary" ;
     dct:abstract "BFO continuant fiat boundary class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ContinuantFiatBoundary/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ContinuantFiatBoundary> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ContinuantFiatBoundary> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ContinuantFiatBoundary/index.md> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ContinuantFiatBoundary/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ContinuantFiatBoundary/index.json> ],
         """This building block defines the BFO continuant fiat boundary class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A continuant fiat boundary b is an immaterial entity that is of zero, one or two dimensions & such that there is no time t when b has a spatial region as continuant part & whose location is determined in relation to some material entity"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Continuant Fiat Boundary" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "fiat boundary",
         "ontology" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.json> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ContinuantFiatBoundary/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.ImmaterialEntity> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/ContinuantFiatBoundary/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/ContinuantFiatBoundary/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -1372,33 +1372,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Immaterial Entity" ;
     dct:abstract "An independent continuant that is not a material entity"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-26T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/ImmaterialEntity/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/ImmaterialEntity/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/ImmaterialEntity/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.ImmaterialEntity> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/ImmaterialEntity/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.ImmaterialEntity> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Immaterial Entity" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "continuant",
         "immaterial-entity",
         "ontology" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/ImmaterialEntity/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.IndependentContinuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -1411,34 +1411,34 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Material Entity" ;
     dct:abstract "A material entity is an independent continuant that has some portion of matter as proper or improper continuant part"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/MaterialEntity/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/MaterialEntity/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/MaterialEntity/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.MaterialEntity> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/MaterialEntity/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.MaterialEntity> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Material Entity" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "material-entity",
         "object",
         "ontology" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.yaml> ;
-            prof:hasRole role:schema ],
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld> ;
+            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.json> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/MaterialEntity/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/MaterialEntity/schema.yaml> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Continuant> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -1450,33 +1450,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Occurrent" ;
     dct:abstract "An occurrent is an entity that unfolds itself in time or it is the start or end of such an entity or it is a temporal or spatiotemporal region"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Occurrent/index.json> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Occurrent> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Occurrent/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Occurrent/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Occurrent> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Occurrent/index.md> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Occurrent" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "occurrent",
         "ontology",
         "process" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/schema.json> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Entity> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
@@ -1489,37 +1489,37 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "Spatial Region" ;
     dct:abstract "BFO spatial region class"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/SpatialRegion/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.SpatialRegion> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/SpatialRegion/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/SpatialRegion/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.SpatialRegion> ],
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/SpatialRegion/index.json> ],
         """This building block defines the BFO spatial region class following the Basic Formal Ontology (BFO) 2020 specification (ISO/IEC 21838-2:2020).
 
 (Elucidation) A spatial region is a continuant entity that is a continuant part of the spatial projection of a portion of spacetime at a given time"""^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    dct:modified "2025-12-15"^^xsd:date ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "Spatial Region" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "BFO",
         "ontology",
         "spatial" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.yaml> ;
-            prof:hasRole role:schema ],
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatialRegion/context.jsonld> ;
+            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.json> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.json> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/SpatialRegion/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/SpatialRegion/schema.yaml> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.ImmaterialEntity> ;
-    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/SpatialRegion/context.jsonld> ;
+    bblocks:hasSourceJsonLdContext <https://geolabs.github.io/bblocks-bfo/_sources/core/classes/SpatialRegion/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/stable> ;
     bblocks:validationPassed true .
@@ -1530,33 +1530,33 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
     rdfs:label "BFO Continuant" ;
     dct:abstract "A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-11-19T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/markdown/bbr/bfo/core/classes/Continuant/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/bblock/ogc.bbr.bfo.core.classes.Continuant> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/bblock/ogc.bbr.bfo.core.classes.Continuant> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/markdown/bbr/bfo/core/classes/Continuant/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/generateddocs/json-full/bbr/bfo/core/classes/Continuant/index.json> ] ;
+            rdfs:isDefinedBy <https://geolabs.github.io/bblocks-bfo/build/generateddocs/json-full/bbr/bfo/core/classes/Continuant/index.json> ] ;
     dct:hasVersion "2020" ;
-    dct:modified "2025-12-11"^^xsd:date ;
+    dct:modified "2025-12-15"^^xsd:date ;
     dct:source <https://github.com/BFO-ontology/BFO-2020> ;
-    skos:inScheme <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:inScheme <https://geolabs.github.io/bblocks-bfo/> ;
     skos:prefLabel "BFO Continuant" ;
-    skos:topConceptOf <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
+    skos:topConceptOf <https://geolabs.github.io/bblocks-bfo/> ;
     dcat:keyword "bfo",
         "continuant",
         "ontology" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/schema.yaml> ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasArtifact <https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/schema.json> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.bbr.bfo.core.classes.Entity> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/stable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -1582,7 +1582,7 @@ b is a relational quality =Def b is a quality & there exists c and d such that c
         "BFO 2020 - TemporalRegion",
         "BFO 2020 GitHub Repository" .
 
-<https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> a skos:ConceptScheme,
+<https://geolabs.github.io/bblocks-bfo/> a skos:ConceptScheme,
         dcat:Catalog ;
     rdfs:label "Building Blocks - Basic Formal Ontology Building Blocks" ;
     dct:abstract """Building blocks for Basic Formal Ontology (BFO) - ISO/IEC 21838-2:2020 compliant top-level 
@@ -1611,7 +1611,7 @@ BFO is used as a top-level architecture by numerous ontologies in:
 Ontologies conformant to BFO promote interoperability, standardization, and reuse among 
 domain-level ontologies.
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2025-12-11T16:02:18.023493"^^xsd:dateTime ;
+    dct:modified "2025-12-15T11:45:58.094841"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/bblocks-skos/build/register.json>,
         <https://opengeospatial.github.io/bblocks/register.json> ;
     skos:hasTopConcept <bblocks://ogc.bbr.bfo.core>,
@@ -1652,10 +1652,10 @@ domain-level ontologies.
         <bblocks://ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion>,
         <bblocks://ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion> ;
     skos:prefLabel "Building Blocks - Basic Formal Ontology Building Blocks" ;
-    foaf:homepage <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/> ;
-    bblocks:hasValidationReport <https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/report.html> .
+    foaf:homepage <https://geolabs.github.io/bblocks-bfo/> ;
+    bblocks:hasValidationReport <https://geolabs.github.io/bblocks-bfo/build/tests/report.html> .
 
-_:N5c6268d520ed4dc0bf03f18f588b0426 a prov:Agent,
+_:N991dc757868342609c76d317730686df a prov:Agent,
         schema:SoftwareApplication ;
     rdfs:label "OGC-NA tools" ;
     dct:hasVersion "0.5.3" ;

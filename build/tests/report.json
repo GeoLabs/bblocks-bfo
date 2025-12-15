@@ -10,7 +10,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Entity - BFO Entity",
       "bblockName": "BFO Entity",
       "bblockId": "ogc.bbr.bfo.core.classes.Entity",
-      "generated": "2025-12-11T16:02:24.610974+00:00",
+      "generated": "2025-12-15T11:46:04.710438+00:00",
       "result": true,
       "items": [
         {
@@ -18,7 +18,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Entity/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Entity/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Entity/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -31,7 +31,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -80,7 +80,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Continuant - BFO Continuant",
       "bblockName": "BFO Continuant",
       "bblockId": "ogc.bbr.bfo.core.classes.Continuant",
-      "generated": "2025-12-11T16:02:24.620532+00:00",
+      "generated": "2025-12-15T11:46:04.720713+00:00",
       "result": true,
       "items": [
         {
@@ -88,7 +88,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Continuant/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -101,7 +101,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -150,7 +150,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Occurrent - BFO Occurrent",
       "bblockName": "BFO Occurrent",
       "bblockId": "ogc.bbr.bfo.core.classes.Occurrent",
-      "generated": "2025-12-11T16:02:24.629073+00:00",
+      "generated": "2025-12-15T11:46:04.730075+00:00",
       "result": true,
       "items": [
         {
@@ -158,7 +158,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Occurrent/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Occurrent/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Occurrent/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -171,7 +171,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -220,7 +220,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.GenericDependentContinuant - BFO GenericDependent Continuant",
       "bblockName": "BFO GenericDependent Continuant",
       "bblockId": "ogc.bbr.bfo.core.classes.GenericDependentContinuant",
-      "generated": "2025-12-11T16:02:24.637547+00:00",
+      "generated": "2025-12-15T11:46:04.739191+00:00",
       "result": true,
       "items": [
         {
@@ -228,7 +228,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/GenericDependentContinuant/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/GenericDependentContinuant/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/GenericDependentContinuant/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -241,7 +241,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -290,7 +290,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.IndependentContinuant - BFO Independent Continuant",
       "bblockName": "BFO Independent Continuant",
       "bblockId": "ogc.bbr.bfo.core.classes.IndependentContinuant",
-      "generated": "2025-12-11T16:02:24.646103+00:00",
+      "generated": "2025-12-15T11:46:04.748255+00:00",
       "result": true,
       "items": [
         {
@@ -298,7 +298,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/IndependentContinuant/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/IndependentContinuant/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/IndependentContinuant/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -311,7 +311,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -360,7 +360,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.MaterialEntity - BFO Material Entity",
       "bblockName": "BFO Material Entity",
       "bblockId": "ogc.bbr.bfo.core.classes.MaterialEntity",
-      "generated": "2025-12-11T16:02:24.658926+00:00",
+      "generated": "2025-12-15T11:46:04.761703+00:00",
       "result": true,
       "items": [
         {
@@ -368,7 +368,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/MaterialEntity/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -381,7 +381,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -430,7 +430,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Quality - BFO Quality",
       "bblockName": "BFO Quality",
       "bblockId": "ogc.bbr.bfo.core.classes.Quality",
-      "generated": "2025-12-11T16:02:24.668117+00:00",
+      "generated": "2025-12-15T11:46:04.771261+00:00",
       "result": true,
       "items": [
         {
@@ -438,7 +438,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Quality/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Quality/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Quality/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -451,7 +451,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -500,7 +500,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Role - BFO Role",
       "bblockName": "BFO Role",
       "bblockId": "ogc.bbr.bfo.core.classes.Role",
-      "generated": "2025-12-11T16:02:24.677503+00:00",
+      "generated": "2025-12-15T11:46:04.780921+00:00",
       "result": true,
       "items": [
         {
@@ -508,7 +508,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Role/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Role/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Role/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -521,7 +521,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -570,7 +570,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant - BFO SpecificallyDependent Continuant",
       "bblockName": "BFO SpecificallyDependent Continuant",
       "bblockId": "ogc.bbr.bfo.core.classes.SpecificallyDependentContinuant",
-      "generated": "2025-12-11T16:02:24.686220+00:00",
+      "generated": "2025-12-15T11:46:04.789785+00:00",
       "result": true,
       "items": [
         {
@@ -578,7 +578,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/SpecificallyDependentContinuant/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -591,7 +591,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -640,7 +640,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Process - BFO Process",
       "bblockName": "BFO Process",
       "bblockId": "ogc.bbr.bfo.core.classes.Process",
-      "generated": "2025-12-11T16:02:24.697694+00:00",
+      "generated": "2025-12-15T11:46:04.801481+00:00",
       "result": true,
       "items": [
         {
@@ -648,7 +648,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Process/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Process/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Process/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -661,7 +661,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -710,7 +710,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.ProcessBoundary - BFO Process Boundary",
       "bblockName": "BFO Process Boundary",
       "bblockId": "ogc.bbr.bfo.core.classes.ProcessBoundary",
-      "generated": "2025-12-11T16:02:24.706300+00:00",
+      "generated": "2025-12-15T11:46:04.810381+00:00",
       "result": true,
       "items": [
         {
@@ -718,7 +718,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/ProcessBoundary/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ProcessBoundary/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ProcessBoundary/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -731,7 +731,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -780,7 +780,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.SpatiotemporalRegion - BFO Spatiotemporal Region",
       "bblockName": "BFO Spatiotemporal Region",
       "bblockId": "ogc.bbr.bfo.core.classes.SpatiotemporalRegion",
-      "generated": "2025-12-11T16:02:24.714837+00:00",
+      "generated": "2025-12-15T11:46:04.819386+00:00",
       "result": true,
       "items": [
         {
@@ -788,7 +788,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/SpatiotemporalRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -801,7 +801,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -850,7 +850,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.TemporalRegion - BFO Temporal Region",
       "bblockName": "BFO Temporal Region",
       "bblockId": "ogc.bbr.bfo.core.classes.TemporalRegion",
-      "generated": "2025-12-11T16:02:24.723135+00:00",
+      "generated": "2025-12-15T11:46:04.828120+00:00",
       "result": true,
       "items": [
         {
@@ -858,7 +858,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/TemporalRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/TemporalRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -871,7 +871,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -920,7 +920,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.ImmaterialEntity - BFO Immaterial Entity",
       "bblockName": "BFO Immaterial Entity",
       "bblockId": "ogc.bbr.bfo.core.classes.ImmaterialEntity",
-      "generated": "2025-12-11T16:02:24.731491+00:00",
+      "generated": "2025-12-15T11:46:04.837412+00:00",
       "result": true,
       "items": [
         {
@@ -928,7 +928,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ImmaterialEntity/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -941,7 +941,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -990,7 +990,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.FiatObjectPart - Fiat Object Part",
       "bblockName": "Fiat Object Part",
       "bblockId": "ogc.bbr.bfo.core.classes.FiatObjectPart",
-      "generated": "2025-12-11T16:02:24.738184+00:00",
+      "generated": "2025-12-15T11:46:04.844525+00:00",
       "result": true,
       "items": [
         {
@@ -998,7 +998,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/FiatObjectPart/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/FiatObjectPart/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/FiatObjectPart/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1011,7 +1011,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1060,7 +1060,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Object - Object",
       "bblockName": "Object",
       "bblockId": "ogc.bbr.bfo.core.classes.Object",
-      "generated": "2025-12-11T16:02:24.745750+00:00",
+      "generated": "2025-12-15T11:46:04.852017+00:00",
       "result": true,
       "items": [
         {
@@ -1068,7 +1068,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Object/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Object/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Object/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1081,7 +1081,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1130,7 +1130,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.ObjectAggregate - Object Aggregate",
       "bblockName": "Object Aggregate",
       "bblockId": "ogc.bbr.bfo.core.classes.ObjectAggregate",
-      "generated": "2025-12-11T16:02:24.752577+00:00",
+      "generated": "2025-12-15T11:46:04.859059+00:00",
       "result": true,
       "items": [
         {
@@ -1138,7 +1138,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/ObjectAggregate/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ObjectAggregate/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ObjectAggregate/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1151,7 +1151,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1200,7 +1200,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.RelationalQuality - Relational Quality",
       "bblockName": "Relational Quality",
       "bblockId": "ogc.bbr.bfo.core.classes.RelationalQuality",
-      "generated": "2025-12-11T16:02:24.759366+00:00",
+      "generated": "2025-12-15T11:46:04.866024+00:00",
       "result": true,
       "items": [
         {
@@ -1208,7 +1208,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/RelationalQuality/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/RelationalQuality/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/RelationalQuality/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1221,7 +1221,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1270,7 +1270,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.RealizableEntity - BFO Realizable Entity",
       "bblockName": "BFO Realizable Entity",
       "bblockId": "ogc.bbr.bfo.core.classes.RealizableEntity",
-      "generated": "2025-12-11T16:02:24.768364+00:00",
+      "generated": "2025-12-15T11:46:04.874974+00:00",
       "result": true,
       "items": [
         {
@@ -1278,7 +1278,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/RealizableEntity/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/RealizableEntity/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/RealizableEntity/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1291,7 +1291,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1340,7 +1340,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.History - History",
       "bblockName": "History",
       "bblockId": "ogc.bbr.bfo.core.classes.History",
-      "generated": "2025-12-11T16:02:24.775074+00:00",
+      "generated": "2025-12-15T11:46:04.882040+00:00",
       "result": true,
       "items": [
         {
@@ -1348,7 +1348,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/History/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/History/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/History/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1361,7 +1361,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1410,7 +1410,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion - One-Dimensional Temporal Region",
       "bblockName": "One-Dimensional Temporal Region",
       "bblockId": "ogc.bbr.bfo.core.classes.OneDimensionalTemporalRegion",
-      "generated": "2025-12-11T16:02:24.781896+00:00",
+      "generated": "2025-12-15T11:46:04.889183+00:00",
       "result": true,
       "items": [
         {
@@ -1418,7 +1418,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/OneDimensionalTemporalRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/OneDimensionalTemporalRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/OneDimensionalTemporalRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1431,7 +1431,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1480,7 +1480,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion - Zero-Dimensional Temporal Region",
       "bblockName": "Zero-Dimensional Temporal Region",
       "bblockId": "ogc.bbr.bfo.core.classes.ZeroDimensionalTemporalRegion",
-      "generated": "2025-12-11T16:02:24.788608+00:00",
+      "generated": "2025-12-15T11:46:04.896267+00:00",
       "result": true,
       "items": [
         {
@@ -1488,7 +1488,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ZeroDimensionalTemporalRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1501,7 +1501,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1550,7 +1550,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.ContinuantFiatBoundary - Continuant Fiat Boundary",
       "bblockName": "Continuant Fiat Boundary",
       "bblockId": "ogc.bbr.bfo.core.classes.ContinuantFiatBoundary",
-      "generated": "2025-12-11T16:02:24.795393+00:00",
+      "generated": "2025-12-15T11:46:04.903557+00:00",
       "result": true,
       "items": [
         {
@@ -1558,7 +1558,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/ContinuantFiatBoundary/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ContinuantFiatBoundary/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ContinuantFiatBoundary/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1571,7 +1571,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1620,7 +1620,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Site - BFO Site",
       "bblockName": "BFO Site",
       "bblockId": "ogc.bbr.bfo.core.classes.Site",
-      "generated": "2025-12-11T16:02:24.803741+00:00",
+      "generated": "2025-12-15T11:46:04.912456+00:00",
       "result": true,
       "items": [
         {
@@ -1628,7 +1628,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Site/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Site/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Site/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1641,7 +1641,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1690,7 +1690,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.SpatialRegion - Spatial Region",
       "bblockName": "Spatial Region",
       "bblockId": "ogc.bbr.bfo.core.classes.SpatialRegion",
-      "generated": "2025-12-11T16:02:24.810534+00:00",
+      "generated": "2025-12-15T11:46:04.919664+00:00",
       "result": true,
       "items": [
         {
@@ -1698,7 +1698,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/SpatialRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/SpatialRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/SpatialRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1711,7 +1711,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1760,7 +1760,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Disposition - BFO Disposition",
       "bblockName": "BFO Disposition",
       "bblockId": "ogc.bbr.bfo.core.classes.Disposition",
-      "generated": "2025-12-11T16:02:24.819054+00:00",
+      "generated": "2025-12-15T11:46:04.928325+00:00",
       "result": true,
       "items": [
         {
@@ -1768,7 +1768,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Disposition/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Disposition/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Disposition/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1781,7 +1781,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1830,7 +1830,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.TemporalInterval - Temporal Interval",
       "bblockName": "Temporal Interval",
       "bblockId": "ogc.bbr.bfo.core.classes.TemporalInterval",
-      "generated": "2025-12-11T16:02:24.826762+00:00",
+      "generated": "2025-12-15T11:46:04.935478+00:00",
       "result": true,
       "items": [
         {
@@ -1838,7 +1838,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/TemporalInterval/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInterval/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/TemporalInterval/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1851,7 +1851,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1900,7 +1900,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.TemporalInstant - Temporal Instant",
       "bblockName": "Temporal Instant",
       "bblockId": "ogc.bbr.bfo.core.classes.TemporalInstant",
-      "generated": "2025-12-11T16:02:24.834671+00:00",
+      "generated": "2025-12-15T11:46:04.942457+00:00",
       "result": true,
       "items": [
         {
@@ -1908,7 +1908,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/TemporalInstant/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TemporalInstant/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/TemporalInstant/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1921,7 +1921,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -1970,7 +1970,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.FiatPoint - Fiat Point",
       "bblockName": "Fiat Point",
       "bblockId": "ogc.bbr.bfo.core.classes.FiatPoint",
-      "generated": "2025-12-11T16:02:24.842176+00:00",
+      "generated": "2025-12-15T11:46:04.949520+00:00",
       "result": true,
       "items": [
         {
@@ -1978,7 +1978,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/FiatPoint/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/FiatPoint/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/FiatPoint/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1991,7 +1991,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2040,7 +2040,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.FiatSurface - Fiat Surface",
       "bblockName": "Fiat Surface",
       "bblockId": "ogc.bbr.bfo.core.classes.FiatSurface",
-      "generated": "2025-12-11T16:02:24.849079+00:00",
+      "generated": "2025-12-15T11:46:04.956645+00:00",
       "result": true,
       "items": [
         {
@@ -2048,7 +2048,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/FiatSurface/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/FiatSurface/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/FiatSurface/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2061,7 +2061,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2110,7 +2110,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary - Two-Dimensional Continuant Fiat Boundary",
       "bblockName": "Two-Dimensional Continuant Fiat Boundary",
       "bblockId": "ogc.bbr.bfo.core.classes.TwoDimensionalContinuantFiatBoundary",
-      "generated": "2025-12-11T16:02:24.856862+00:00",
+      "generated": "2025-12-15T11:46:04.963808+00:00",
       "result": true,
       "items": [
         {
@@ -2118,7 +2118,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/TwoDimensionalContinuantFiatBoundary/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2131,7 +2131,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2180,7 +2180,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion - One-Dimensional Spatial Region",
       "bblockName": "One-Dimensional Spatial Region",
       "bblockId": "ogc.bbr.bfo.core.classes.OneDimensionalSpatialRegion",
-      "generated": "2025-12-11T16:02:24.863739+00:00",
+      "generated": "2025-12-15T11:46:04.970717+00:00",
       "result": true,
       "items": [
         {
@@ -2188,7 +2188,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/OneDimensionalSpatialRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/OneDimensionalSpatialRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/OneDimensionalSpatialRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2201,7 +2201,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2250,7 +2250,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion - Three-Dimensional Spatial Region",
       "bblockName": "Three-Dimensional Spatial Region",
       "bblockId": "ogc.bbr.bfo.core.classes.ThreeDimensionalSpatialRegion",
-      "generated": "2025-12-11T16:02:24.870711+00:00",
+      "generated": "2025-12-15T11:46:04.978080+00:00",
       "result": true,
       "items": [
         {
@@ -2258,7 +2258,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ThreeDimensionalSpatialRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2271,7 +2271,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2320,7 +2320,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion - Two-Dimensional Spatial Region",
       "bblockName": "Two-Dimensional Spatial Region",
       "bblockId": "ogc.bbr.bfo.core.classes.TwoDimensionalSpatialRegion",
-      "generated": "2025-12-11T16:02:24.877582+00:00",
+      "generated": "2025-12-15T11:46:04.985200+00:00",
       "result": true,
       "items": [
         {
@@ -2328,7 +2328,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/TwoDimensionalSpatialRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2341,7 +2341,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2390,7 +2390,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion - Zero-Dimensional Spatial Region",
       "bblockName": "Zero-Dimensional Spatial Region",
       "bblockId": "ogc.bbr.bfo.core.classes.ZeroDimensionalSpatialRegion",
-      "generated": "2025-12-11T16:02:24.884425+00:00",
+      "generated": "2025-12-15T11:46:04.992477+00:00",
       "result": true,
       "items": [
         {
@@ -2398,7 +2398,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/ZeroDimensionalSpatialRegion/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2411,7 +2411,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2460,7 +2460,7 @@
       "title": "Validation report for ogc.bbr.bfo.core.classes.Function - BFO Function",
       "bblockName": "BFO Function",
       "bblockId": "ogc.bbr.bfo.core.classes.Function",
-      "generated": "2025-12-11T16:02:24.893010+00:00",
+      "generated": "2025-12-15T11:46:05.001386+00:00",
       "result": true,
       "items": [
         {
@@ -2468,7 +2468,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/classes/Function/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Function/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Function/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2481,7 +2481,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2530,7 +2530,7 @@
       "title": "Validation report for ogc.bbr.bfo.core - Basic Formal Ontology - Core",
       "bblockName": "Basic Formal Ontology - Core",
       "bblockId": "ogc.bbr.bfo.core",
-      "generated": "2025-12-11T16:02:25.150239+00:00",
+      "generated": "2025-12-15T11:46:05.232327+00:00",
       "result": true,
       "items": [
         {
@@ -2538,7 +2538,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_1_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2551,7 +2551,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_1_1.json from examples"
+                  "message": "Using example_1_1.json (example_1_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",
@@ -2633,7 +2633,7 @@
             "type": "EXAMPLE",
             "requireFail": false,
             "filename": "build/tests/bbr/bfo/core/example_2_1.json",
-            "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/example_2_1.json",
+            "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/example_2_1.json",
             "exampleIndex": 2,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2646,7 +2646,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using example_2_1.json from examples"
+                  "message": "Using example_2_1.json (example_2_1) from examples"
                 },
                 {
                   "op": "jsonld-uplift",

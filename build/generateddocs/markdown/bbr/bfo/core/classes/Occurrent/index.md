@@ -47,7 +47,7 @@ An occurrent is an entity that unfolds itself in time or it is the start or end 
 #### jsonld
 ```jsonld
 {
-  "@context": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld",
+  "@context": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld",
   "type": "Occurrent",
   "id": "http://example.org/occurrent/event-001",
   "label": "Example Event"
@@ -92,8 +92,8 @@ x-jsonld-prefixes:
 
 Links to the schema:
 
-* YAML version: [schema.yaml](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/schema.json)
-* JSON version: [schema.json](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/schema.yaml)
+* YAML version: [schema.yaml](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/schema.json)
+* JSON version: [schema.json](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/schema.yaml)
 
 
 # JSON-LD Context
@@ -112,7 +112,7 @@ Links to the schema:
 ```
 
 You can find the full JSON-LD context here:
-[context.jsonld](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld)
+[context.jsonld](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Occurrent/context.jsonld)
 
 ## Sources
 

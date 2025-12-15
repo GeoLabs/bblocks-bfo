@@ -50,7 +50,7 @@ A realizable entity that essentially causes a specific process or transformation
 #### jsonld
 ```jsonld
 {
-  "@context": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld",
+  "@context": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld",
   "type": "Disposition",
   "id": "http://example.org/disposition/001",
   "label": "Example Disposition"
@@ -95,8 +95,8 @@ x-jsonld-prefixes:
 
 Links to the schema:
 
-* YAML version: [schema.yaml](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.json)
-* JSON version: [schema.json](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/schema.yaml)
+* YAML version: [schema.yaml](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/schema.json)
+* JSON version: [schema.json](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/schema.yaml)
 
 
 # JSON-LD Context
@@ -115,7 +115,7 @@ Links to the schema:
 ```
 
 You can find the full JSON-LD context here:
-[context.jsonld](https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld)
+[context.jsonld](https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Disposition/context.jsonld)
 
 ## Sources
 

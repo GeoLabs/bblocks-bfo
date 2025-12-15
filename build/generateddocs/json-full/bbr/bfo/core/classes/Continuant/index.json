@@ -9,7 +9,7 @@
   "itemClass": "schema",
   "register": "ogc-bfo",
   "version": "2020",
-  "dateOfLastChange": "2025-12-11",
+  "dateOfLastChange": "2025-12-15",
   "dependsOn": [
     "ogc.bbr.bfo.core.classes.Entity"
   ],
@@ -28,14 +28,14 @@
   "group": "Basic Formal Ontology",
   "shaclRules": [],
   "shaclShapes": {},
-  "ontology": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/ontology.ttl",
+  "ontology": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/ontology.ttl",
   "schema": {
-    "application/yaml": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/schema.yaml",
-    "application/json": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/schema.json"
+    "application/yaml": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/schema.yaml",
+    "application/json": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/schema.json"
   },
-  "sourceSchema": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Continuant/schema.yaml",
-  "ldContext": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld",
-  "sourceFiles": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/_sources/core/classes/Continuant/",
+  "sourceSchema": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Continuant/schema.yaml",
+  "ldContext": "https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld",
+  "sourceFiles": "https://geolabs.github.io/bblocks-bfo/_sources/core/classes/Continuant/",
   "rdfData": [],
   "validationPassed": true,
   "testOutputs": "https://github.com/GeoLabs/bblocks-bfo/blob/master/build/tests/bbr/bfo/core/classes/Continuant/",
@@ -49,17 +49,17 @@
           "language": "json",
           "ref": "examples/continuant.json",
           "code": "{\n  \"type\": \"Continuant\",\n  \"id\": \"http://example.org/continuant/building-001\",\n  \"label\": \"Example Building\",\n  \"exists_at\": \"http://example.org/time/2025\"\n}\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.json"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.json"
         },
         {
           "language": "jsonld",
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld\",\n  \"type\": \"Continuant\",\n  \"id\": \"http://example.org/continuant/building-001\",\n  \"label\": \"Example Building\",\n  \"exists_at\": \"http://example.org/time/2025\"\n}",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.jsonld"
+          "code": "{\n  \"@context\": \"https://geolabs.github.io/bblocks-bfo/build/annotated/bbr/bfo/core/classes/Continuant/context.jsonld\",\n  \"type\": \"Continuant\",\n  \"id\": \"http://example.org/continuant/building-001\",\n  \"label\": \"Example Building\",\n  \"exists_at\": \"http://example.org/time/2025\"\n}",
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.jsonld"
         },
         {
           "language": "ttl",
           "code": "@prefix ns1: <http://purl.obolibrary.org/obo/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\n<http://example.org/continuant/building-001> a <file:///github/workspace/Continuant> ;\n    rdfs:label \"Example Building\" ;\n    ns1:BFO_0000108 <http://example.org/time/2025> .\n\n",
-          "url": "https://raw.githubusercontent.com/GeoLabs/bblocks-bfo/undefined/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.ttl"
+          "url": "https://geolabs.github.io/bblocks-bfo/build/tests/bbr/bfo/core/classes/Continuant/example_1_1.ttl"
         }
       ]
     }
